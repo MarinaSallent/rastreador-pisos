@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.youtube.com/watch?v=MzBlHP2e8Ww",
-   "https://www.youtube.com/watch?v=jWo7rm1YNAE",
-   "https://www.letras.com/abraham-mateo/maniaca/",
-   "https://genius.com/Abraham-mateo-maniaca-lyrics",
-   "https://en.wikipedia.org/wiki/Maniaca"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
