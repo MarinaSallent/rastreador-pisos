@@ -16,7 +16,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 65,
+  "fallos": 66,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -44,7 +44,7 @@
  "https://abarca.preview.softr.app/": {
   "desde": "29/11 12:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://abarca.preview.softr.app/\", waiting until \"networkidle\"\n",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Abarca",
   "url": "https://abarca.preview.softr.app/"
  },
