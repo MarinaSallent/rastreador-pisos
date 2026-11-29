@@ -41,6 +41,13 @@
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
+ "https://abarca.preview.softr.app/": {
+  "desde": "29/11 16:01",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://abarca.preview.softr.app/\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Abarca",
+  "url": "https://abarca.preview.softr.app/"
+ },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
