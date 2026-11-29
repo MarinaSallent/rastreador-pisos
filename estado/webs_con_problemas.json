@@ -16,7 +16,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Max retries exceeded with url: /inmuebles/alquiler (Caused by NewConnectionError(\"HTTPS",
-  "fallos": 76,
+  "fallos": 77,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -37,7 +37,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 34,
+  "fallos": 35,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
