@@ -16,7 +16,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -40,13 +40,6 @@
   "fallos": 80,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "375": {
-  "desde": "30/11 08:27",
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm",
-  "fallos": 8,
-  "nombre": "Finques Teixidor (2 oficinas)",
-  "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
  },
  "6584": {
   "desde": "29/11 03:50",
