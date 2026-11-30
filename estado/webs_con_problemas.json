@@ -34,6 +34,13 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
+ "5040": {
+  "desde": "30/11 16:33",
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.juvetfinques.es/index.php/es/alquiler/",
+  "fallos": 6,
+  "nombre": "Juvet Finques",
+  "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",

@@ -316,6 +316,7 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1795774850.92794,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-2436",
    "https://capolra.com/es/alquiler/ref-2260",
    "https://capolra.com/es/alquiler/ref-2256",
    "https://capolra.com/es/alquiler/ref-2136",
@@ -468,7 +469,6 @@
    "https://capolra.com/es/alquiler/ref-2687",
    "https://capolra.com/es/alquiler/ref-3148",
    "https://capolra.com/es/alquiler/ref-3029",
-   "https://capolra.com/es/alquiler/ref-2436",
    "https://capolra.com/es/alquiler/ref-2437",
    "https://capolra.com/es/alquiler/ref-3403",
    "https://capolra.com/es/alquiler/ref-3222",
@@ -926,7 +926,6 @@
   "ultimo_nuevo": 1795782312.3244412,
   "urls": [
    "https://locabarcelona.com/en/property/apartment-camp-de-larpa-del-clot-barcelona-tap1mal426",
-   "https://locabarcelona.com/en/property/property-barcelona-camp-de-larpa-del-clot-ta11mal425",
    "https://locabarcelona.com/en/property/tapgjdb358-shortterm-rental-property-barceloneta",
    "https://locabarcelona.com/en/property/tourism-rental-antiga-esquerra-eixample-barcelona-tuap3grvcc1135-2",
    "https://locabarcelona.com/en/property/big-and-spacious-3-bedroom-apartment-for-rent",
@@ -940,9 +939,10 @@
    "https://locabarcelona.com/en/property/apartment-sant-pere-santa-caterina-ta12rec228",
    "https://locabarcelona.com/en/property/property-sagrera-barcelona-ta13neo616",
    "https://locabarcelona.com/en/property/4-bedrooms-flat-in-the-city-center-2",
+   "https://locabarcelona.com/en/property/property-dreta-eixample-barcelona-ta31abal711",
+   "https://locabarcelona.com/en/property/property-barcelona-camp-de-larpa-del-clot-ta11mal425",
    "https://locabarcelona.com/en/property/tae7jog2382-short-term-rental-barcelona",
    "https://locabarcelona.com/en/property/furnished-apartment-short-term-rental-gracia-barcelona-ta13grg951",
-   "https://locabarcelona.com/en/property/property-dreta-eixample-barcelona-ta31abal711",
    "https://locabarcelona.com/en/property/apartment-sant-antoni-barcelona-ta34vil848",
    "https://locabarcelona.com/en/property/tap3mecim939",
    "https://locabarcelona.com/en/property/property-poble-sec-barcelona-taapoc936",
@@ -2798,13 +2798,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts"
+   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia"
   ]
  },
  "2763": {
@@ -6283,11 +6283,11 @@
   "urls": [
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
