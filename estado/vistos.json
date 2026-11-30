@@ -5116,7 +5116,12 @@
  },
  "7274": {
   "desde": 1795273905.8235052,
-  "urls": []
+  "ultimo_nuevo": 1796029679.9401712,
+  "urls": [
+   "https://fincasmoragas.com/inmueble/06076-4",
+   "https://fincasmoragas.com/inmueble/0069-2",
+   "https://fincasmoragas.com/inmueble/006088-2"
+  ]
  },
  "7277": {
   "desde": 1795273908.4258308,
@@ -6258,8 +6263,8 @@
   "urls": [
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582"
