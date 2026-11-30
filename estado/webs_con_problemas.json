@@ -23,14 +23,14 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
  "233": {
   "desde": "30/11 08:47",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
