@@ -554,7 +554,6 @@
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/cortes/piso/madr74955.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr69685.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/tetuan/valdeacederas/piso/madr74366.html",
-   "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr74271.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/gran-via/piso/valr54681.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/gran-via/piso/valr74770.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/la-seu/piso/valr59357.html",
@@ -574,8 +573,9 @@
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/tetuan/cuzco/piso/madr74986.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/recoletos/piso/madr74987.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/recoletos/piso/madr71911.html",
-   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr54924.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr31682.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr74271.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr54924.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/recoletos/piso/madr72320.html",
    "https://lucasfox.es/alquilar-vivienda/espana/barcelona/esplugues/piso/sjdr55801.html",
    "https://lucasfox.es/alquilar-vivienda/espana/barcelona/esplugues/piso/sjdr56677.html",
@@ -6253,13 +6253,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
