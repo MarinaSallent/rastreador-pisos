@@ -2,7 +2,7 @@
  "1112": {
   "desde": "30/11 10:22",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Cleries Administració Finques",
   "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
@@ -48,6 +48,13 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
+ "4549": {
+  "desde": "30/11 12:12",
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://fincaspadua.com/alquiler-regulacion-precios/",
+  "fallos": 6,
+  "nombre": "Jordi Vila Balaguer",
+  "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
@@ -65,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 82,
+  "fallos": 83,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
