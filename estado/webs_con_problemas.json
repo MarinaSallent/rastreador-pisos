@@ -37,7 +37,7 @@
  "375": {
   "desde": "30/11 08:27",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Teixidor (2 oficinas)",
   "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
  },
