@@ -316,6 +316,7 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796055795.733154,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-3646",
    "https://capolra.com/es/alquiler/ref-3547",
    "https://capolra.com/es/alquiler/ref-3222",
    "https://capolra.com/es/alquiler/ref-3148",
@@ -463,7 +464,6 @@
    "https://capolra.com/es/alquiler/ref-8423",
    "https://capolra.com/es/alquiler/ref-4147",
    "https://capolra.com/es/alquiler/ref-3941",
-   "https://capolra.com/es/alquiler/ref-3646",
    "https://capolra.com/es/alquiler/ref-4219",
    "https://capolra.com/es/alquiler/ref-4247",
    "https://capolra.com/es/alquiler/ref-5030",
@@ -1298,8 +1298,8 @@
   "desde": 1795368255.1035771,
   "ultimo_nuevo": 1795691484.4760637,
   "urls": [
-   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/49230978916.500843",
    "https://almihabitatges.com/detall/a_lloguer/local_comercial/barcelona/barcelona_capital/sant_andreu/el_bon_pastor/68424723438.500843",
+   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/49230978916.500843",
    "https://almihabitatges.com/detall/a_lloguer/atic/barcelona/barcelona_capital/sant_andreu/el_bon_pastor/98398817993.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/68353703280.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/66732513016.500843",
@@ -3098,11 +3098,12 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-homero",
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
+   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-homero",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
@@ -3129,7 +3130,6 @@
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-la-nova-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
-   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-sarria-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-la-bonanova-2",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
@@ -6286,13 +6286,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113079224"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
