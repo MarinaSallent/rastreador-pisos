@@ -30,14 +30,15 @@
  },
  "10036": {
   "desde": 1795282404.4260767,
-  "ultimo_nuevo": 1795289082.3823566,
+  "ultimo_nuevo": 1796079819.7394938,
   "urls": [
-   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
+   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
-   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
+   "https://fincassole.com/property/piso-en-piso-recin-reformado-08922",
+   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F&format=xml"
   ]
@@ -2801,12 +2802,12 @@
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia"
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample"
   ]
  },
  "2763": {
@@ -3100,6 +3101,7 @@
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
+   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-les-corts",
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
@@ -3120,7 +3122,6 @@
    "https://atico.es/property/atico-en-venta-en-les-corts-2",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-el-parc-i-la-llacuna-del-poblenou",
-   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-5",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
@@ -4771,8 +4772,10 @@
  },
  "6388": {
   "desde": 1795334389.2434797,
-  "ultimo_nuevo": 1795820739.2470813,
+  "ultimo_nuevo": 1796079809.868394,
   "urls": [
+   "https://aproperties.es/viladecans/piso-de-60-m2-con-terraza-y-vistas-en-alquiler-en-viladecans",
+   "https://aproperties.es/barcelona/les-corts/piso-de-95-m2-con-piscina-y-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/sarria/piso-de-65-m2-con-aparcamiento-en-alquiler-en-sarria-barcelona",
    "https://aproperties.es/barcelona/baix-guinardo/piso-de-70-m2-con-aparcamiento-y-vistas-en-alquiler-en-baix-guinardo-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-galvany/piso-de-39-m2-con-vistas-en-alquiler-en-sant-gervasi-galvany-barcelona",
@@ -4788,6 +4791,8 @@
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-199-m2-con-sea-views-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/sant-cugat-del-valles/leixample/piso-de-50-m2-con-aparcamiento-y-vistas-en-alquiler-en-l-eixample-sant-cugat-del-valles",
    "https://aproperties.es/barcelona/eixample-dreta/ab2610008-piso-de-250-m2-con-vistas-en-alquiler-en-eixample-dreta-barcelona",
+   "https://aproperties.es/barcelona/eixample-dreta/ab2609044-piso-de-221-m2-con-vistas-en-alquiler-en-eixample-dreta-barcelona",
+   "https://aproperties.es/barcelona/eixample-dreta/ab2609042-piso-de-221-m2-con-vistas-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-221-m2-con-vistas-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-203-m2-con-terraza-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-166-m2-con-terraza-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
@@ -6287,13 +6292,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
