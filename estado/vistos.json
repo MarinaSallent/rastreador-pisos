@@ -379,7 +379,6 @@
    "https://capolra.com/es/alquiler/ref-1008",
    "https://capolra.com/es/alquiler/ref-1006",
    "https://capolra.com/es/alquiler/ref-1005",
-   "https://capolra.com/es/alquiler/ref-1004",
    "https://capolra.com/es/alquiler/ref-1003",
    "https://capolra.com/es/alquiler/ref-8436",
    "https://capolra.com/es/alquiler/ref-8435",
@@ -473,6 +472,7 @@
    "https://capolra.com/es/alquiler/ref-3222",
    "https://capolra.com/es/alquiler/ref-2256",
    "https://capolra.com/es/alquiler/ref-2136",
+   "https://capolra.com/es/alquiler/ref-1004",
    "https://capolra.com/es/alquiler/ref-1021",
    "https://capolra.com/es/alquiler/ref-1096"
   ]
@@ -2790,13 +2790,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
+   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
-   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts"
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina"
   ]
  },
  "2763": {
@@ -3581,7 +3581,7 @@
  },
  "4681": {
   "desde": 1795273903.15812,
-  "ultimo_nuevo": 1796038981.1301608,
+  "ultimo_nuevo": 1796039883.526688,
   "urls": [
    "https://nolkersconsulting.com/inmuebles/tipo-de-inmueble",
    "https://nolkersconsulting.com/inmuebles/arenys-de-mar",
@@ -3654,12 +3654,12 @@
    "https://nolkersconsulting.com/inmuebles/sant-pere-sta-caterina-i-la-ribera",
    "https://nolkersconsulting.com/inmuebles/zona-franca-port",
    "https://nolkersconsulting.com/inmuebles/en-buen-estado",
+   "https://nolkersconsulting.com/inmueble/nave-en-excelente-estado-con-2-muelles-de-carga/19841734",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-avenida-diagonal/19648760",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler-en-abrera/27088171",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/27088291",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-barbera-del-valles/27002823",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/21709378",
-   "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/26540589",
    "https://nolkersconsulting.com/inmuebles/agencia-de-viajes",
    "https://nolkersconsulting.com/inmuebles/bar-de-copas",
    "https://nolkersconsulting.com/inmuebles/bloque-de-apartamentos",
@@ -3695,6 +3695,7 @@
    "https://nolkersconsulting.com/inmuebles/tienda-de-suministros-de-jardineriapiscina",
    "https://nolkersconsulting.com/inmuebles/isla-de-formentera",
    "https://nolkersconsulting.com/inmuebles/cesion-de-cuotas",
+   "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/26540589",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/24518375",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-22/19641227",
    "https://nolkersconsulting.com/inmueble/nave-con-puente-grua-en-sant-climent-de-llobregat/19568928",
@@ -6267,13 +6268,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
