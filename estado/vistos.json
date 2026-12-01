@@ -1057,7 +1057,6 @@
    "https://immomax.es/es/alquiler/ref-18307",
    "https://immomax.es/es/alquiler/ref-18313",
    "https://immomax.es/es/alquiler/ref-18327",
-   "https://immomax.es/es/alquiler/ref-18332",
    "https://immomax.es/es/alquiler/ref-18342",
    "https://immomax.es/es/alquiler/ref-18381",
    "https://immomax.es/es/alquiler/ref-18411",
@@ -1065,7 +1064,8 @@
    "https://immomax.es/es/alquiler/ref-18416",
    "https://immomax.es/es/alquiler/ref-18422",
    "https://immomax.es/es/alquiler/ref-18424",
-   "https://immomax.es/es/alquiler/ref-18428"
+   "https://immomax.es/es/alquiler/ref-18428",
+   "https://immomax.es/es/alquiler/ref-18332"
   ]
  },
  "11627": {
@@ -6303,11 +6303,11 @@
   "urls": [
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
