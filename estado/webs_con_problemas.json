@@ -30,7 +30,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 123,
+  "fallos": 124,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -44,7 +44,7 @@
  "3371": {
   "desde": "01/12 17:00",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.andorhome.com/rent-realestate",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Andor Home (4 oficinas)",
   "url": "https://www.andorhome.com/rent-realestate"
  },
