@@ -2,7 +2,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 111,
+  "fallos": 112,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -37,16 +37,9 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 127,
+  "fallos": 128,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "3371": {
-  "desde": "01/12 17:00",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.andorhome.com/rent-realestate",
-  "fallos": 12,
-  "nombre": "Andor Home (4 oficinas)",
-  "url": "https://www.andorhome.com/rent-realestate"
  },
  "6584": {
   "desde": "29/11 03:50",
