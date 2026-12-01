@@ -319,6 +319,8 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796120143.0247273,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-6133",
+   "https://capolra.com/es/alquiler/ref-8433",
    "https://capolra.com/es/alquiler/ref-6090",
    "https://capolra.com/es/alquiler/ref-5931",
    "https://capolra.com/es/alquiler/ref-5768",
@@ -428,7 +430,6 @@
    "https://capolra.com/es/alquiler/ref-7882",
    "https://capolra.com/es/alquiler/ref-1428",
    "https://capolra.com/es/alquiler/ref-8000",
-   "https://capolra.com/es/alquiler/ref-8433",
    "https://capolra.com/es/alquiler/ref-8430",
    "https://capolra.com/es/alquiler/ref-8197",
    "https://capolra.com/es/alquiler/ref-8431",
@@ -446,7 +447,6 @@
    "https://capolra.com/es/alquiler/ref-7384",
    "https://capolra.com/es/alquiler/ref-8062",
    "https://capolra.com/es/alquiler/ref-7082",
-   "https://capolra.com/es/alquiler/ref-6133",
    "https://capolra.com/es/alquiler/ref-6135",
    "https://capolra.com/es/alquiler/ref-6210",
    "https://capolra.com/es/alquiler/ref-6412",
@@ -3607,7 +3607,7 @@
  },
  "4681": {
   "desde": 1795273903.15812,
-  "ultimo_nuevo": 1796127267.3119977,
+  "ultimo_nuevo": 1796128469.8253117,
   "urls": [
    "https://nolkersconsulting.com/inmuebles/tipo-de-inmueble",
    "https://nolkersconsulting.com/inmuebles/arenys-de-mar",
@@ -3679,7 +3679,7 @@
    "https://nolkersconsulting.com/inmuebles/sant-pere-sta-caterina-i-la-ribera",
    "https://nolkersconsulting.com/inmuebles/zona-franca-port",
    "https://nolkersconsulting.com/inmuebles/en-buen-estado",
-   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-eles-franqueses-del-valles/27129523",
+   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-les-franqueses-del-valles/27129523",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-viladecans/27129446",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-montornes-del-valles/21614661",
    "https://nolkersconsulting.com/inmueble/nave-en-excelente-estado-con-2-muelles-de-carga/19841734",
@@ -3720,6 +3720,7 @@
    "https://nolkersconsulting.com/inmuebles/tienda-de-suministros-de-jardineriapiscina",
    "https://nolkersconsulting.com/inmuebles/isla-de-formentera",
    "https://nolkersconsulting.com/inmuebles/cesion-de-cuotas",
+   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-eles-franqueses-del-valles/27129523",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/27088291",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-barbera-del-valles/27002823",
    "https://nolkersconsulting.com/inmuebles/vinyets-moli-vell",
@@ -6315,13 +6316,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
