@@ -319,11 +319,12 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796120143.0247273,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-7864",
+   "https://capolra.com/es/alquiler/ref-5450",
    "https://capolra.com/es/alquiler/ref-7779",
    "https://capolra.com/es/alquiler/ref-8426",
    "https://capolra.com/es/alquiler/ref-8003",
    "https://capolra.com/es/alquiler/ref-7677",
-   "https://capolra.com/es/alquiler/ref-5450",
    "https://capolra.com/es/alquiler/ref-7539",
    "https://capolra.com/es/alquiler/ref-7446",
    "https://capolra.com/es/alquiler/ref-7384",
@@ -459,7 +460,6 @@
    "https://capolra.com/es/alquiler/ref-8425",
    "https://capolra.com/es/alquiler/ref-8062",
    "https://capolra.com/es/alquiler/ref-6870",
-   "https://capolra.com/es/alquiler/ref-7864",
    "https://capolra.com/es/alquiler/ref-7998",
    "https://capolra.com/es/alquiler/ref-8001",
    "https://capolra.com/es/alquiler/ref-8002",
@@ -2811,13 +2811,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample"
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample"
   ]
  },
  "2763": {
@@ -5748,8 +5748,8 @@
    "https://iadespana.es/anuncios/alicante-03/alquiler",
    "https://iadespana.es/anuncios/illes-balears-07/alquiler",
    "https://iadespana.es/anuncios/tarragona-43/alquiler",
-   "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/murcia-30/alquiler",
+   "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/malaga-29/alquiler",
    "https://iadespana.es/anuncios/valencia-46/alquiler",
    "https://iadespana.es/anuncios/huelva-21/alquiler",
@@ -5758,10 +5758,10 @@
    "https://iadespana.es/anuncios/gipuzkoa-20/alquiler",
    "https://iadespana.es/anuncios/santa-cruz-de-tenerife-38/alquiler",
    "https://iadespana.es/anuncios/pontevedra-36/alquiler",
+   "https://iadespana.es/anuncios/salamanca-37/alquiler",
    "https://iadespana.es/anuncios/asturias-33/alquiler",
    "https://iadespana.es/anuncios/cadiz-11/alquiler",
    "https://iadespana.es/anuncios/toledo-45/alquiler",
-   "https://iadespana.es/anuncios/salamanca-37/alquiler",
    "https://iadespana.es/anuncios/madrid_28/alquiler",
    "https://iadespana.es/anuncios/barcelona_08/alquiler",
    "https://iadespana.es/anuncios/rivas-vaciamadrid_28/alquiler",
@@ -5781,8 +5781,8 @@
    "https://iadespana.es/anuncios/eivissa_07/alquiler",
    "https://iadespana.es/anuncios/murcia_30/alquiler",
    "https://iadespana.es/anuncios/denia_03/alquiler",
-   "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
    "https://iadespana.es/anuncios/orihuela_03/alquiler",
+   "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-leon-142m2/r172849",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-mostoles-708m2/r173947",
    "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
@@ -6325,13 +6325,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
