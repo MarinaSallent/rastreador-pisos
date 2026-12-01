@@ -34,8 +34,8 @@
   "desde": 1795282404.4260767,
   "ultimo_nuevo": 1796079819.7394938,
   "urls": [
-   "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
+   "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
@@ -932,6 +932,7 @@
   "ultimo_nuevo": 1795782312.3244412,
   "urls": [
    "https://locabarcelona.com/en/property/apartment-camp-de-larpa-del-clot-barcelona-tap1mal426",
+   "https://locabarcelona.com/en/property/apartment-long-term-rent-camp-de-larpa-del-clot-barcelona-la12bes885-2",
    "https://locabarcelona.com/en/property/tapgjdb358-shortterm-rental-property-barceloneta",
    "https://locabarcelona.com/en/property/tourism-rental-antiga-esquerra-eixample-barcelona-tuap3grvcc1135-2",
    "https://locabarcelona.com/en/property/big-and-spacious-3-bedroom-apartment-for-rent",
@@ -991,7 +992,6 @@
    "https://locabarcelona.com/en/property/short-term-rental-raval-barcelona-ta33judc839",
    "https://locabarcelona.com/en/property/property-esplugues-de-llobregat-ta22hor797",
    "https://locabarcelona.com/en/property/apartment-raval-barcelona-ta32rie807",
-   "https://locabarcelona.com/en/property/apartment-long-term-rent-camp-de-larpa-del-clot-barcelona-la12bes885-2",
    "https://locabarcelona.com/en/property/apartment-raval-barcelona-ta34gui677",
    "https://locabarcelona.com/en/property/shortterm-rental-apartment-barcelona-ta15ar4665",
    "https://locabarcelona.com/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.locabarcelona.com%2Fen%2Fproperty-for-rent%2F",
@@ -6323,12 +6323,12 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633"
   ]
  },
