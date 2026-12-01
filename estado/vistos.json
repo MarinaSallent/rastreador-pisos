@@ -34,13 +34,13 @@
   "desde": 1795282404.4260767,
   "ultimo_nuevo": 1796079819.7394938,
   "urls": [
-   "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
+   "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
+   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
    "https://fincassole.com/property/piso-en-piso-recin-reformado-08922",
-   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F&format=xml"
   ]
@@ -444,7 +444,6 @@
    "https://capolra.com/es/alquiler/ref-8434",
    "https://capolra.com/es/alquiler/ref-7882",
    "https://capolra.com/es/alquiler/ref-1428",
-   "https://capolra.com/es/alquiler/ref-8000",
    "https://capolra.com/es/alquiler/ref-8430",
    "https://capolra.com/es/alquiler/ref-8197",
    "https://capolra.com/es/alquiler/ref-8431",
@@ -475,6 +474,7 @@
    "https://capolra.com/es/alquiler/ref-8423",
    "https://capolra.com/es/alquiler/ref-3403",
    "https://capolra.com/es/alquiler/ref-4682",
+   "https://capolra.com/es/alquiler/ref-8000",
    "https://capolra.com/es/alquiler/ref-1471",
    "https://capolra.com/es/alquiler/ref-1717",
    "https://capolra.com/es/alquiler/ref-1004",
@@ -1262,9 +1262,9 @@
  "1229": {
   "desde": 1795309694.519348,
   "urls": [
-   "https://inmo.es/alquiler/es/ficha/piso/barcelona/la-barceloneta/6359/30775353/es",
    "https://inmo.es/alquiler/es/ficha/despacho/barcelona/vila-de-gracia/6359/22083003/es",
-   "https://inmo.es/alquiler/es/ficha/negocio/barcelona/sant-antoni/6359/28457573/es"
+   "https://inmo.es/alquiler/es/ficha/negocio/barcelona/sant-antoni/6359/28457573/es",
+   "https://inmo.es/alquiler/es/ficha/piso/barcelona/la-barceloneta/6359/30775353/es"
   ]
  },
  "12326": {
@@ -5748,8 +5748,8 @@
    "https://iadespana.es/anuncios/alicante-03/alquiler",
    "https://iadespana.es/anuncios/illes-balears-07/alquiler",
    "https://iadespana.es/anuncios/tarragona-43/alquiler",
-   "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/murcia-30/alquiler",
+   "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/malaga-29/alquiler",
    "https://iadespana.es/anuncios/valencia-46/alquiler",
    "https://iadespana.es/anuncios/huelva-21/alquiler",
@@ -5758,10 +5758,10 @@
    "https://iadespana.es/anuncios/gipuzkoa-20/alquiler",
    "https://iadespana.es/anuncios/santa-cruz-de-tenerife-38/alquiler",
    "https://iadespana.es/anuncios/pontevedra-36/alquiler",
+   "https://iadespana.es/anuncios/salamanca-37/alquiler",
    "https://iadespana.es/anuncios/asturias-33/alquiler",
    "https://iadespana.es/anuncios/cadiz-11/alquiler",
    "https://iadespana.es/anuncios/toledo-45/alquiler",
-   "https://iadespana.es/anuncios/salamanca-37/alquiler",
    "https://iadespana.es/anuncios/madrid_28/alquiler",
    "https://iadespana.es/anuncios/barcelona_08/alquiler",
    "https://iadespana.es/anuncios/rivas-vaciamadrid_28/alquiler",
@@ -6327,11 +6327,11 @@
   "urls": [
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
