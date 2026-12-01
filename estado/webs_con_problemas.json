@@ -37,14 +37,14 @@
  "3371": {
   "desde": "01/12 17:00",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.andorhome.com/rent-realestate",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Andor Home (4 oficinas)",
   "url": "https://www.andorhome.com/rent-realestate"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 99,
+  "fallos": 100,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
