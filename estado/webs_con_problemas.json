@@ -65,7 +65,7 @@
  "https://abarca.preview.softr.app/": {
   "desde": "01/12 19:15",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://abarca.preview.softr.app/\", waiting until \"networkidle\"\n",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Abarca",
   "url": "https://abarca.preview.softr.app/"
  },
