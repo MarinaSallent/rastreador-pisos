@@ -34,8 +34,8 @@
   "desde": 1795282404.4260767,
   "ultimo_nuevo": 1796079819.7394938,
   "urls": [
-   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
+   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
@@ -319,6 +319,7 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796120143.0247273,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-6972",
    "https://capolra.com/es/alquiler/ref-6932",
    "https://capolra.com/es/alquiler/ref-1107",
    "https://capolra.com/es/alquiler/ref-6715",
@@ -442,7 +443,6 @@
    "https://capolra.com/es/alquiler/ref-8428",
    "https://capolra.com/es/alquiler/ref-8432",
    "https://capolra.com/es/alquiler/ref-8429",
-   "https://capolra.com/es/alquiler/ref-6972",
    "https://capolra.com/es/alquiler/ref-8427",
    "https://capolra.com/es/alquiler/ref-8426",
    "https://capolra.com/es/alquiler/ref-8194",
@@ -6323,12 +6323,12 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/110583633"
   ]
  },
