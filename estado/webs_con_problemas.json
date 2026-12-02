@@ -37,7 +37,7 @@
  "12156": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -51,7 +51,7 @@
  "1302": {
   "desde": "02/12 10:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
@@ -79,7 +79,7 @@
  "13835": {
   "desde": "02/12 10:20",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
@@ -93,7 +93,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 134,
+  "fallos": 135,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
