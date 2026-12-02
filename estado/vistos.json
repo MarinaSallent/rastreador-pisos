@@ -2819,16 +2819,16 @@
    "https://bcn-advisors.com/propiedades/extraordinaria-propiedad-senorial-en-alquiler-en-finca-regia-del-eixample",
    "https://bcn-advisors.com/propiedades/atico-de-lujo-en-alquiler-con-2-terrazas-y-parking-en-les-tres-torres",
    "https://bcn-advisors.com/propiedades/impresionante-loft-en-edificio-de-alto-standing",
-   "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
+   "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina"
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia"
   ]
  },
  "2763": {
@@ -3125,12 +3125,14 @@
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
+   "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
+   "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
+   "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervas",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-ronda-general-mitre",
-   "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
@@ -3143,13 +3145,11 @@
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-eixample-esquerra",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella",
-   "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-homero",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-gracia-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
-   "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
@@ -6372,12 +6372,12 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113059615",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582"
   ]
  },
