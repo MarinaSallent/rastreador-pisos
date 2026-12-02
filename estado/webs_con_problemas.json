@@ -72,7 +72,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 137,
+  "fallos": 138,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -104,13 +104,6 @@
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
  },
- "6528": {
-  "desde": "02/12 10:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 17,
-  "nombre": "Fincas Parater SLP",
-  "url": "https://fincasparater.com/arrendamiento/"
- },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
@@ -124,13 +117,6 @@
   "fallos": 16,
   "nombre": "Barcelona Property Company",
   "url": "https://barcelonapropertycompany.com/rentals/"
- },
- "7274": {
-  "desde": "02/12 10:20",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 16,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
  "9498": {
   "desde": "26/11 14:29",
@@ -156,7 +142,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 135,
+  "fallos": 136,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
