@@ -20,13 +20,6 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
- "13720": {
-  "desde": "02/12 01:25",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='excensrealestate.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
-  "nombre": "Excens Capital SLU",
-  "url": "https://excensrealestate.com/propiedades/alquiler/"
- },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
@@ -37,7 +30,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 129,
+  "fallos": 130,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
