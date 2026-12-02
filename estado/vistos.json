@@ -319,6 +319,8 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796201667.4818285,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-8003",
+   "https://capolra.com/es/alquiler/ref-7956",
    "https://capolra.com/es/alquiler/ref-8002",
    "https://capolra.com/es/alquiler/ref-8001",
    "https://capolra.com/es/alquiler/ref-7998",
@@ -326,13 +328,11 @@
    "https://capolra.com/es/alquiler/ref-7996",
    "https://capolra.com/es/alquiler/ref-7992",
    "https://capolra.com/es/alquiler/ref-7993",
-   "https://capolra.com/es/alquiler/ref-7956",
    "https://capolra.com/es/alquiler/ref-7882",
    "https://capolra.com/es/alquiler/ref-7864",
    "https://capolra.com/es/alquiler/ref-5450",
    "https://capolra.com/es/alquiler/ref-7779",
    "https://capolra.com/es/alquiler/ref-8426",
-   "https://capolra.com/es/alquiler/ref-8003",
    "https://capolra.com/es/alquiler/ref-7677",
    "https://capolra.com/es/alquiler/ref-7539",
    "https://capolra.com/es/alquiler/ref-7446",
@@ -3922,6 +3922,7 @@
   "desde": 1795282325.733667,
   "ultimo_nuevo": 1796201684.169635,
   "urls": [
+   "https://guinotprunera.com/es/alquiler/ref-17172",
    "https://guinotprunera.com/es/alquiler/ref-33803",
    "https://guinotprunera.com/es/alquiler/ref-12717",
    "https://guinotprunera.com/es/alquiler/ref-33753",
@@ -4060,7 +4061,6 @@
    "https://guinotprunera.com/es/alquiler/ref-11909",
    "https://guinotprunera.com/es/alquiler/ref-11841",
    "https://guinotprunera.com/es/alquiler/ref-4568",
-   "https://guinotprunera.com/es/alquiler/ref-17172",
    "https://guinotprunera.com/es/alquiler/ref-33827",
    "https://guinotprunera.com/es/alquiler/ref-11900",
    "https://guinotprunera.com/es/alquiler/ref-15819",
@@ -5962,7 +5962,6 @@
   "urls": [
    "https://habitabarcelona.com/alquileres/casa-7-hab-sarria-ac-sant",
    "https://habitabarcelona.com/alquileres/casa-5-hab-sarria-sant-gervasi-ac-pal28",
-   "https://habitabarcelona.com/alquileres/piso-barcelona-al-mon1",
    "https://habitabarcelona.com/alquileres/piso-3-hab-ciutat-vella-amt-escp2",
    "https://habitabarcelona.com/alquileres/casa-5-hab-costa-brava-amt-argent",
    "https://habitabarcelona.com/alquileres/piso-2-hab-passeig-de-gracia-amt-pso32",
@@ -5976,6 +5975,7 @@
    "https://habitabarcelona.com/alquileres/piso-2-hab-la-nova-esquerra-de-leixample-amt-ent52",
    "https://habitabarcelona.com/alquileres/piso-1-hab-vila-de-gracia-amt-joa3",
    "https://habitabarcelona.com/alquileres/piso-1-hab-gracia-amt-nap22",
+   "https://habitabarcelona.com/alquileres/piso-barcelona-al-mon1",
    "https://habitabarcelona.com/alquileres/piso-2-hab-el-gotic-amt-rosa42",
    "https://habitabarcelona.com/alquileres/piso-2-hab-el-poble-sec-parc-de-montjuic-amto-bla41",
    "https://habitabarcelona.com/alquileres/piso-3-hab-ciutat-vella-amtg-avib2",
@@ -6336,13 +6336,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
