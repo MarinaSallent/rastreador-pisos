@@ -58,7 +58,7 @@
  "13572": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -79,7 +79,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 140,
+  "fallos": 141,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -107,7 +107,7 @@
  "4483": {
   "desde": "02/12 10:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "La Llave Del Hogar",
   "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
  },
@@ -128,7 +128,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 119,
+  "fallos": 120,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -142,7 +142,7 @@
  "7274": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
