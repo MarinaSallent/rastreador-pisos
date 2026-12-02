@@ -16,14 +16,14 @@
  "11966": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Fincas Bernal",
   "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
  },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 118,
+  "fallos": 119,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -44,7 +44,7 @@
  "1302": {
   "desde": "02/12 10:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
@@ -156,7 +156,7 @@
  "9677": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "La Clau de Sarrià SL",
   "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
