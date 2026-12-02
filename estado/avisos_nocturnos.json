@@ -1,0 +1,25 @@
+[
+ [
+  "🏠 <b>Nuevo piso · Inmuebles BCN (2 oficinas)</b>\n💶 750 €/mes · 📐 60 m²\n📍 Nou Barris\nContacto\nhttps://www.inmueblesbcn.com/inmueble.php?ID=9500395003699&amp;idio=1",
+  "https://www.inmueblesbcn.com/inmueble.php?ID=9500395003699&idio=1",
+  {
+   "captcha": false,
+   "formulario": true,
+   "fotos": [
+    "https://www.directopiso.com/fotos/inmuebles/95003/950031699_4.jpg",
+    "https://www.forocasas.com/fotos/inmuebles/95003/950031699_4.jpg",
+    "https://www.forocasas.com/fotos/inmuebles/95003/950031699_1.jpg",
+    "https://www.forocasas.com/fotos/inmuebles/95003/950031699_5.jpg"
+   ],
+   "telefonos": [
+    "932753401",
+    "881973256"
+   ],
+   "whatsapp": "https://api.whatsapp.com/send?text=Alquiler Piso en O Ensanche, Santiago De Compostela. 750 € https://www.inmueblesbcn.com/inmueble.php?ID=9500395003699"
+  },
+  {
+   "agencia": "Inmuebles BCN (2 oficinas)",
+   "titulo": "Contacto"
+  }
+ ]
+]
