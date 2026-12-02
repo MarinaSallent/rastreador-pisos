@@ -55,13 +55,6 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "4692": {
-  "desde": "02/12 10:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 13,
-  "nombre": "Pisos Plaza SL",
-  "url": "https://www.pisosplaza.es/alquiler/"
- },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
