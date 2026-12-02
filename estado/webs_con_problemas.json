@@ -2,7 +2,7 @@
  "10263": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -58,7 +58,7 @@
  "13572": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -121,7 +121,7 @@
  "6528": {
   "desde": "02/12 10:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
