@@ -1040,7 +1040,6 @@
    "https://immomax.es/es/alquiler/ref-16368",
    "https://immomax.es/es/alquiler/ref-16499",
    "https://immomax.es/es/alquiler/ref-16784",
-   "https://immomax.es/es/alquiler/ref-16812",
    "https://immomax.es/es/alquiler/ref-17037",
    "https://immomax.es/es/alquiler/ref-17042",
    "https://immomax.es/es/alquiler/ref-17132",
@@ -1071,6 +1070,7 @@
    "https://immomax.es/es/alquiler/ref-18428",
    "https://immomax.es/es/alquiler/ref-18452",
    "https://immomax.es/es/alquiler/ref-18456",
+   "https://immomax.es/es/alquiler/ref-16812",
    "https://immomax.es/es/alquiler/ref-10961",
    "https://immomax.es/es/alquiler/ref-18332"
   ]
@@ -5611,7 +5611,6 @@
    "https://fincaslluria.com/ca/immobles.cfm/id/33055/terreno-venta-molina.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/33054/local-lloguer-mundet.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/33053/piso-venta-l_antiga-esquerra-l_eixample.htm",
-   "https://fincaslluria.com/ca/immobles.cfm/id/33052/plaza-parking-venta-av-diagonal-con-aribau.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/33051/autentica-masia-catalana-aislada-venta.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/33050/local-diafano-estrenar-vila-gracia.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/32969/masia-venta-xvii-con-piscina-y-fronton.htm",
@@ -5620,8 +5619,9 @@
    "https://fincaslluria.com/ca/immobles.cfm/id/32968/una-masia-xvii-y-otra-xix-venta.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/32967/masia-segle-xix-venda.htm",
    "https://fincaslluria.com/ca/immobles.cfm/id/33044/casa-alquiler-con-piscina.htm",
-   "https://fincaslluria.com/ca/immobles.cfm/id/33054/local-alquiler-mundet.htm",
-   "https://fincaslluria.com/ca/immobles.cfm/id/33043/piso-venta-l_antigua-esquerra-eixample.htm"
+   "https://fincaslluria.com/ca/immobles.cfm/id/33043/piso-venta-l_antigua-esquerra-eixample.htm",
+   "https://fincaslluria.com/ca/immobles.cfm/id/33052/plaza-parking-venta-av-diagonal-con-aribau.htm",
+   "https://fincaslluria.com/ca/immobles.cfm/id/33054/local-alquiler-mundet.htm"
   ]
  },
  "8254": {
@@ -6348,10 +6348,10 @@
   "urls": [
    "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/112855582"
   ]
  },
