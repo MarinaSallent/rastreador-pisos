@@ -23,7 +23,7 @@
  "11966": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fincas Bernal",
   "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
  },
@@ -79,7 +79,7 @@
  "13835": {
   "desde": "02/12 10:20",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
@@ -128,7 +128,7 @@
  "6528": {
   "desde": "02/12 10:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
@@ -163,7 +163,7 @@
  "9677": {
   "desde": "02/12 10:20",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "La Clau de Sarrià SL",
   "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
