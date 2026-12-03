@@ -44,7 +44,7 @@
  "3122": {
   "desde": "03/12 08:44",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
