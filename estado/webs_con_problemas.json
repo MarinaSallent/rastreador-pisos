@@ -2,7 +2,7 @@
  "1063": {
   "desde": "03/12 08:44",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Carolina Martí Algara",
   "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
@@ -44,7 +44,7 @@
  "3343": {
   "desde": "03/12 08:44",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Re/max Condal (2 oficinas)",
   "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
