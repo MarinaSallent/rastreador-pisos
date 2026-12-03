@@ -2824,10 +2824,10 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia"
@@ -3915,11 +3915,11 @@
   "ultimo_nuevo": 1795309708.266936,
   "urls": [
    "https://mauriassessors.cat/propietat-lloguer/garatge-en-lloguer-en-ca-n'aurell(08224)-69245623193.523835",
-   "https://mauriassessors.cat/propietat-lloguer/pis-en-lloguer-en-viladecavalls-69198822076.523835",
    "https://mauriassessors.cat/propietat-lloguer/garatge-en-lloguer-en-can-boada-torrent-d'en-pere-parres(08225)-67560023065.523835",
    "https://mauriassessors.cat/propietat-lloguer/local-en-lloguer-en-centre(08221)-60920654803.523835",
    "https://mauriassessors.cat/propietat-lloguer/local-en-lloguer-en-ca-n'aurell(08224)-58366264772.523835",
    "https://mauriassessors.cat/propietat-lloguer/local-en-lloguer-en-ca-n'aurell(08224)-45078169095.523835",
+   "https://mauriassessors.cat/propietat-lloguer/pis-en-lloguer-en-viladecavalls-69198822076.523835",
    "https://mauriassessors.cat/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.mauriassessors.cat%2Fpopietats-lloguer%2F",
    "https://mauriassessors.cat/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.mauriassessors.cat%2Fpopietats-lloguer%2F&format=xml"
   ]
@@ -6374,13 +6374,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
