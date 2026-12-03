@@ -16,14 +16,14 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 177,
+  "fallos": 178,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 92,
+  "fallos": 93,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -61,13 +61,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "9906": {
-  "desde": "03/12 08:44",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 14,
-  "nombre": "Sant Just Real Estate",
-  "url": "https://santjustrealestate.com/en-alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
