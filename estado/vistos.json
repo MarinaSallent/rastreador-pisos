@@ -322,8 +322,8 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1796313977.6757948,
   "urls": [
-   "https://capolra.com/es/alquiler/ref-2068",
    "https://capolra.com/es/alquiler/ref-8441",
+   "https://capolra.com/es/alquiler/ref-2068",
    "https://capolra.com/es/alquiler/ref-1176",
    "https://capolra.com/es/alquiler/ref-7956",
    "https://capolra.com/es/alquiler/ref-7539",
@@ -2997,20 +2997,21 @@
  },
  "328": {
   "desde": 1795273887.4153385,
-  "ultimo_nuevo": 1795779945.0939386,
+  "ultimo_nuevo": 1796314866.8381627,
   "urls": [
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-i21349-0-21349",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-i21337-1-21337",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-t21331-2-21331",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/horta-guinardo/oficina-ref-231leo4apmdb-21376",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p991mgr22-21368",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231lep482ara23-21338",
-   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sant-andreu/piso-ref-231lep303rem15-21299",
    "https://shbarcelona.com/es/alquiler-pisos/vacacional/barcelona/sants-montjuic/piso-ref-111tt83pat2p-19952",
    "https://shbarcelona.com/es/alquiler-pisos/vacacional/barcelona/eixample/piso-ref-111tt801lldr14-19829",
    "https://shbarcelona.com/es/alquiler-pisos/vacacional/barcelona/piso-ref-111tt061ad43-19806",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/1-habitacion",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/2-habitaciones",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/3-habitaciones",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sant-andreu/piso-ref-231lep303rem15-21299",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-21349",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-21337",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-21331",
@@ -3659,7 +3660,7 @@
  },
  "4681": {
   "desde": 1795273903.15812,
-  "ultimo_nuevo": 1796295588.7669742,
+  "ultimo_nuevo": 1796314884.6728466,
   "urls": [
    "https://nolkersconsulting.com/inmuebles/tipo-de-inmueble",
    "https://nolkersconsulting.com/inmuebles/arenys-de-mar",
@@ -3731,12 +3732,12 @@
    "https://nolkersconsulting.com/inmuebles/sant-pere-sta-caterina-i-la-ribera",
    "https://nolkersconsulting.com/inmuebles/zona-franca-port",
    "https://nolkersconsulting.com/inmuebles/en-buen-estado",
+   "https://nolkersconsulting.com/inmueble/nave-industrial-en-alquiler-en-celra/27152713",
+   "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-l-hospitalet-de-llobregat/23969319",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-sabadell/25302157",
    "https://nolkersconsulting.com/inmueble/nave-industrial-nueva-a-estrenar/25302040",
    "https://nolkersconsulting.com/inmueble/nave-industrial-en-alquiler-en-sabadell/25302280",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-sabadell/25302936",
-   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-les-franqueses-del-valles/27129523",
-   "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27150819",
    "https://nolkersconsulting.com/inmuebles/agencia-de-viajes",
    "https://nolkersconsulting.com/inmuebles/bar-de-copas",
    "https://nolkersconsulting.com/inmuebles/bloque-de-apartamentos",
@@ -3772,6 +3773,8 @@
    "https://nolkersconsulting.com/inmuebles/tienda-de-suministros-de-jardineriapiscina",
    "https://nolkersconsulting.com/inmuebles/isla-de-formentera",
    "https://nolkersconsulting.com/inmuebles/cesion-de-cuotas",
+   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-les-franqueses-del-valles/27129523",
+   "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27150819",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-viladecans/27129446",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler/27088291",
    "https://nolkersconsulting.com/inmueble/plataforma-logistica-en-alquiler-en-abrera/27088171",
@@ -6417,13 +6420,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
