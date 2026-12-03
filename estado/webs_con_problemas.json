@@ -9,7 +9,7 @@
  "1112": {
   "desde": "03/12 09:19",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Cleries Administració Finques",
   "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
@@ -44,7 +44,7 @@
  "3122": {
   "desde": "03/12 08:44",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -65,7 +65,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 142,
+  "fallos": 143,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -79,7 +79,7 @@
  "9906": {
   "desde": "03/12 08:44",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Sant Just Real Estate",
   "url": "https://santjustrealestate.com/en-alquiler/"
  },
