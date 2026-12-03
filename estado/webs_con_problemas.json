@@ -1,10 +1,10 @@
 {
- "1063": {
-  "desde": "03/12 08:44",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 14,
-  "nombre": "Carolina Martí Algara",
-  "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
+ "1112": {
+  "desde": "03/12 14:31",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
+  "fallos": 6,
+  "nombre": "Cleries Administració Finques",
+  "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
  "1203": {
   "desde": "27/11 19:55",
