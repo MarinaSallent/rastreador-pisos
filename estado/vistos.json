@@ -4830,7 +4830,6 @@
    "https://aproperties.es/barcelona/sant-gervasi-galvany/piso-de-39-m2-con-vistas-en-alquiler-en-sant-gervasi-galvany-barcelona",
    "https://aproperties.es/barcelona/el-raval/piso-de-45-m2-en-alquiler-en-el-raval-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-la-bonanova/piso-de-64-m2-en-alquiler-en-sant-gervasi-la-bonanova-barcelona",
-   "https://aproperties.es/barcelona/eixample-esquerra/piso-de-36-m2-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/badalona/piso-de-102-m2-con-terraza-aparcamiento-piscina-y-sea-views-en-alquiler-en-badalona",
    "https://aproperties.es/barcelona/el-poblenou/ab2611028-piso-de-65-m2-en-alquiler-en-el-poblenou-barcelona",
    "https://aproperties.es/barcelona/eixample-esquerra/piso-de-50-m2-en-alquiler-en-eixample-esquerra-barcelona",
@@ -4853,6 +4852,7 @@
    "https://aproperties.es/barcelona/el-born/ab2606089-piso-de-300-m2-en-alquiler-en-el-born-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-165-m2-con-terraza-piscina-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-375-m2-con-terraza-piscina-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
+   "https://aproperties.es/barcelona/eixample-esquerra/piso-de-36-m2-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-200-m2-con-terraza-piscina-y-sea-views-en-alquiler-en-eixample-dreta-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-galvany/piso-de-300-m2-con-terraza-aparcamiento-y-vistas-en-alquiler-en-sant-gervasi-galvany-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-110-m2-con-terraza-piscina-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
@@ -6378,11 +6378,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633"
   ]
