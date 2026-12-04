@@ -1087,7 +1087,6 @@
    "https://immomax.es/es/alquiler/ref-18307",
    "https://immomax.es/es/alquiler/ref-18313",
    "https://immomax.es/es/alquiler/ref-18327",
-   "https://immomax.es/es/alquiler/ref-18342",
    "https://immomax.es/es/alquiler/ref-18381",
    "https://immomax.es/es/alquiler/ref-18411",
    "https://immomax.es/es/alquiler/ref-18415",
@@ -1096,6 +1095,7 @@
    "https://immomax.es/es/alquiler/ref-18424",
    "https://immomax.es/es/alquiler/ref-18428",
    "https://immomax.es/es/alquiler/ref-18452",
+   "https://immomax.es/es/alquiler/ref-18342",
    "https://immomax.es/es/alquiler/ref-18456",
    "https://immomax.es/es/alquiler/ref-17947",
    "https://immomax.es/es/alquiler/ref-16812",
@@ -3261,7 +3261,6 @@
   "desde": 1795273888.6675014,
   "ultimo_nuevo": 1796296174.0342863,
   "urls": [
-   "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/49659/CAT/poble-sec-mata.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/76803/CAT/poble-sec-sant-fructuos-.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/53043/CAT/passeig-gracia-ptge-mercader.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/109093/CAT/camp-arpa-trobador-temporada-vacacional.htm",
@@ -3277,6 +3276,7 @@
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/39290/CAT/born-plaça-santa-caterina-parking.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/100788/CAT/horta-pedrell-parking.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/17248/CAT/rbla-catalunya-diputacion-237.htm",
+   "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/49659/CAT/poble-sec-mata.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/78402/CAT/eixample-esquerre-comte-borrell-parking.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/93020/CAT/sants-burgos-64-plaza-1.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/109093/CAT/camp-arpa-trobador-temporada.htm",
@@ -6449,13 +6449,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
