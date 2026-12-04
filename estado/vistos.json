@@ -4204,7 +4204,6 @@
    "https://vivalco.com/property/ref-3515-estudio-en-alquiler-en-la-zona-de-barceloneta-barcelona-35-m2",
    "https://vivalco.com/property/ref-3875-piso-en-alquiler-en-la-zona-del-borne-barcelona-80m2",
    "https://vivalco.com/property/ref-4470-piso-en-alquiler-en-la-zona-de-el-gotic-barcelona-86m2",
-   "https://vivalco.com/property/ref-1039-exclusiva-planta-baja-duplex-de-alquiler-en-la-zona-de-sarria-barcelona-78-m2",
    "https://vivalco.com/property/ref-2426-apartamento-en-alquiler-en-la-zona-de-eixample-barcelona-66-m2",
    "https://vivalco.com/property/rref-3986-piso-en-alquiler-en-la-zona-de-poblenou-barcelona-116m2",
    "https://vivalco.com/property/ref-1854-apartamento-en-alquiler-en-la-zona-de-eixample-barcelona-61m2",
@@ -4214,7 +4213,8 @@
    "https://vivalco.com/property/ref-3720-apartamento-en-alquiler-en-la-zona-de-placa-catalunya-barcelona-82m2",
    "https://vivalco.com/property/ref-3702-apartamento-en-alquiler-en-la-zona-de-placa-catalunya-barcelona-71m2",
    "https://vivalco.com/property/ref-3719-exclusivo-apartamento-en-alquiler-en-la-zona-de-placa-catalunya-barcelona-109-m2",
-   "https://vivalco.com/property/ref-4506l-local-en-alquiler-en-la-zona-de-sarria-sant-gervasi-barcelona-38m2"
+   "https://vivalco.com/property/ref-4506l-local-en-alquiler-en-la-zona-de-sarria-sant-gervasi-barcelona-38m2",
+   "https://vivalco.com/property/ref-1039-exclusiva-planta-baja-duplex-de-alquiler-en-la-zona-de-sarria-barcelona-78-m2"
   ]
  },
  "5010": {
@@ -6450,13 +6450,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/113079224"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
