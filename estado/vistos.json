@@ -2861,13 +2861,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample"
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia"
   ]
  },
  "2763": {
@@ -4149,7 +4149,6 @@
   "urls": [
    "https://ficasso.com/es/alquiler/ref-1052",
    "https://ficasso.com/es/alquiler/ref-1057",
-   "https://ficasso.com/es/alquiler/ref-1146",
    "https://ficasso.com/es/alquiler/ref-1151",
    "https://ficasso.com/es/alquiler/ref-1205",
    "https://ficasso.com/es/alquiler/ref-1663",
@@ -4158,6 +4157,7 @@
    "https://ficasso.com/es/alquiler/ref-2018",
    "https://ficasso.com/es/alquiler/ref-2072",
    "https://ficasso.com/es/alquiler/ref-2081",
+   "https://ficasso.com/es/alquiler/ref-1146",
    "https://ficasso.com/es/alquiler/ref-1099",
    "https://ficasso.com/es/alquiler/ref-1541",
    "https://ficasso.com/es/alquiler/ref-1626",
@@ -5393,8 +5393,9 @@
  },
  "7666": {
   "desde": 1795273908.798523,
-  "ultimo_nuevo": 1796318195.821647,
+  "ultimo_nuevo": 1796377547.660374,
   "urls": [
+   "https://fincasduenas.com/propiedad-alquiler/local-comercial-muchas-posibilidades-de-negocio-31052253",
    "https://fincasduenas.com/propiedad-alquiler/piso-de-80m2-parking-opcional-31011331",
    "https://fincasduenas.com/propiedad-alquiler/oficina-reformada-de-91m2-825428",
    "https://fincasduenas.com/propiedad-alquiler/gran-oportunidad-de-negocio-27242295",
@@ -6440,11 +6441,11 @@
   "urls": [
    "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
