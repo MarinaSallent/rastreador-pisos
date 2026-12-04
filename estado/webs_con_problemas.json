@@ -6,6 +6,13 @@
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
+ "1217": {
+  "desde": "04/12 17:37",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.monapart.com/viviendas-barcelona-alquiler\", waiting until \"networkid",
+  "fallos": 6,
+  "nombre": "Promoges (2 oficinas)",
+  "url": "https://www.monapart.com/viviendas-barcelona-alquiler"
+ },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Max retries exceeded with url: /inmuebles/alquiler (Caused by ConnectTimeoutError(<HTTPS",
@@ -37,7 +44,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 178,
+  "fallos": 179,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
