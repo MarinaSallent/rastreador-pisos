@@ -1,4 +1,11 @@
 {
+ "1112": {
+  "desde": "05/12 18:33",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
+  "fallos": 6,
+  "nombre": "Cleries Administració Finques",
+  "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -23,7 +30,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 242,
+  "fallos": 243,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -44,7 +51,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 211,
+  "fallos": 212,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
