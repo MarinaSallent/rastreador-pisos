@@ -92,10 +92,23 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://www.palaumusica.cat/es/programes",
+   "https://www.palaumusica.cat/es/programacion_1158636",
+   "https://entrades.palaumusica.cat/content?lang=es",
+   "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+   "https://es.wikipedia.org/wiki/Palacio_de_la_M%C3%BAsica_Catalana"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
+ },
+ "acv": {
+  "estado": "busqueda_pendiente",
+  "marca": "ACV"
  },
  "adaix": {
   "anuncios": 0,
