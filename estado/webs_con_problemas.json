@@ -1,4 +1,11 @@
 {
+ "1063": {
+  "desde": "06/12 00:03",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
+  "fallos": 6,
+  "nombre": "Carolina Martí Algara",
+  "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -16,7 +23,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 169,
+  "fallos": 170,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -26,6 +33,20 @@
   "fallos": 244,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
+ },
+ "3122": {
+  "desde": "06/12 00:03",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
+  "fallos": 6,
+  "nombre": "Llar Quatre",
+  "url": "https://llar-quatre.com/alquiler/"
+ },
+ "3343": {
+  "desde": "06/12 00:03",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
+  "fallos": 6,
+  "nombre": "Re/max Condal (2 oficinas)",
+  "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
  "3367": {
   "desde": "27/11 19:55",
@@ -54,6 +75,13 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
+ },
+ "9906": {
+  "desde": "06/12 00:03",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
+  "fallos": 6,
+  "nombre": "Sant Just Real Estate",
+  "url": "https://santjustrealestate.com/en-alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
