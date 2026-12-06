@@ -37,7 +37,7 @@
  "3122": {
   "desde": "06/12 00:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -79,14 +79,14 @@
  "9906": {
   "desde": "06/12 00:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Sant Just Real Estate",
   "url": "https://santjustrealestate.com/en-alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 224,
+  "fallos": 225,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
