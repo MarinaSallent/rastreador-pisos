@@ -3176,6 +3176,7 @@
   "urls": [
    "https://atico.es/property/atico-en-venta-en-la-nova-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
@@ -3199,7 +3200,6 @@
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample-2",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-eixample-esquerra",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella",
@@ -5918,8 +5918,8 @@
    "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
    "https://iadespana.es/anuncios/l-hospitalet-de-llobregat_08/alquiler",
-   "https://iadespana.es/anuncios/san-andres-del-rabanedo_24/alquiler",
    "https://iadespana.es/anuncios/sitges_08/alquiler",
+   "https://iadespana.es/anuncios/san-andres-del-rabanedo_24/alquiler",
    "https://iadespana.es/anuncios/cadiz-11/alquiler",
    "https://iadespana.es/anuncios/murcia_30/alquiler",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-3-habitaciones-simancas-55m2/r174989",
@@ -6476,13 +6476,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
