@@ -37,14 +37,14 @@
  "4685": {
   "desde": "05/12 12:22",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 33,
+  "fallos": 34,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 219,
+  "fallos": 220,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -54,13 +54,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "9906": {
-  "desde": "06/12 00:03",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 8,
-  "nombre": "Sant Just Real Estate",
-  "url": "https://santjustrealestate.com/en-alquiler/"
  },
  "https://abarca.preview.softr.app/": {
   "desde": "06/12 06:06",
