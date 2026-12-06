@@ -1,11 +1,4 @@
 {
- "1063": {
-  "desde": "06/12 00:03",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 6,
-  "nombre": "Carolina Martí Algara",
-  "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
