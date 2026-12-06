@@ -38,9 +38,9 @@
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
+   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
    "https://fincassole.com/property/piso-en-piso-recin-reformado-08922",
-   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F&format=xml"
   ]
@@ -3176,6 +3176,7 @@
   "urls": [
    "https://atico.es/property/atico-en-venta-en-la-nova-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
+   "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
@@ -3215,7 +3216,6 @@
    "https://atico.es/property/atico-en-venta-en-gracia-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
-   "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5"
   ]
  },
@@ -4964,20 +4964,19 @@
  },
  "6476": {
   "desde": 1795780896.7438095,
-  "ultimo_nuevo": 1796531766.5693896,
+  "ultimo_nuevo": 1796533558.773247,
   "urls": [
+   "https://solfinc.com/es/inmueble/increible-estudio-en-alquiler-en-la-calle-montseny-sant-boi-de-llobregat",
+   "https://solfinc.com/es/inmueble/estudio-en-un-atico-con-terraza-situado-en-el-barrio-el-guinardo",
+   "https://solfinc.com/es/inmueble/increible-parking-en-alquiler-con-doble-entrada-en-sicilia",
    "https://solfinc.com/es/inmueble/maravilloso-piso-de-alquiler-amueblado-en-la-calle-ferran-i-puig-el-putxet-i-el-farro-sarria-sant-gervasi",
    "https://solfinc.com/es/inmueble/plaza-de-parking-en-alquiler-en-siclia-287",
    "https://solfinc.com/es/inmueble/plaza-de-parking-en-alquiler-en-montserrat-211",
    "https://solfinc.com/es/inmueble/garaje-en-alquiler-en-calle-de-sicilia-287-el-camp-den-grassot-i-gracia",
    "https://solfinc.com/es/inmueble/traspaso-de-cafeteria-pasteleria-con-obrador-y-amplia-terraza-con-vistas-al-mar-en-roda-de-bera",
-   "https://solfinc.com/es/inmueble/increible-estudio-en-alquiler-en-la-calle-montseny-sant-boi-de-llobregat",
-   "https://solfinc.com/es/inmueble/piso-de-temporada-en-alquiler-en-calle-terol-vila-de-gracia-gracia",
    "https://solfinc.com/es/inmueble/plazas-de-moto-en-alquiler-en-calle-sicilia-sagrada-familia",
    "https://solfinc.com/es/inmueble/increible-local-en-alquiler-en-c-industria-en-el-barrio-de-sagrada-familia",
    "https://solfinc.com/es/inmueble/10-plazas-de-parking-en-alquiler-en-sicilia-325",
-   "https://solfinc.com/es/inmueble/estudio-en-un-atico-con-terraza-situado-en-el-barrio-el-guinardo",
-   "https://solfinc.com/es/inmueble/plaza-de-parking-en-alquiler-en-la-calle-del-rossello-sagrada-familia",
    "https://solfinc.com/es/inmueble/parking-en-alquiler-en-riera-sant-miquel-barcelona",
    "https://solfinc.com/es/inmueble/plazas-de-parking-en-alquiler-en-la-calle-de-la-mare-de-deu-de-gracia-el-putxet-i-el-farro",
    "https://solfinc.com/es/inmueble/amplio-local-en-alquiler-en-calle-pujades-sant-marti-poble-nou",
@@ -4987,6 +4986,8 @@
    "https://solfinc.com/es/inmueble/local-en-alquiler-en-calle-de-puigmarti-42-barcelona",
    "https://solfinc.com/es/inmueble/local-en-alquiler-en-calle-de-pujades-77-barcelona",
    "https://solfinc.com/es/inmueble/garaje-en-alquiler-en-calle-de-la-mare-de-deu-de-gracia-1-barcelona",
+   "https://solfinc.com/es/inmueble/piso-de-temporada-en-alquiler-en-calle-terol-vila-de-gracia-gracia",
+   "https://solfinc.com/es/inmueble/plaza-de-parking-en-alquiler-en-la-calle-del-rossello-sagrada-familia",
    "https://solfinc.com/es/inmueble/garaje-en-alquiler-en-calle-de-valencia-497-barcelona",
    "https://solfinc.com/es/inmueble/maravilloso-piso-en-alquiler-en-xucla-ciudad-vella"
   ]
@@ -6480,8 +6481,8 @@
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
