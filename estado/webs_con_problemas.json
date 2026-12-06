@@ -23,7 +23,7 @@
  "13934": {
   "desde": "06/12 18:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -51,7 +51,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 241,
+  "fallos": 242,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
