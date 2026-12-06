@@ -23,21 +23,21 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 244,
+  "fallos": 245,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 219,
+  "fallos": 220,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
  "4685": {
   "desde": "05/12 12:22",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 31,
+  "fallos": 32,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
