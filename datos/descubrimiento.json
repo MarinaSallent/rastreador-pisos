@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://en.m.wikipedia.org/wiki/Lady_Gaga",
-   "https://es.m.wikipedia.org/wiki/Lady_Gaga",
-   "https://www.youtube.com/channel/UCNL1ZadSjHpjm4q9j2sVtOA",
-   "https://www.ladygaga.com/",
-   "https://www.vogue.es/tags/lady-gaga"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
