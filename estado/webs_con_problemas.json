@@ -16,7 +16,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 277,
+  "fallos": 278,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -26,13 +26,6 @@
   "fallos": 194,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
- },
- "13934": {
-  "desde": "06/12 18:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 11,
-  "nombre": "DP Real Estate",
-  "url": "https://dprealestate.es/en/rent-en/"
  },
  "237": {
   "desde": "27/11 19:54",
@@ -44,7 +37,7 @@
  "3122": {
   "desde": "07/12 02:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -72,7 +65,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 248,
+  "fallos": 249,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
