@@ -38,8 +38,8 @@
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
-   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
+   "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
    "https://fincassole.com/property/piso-en-piso-recin-reformado-08922",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F&format=xml"
@@ -2874,13 +2874,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina"
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born"
   ]
  },
  "2763": {
@@ -4891,13 +4891,25 @@
  },
  "6388": {
   "desde": 1795334389.2434797,
-  "ultimo_nuevo": 1796079809.868394,
+  "ultimo_nuevo": 1796684831.7106922,
   "urls": [
+   "https://aproperties.es/barcelona/el-gotic/piso-de-71-m2-con-vistas-en-alquiler-en-el-gotic-barcelona",
+   "https://aproperties.es/barcelona/pedralbes/ab2612002-piso-de-230-m2-con-terraza-aparcamiento-piscina-y-vistas-en-alquiler-en-pedralbes-barcelona",
+   "https://aproperties.es/barcelona/el-raval/piso-de-70-m2-con-piscina-en-alquiler-en-el-raval-barcelona",
+   "https://aproperties.es/barcelona/montjuic/piso-de-47-m2-en-alquiler-en-montjuic-barcelona",
+   "https://aproperties.es/barcelona/el-besos-i-el-maresme/piso-de-195-m2-con-terraza-y-sea-views-en-alquiler-en-el-besos-i-el-maresme-barcelona",
+   "https://aproperties.es/barcelona/eixample-esquerra/piso-de-139-m2-con-aparcamiento-y-vistas-en-alquiler-en-eixample-esquerra-barcelona",
+   "https://aproperties.es/mataro/piso-de-73-m2-con-terraza-aparcamiento-piscina-y-sea-views-en-alquiler-en-mataro",
+   "https://aproperties.es/barcelona/el-putxet-i-farro/piso-de-75-m2-en-alquiler-en-el-putget-i-farro-barcelona",
+   "https://aproperties.es/barcelona/eixample-esquerra/piso-de-130-m2-con-terraza-y-vistas-en-alquiler-en-eixample-esquerra-barcelona",
+   "https://aproperties.es/barcelona/la-sagrada-familia/ab2612012-piso-de-91-m2-con-vistas-en-alquiler-en-la-sagrada-familia-barcelona",
+   "https://aproperties.es/barcelona/la-sagrada-familia/piso-de-91-m2-con-vistas-en-alquiler-en-la-sagrada-familia-barcelona",
    "https://aproperties.es/viladecans/piso-de-60-m2-con-terraza-y-vistas-en-alquiler-en-viladecans",
    "https://aproperties.es/barcelona/les-corts/piso-de-95-m2-con-piscina-y-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/sarria/piso-de-65-m2-con-aparcamiento-en-alquiler-en-sarria-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-la-bonanova/piso-de-64-m2-en-alquiler-en-sant-gervasi-la-bonanova-barcelona",
    "https://aproperties.es/badalona/piso-de-102-m2-con-terraza-aparcamiento-piscina-y-sea-views-en-alquiler-en-badalona",
+   "https://aproperties.es/barcelona/lhospitalet-pl-europa/piso-de-82-m2-con-terraza-aparcamiento-y-vistas-en-alquiler-en-l-hospitalet-pl-europa-barcelona",
    "https://aproperties.es/barcelona/eixample-esquerra/piso-de-50-m2-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/mataro/piso-de-65-m2-con-piscina-y-sea-views-en-alquiler-en-mataro",
    "https://aproperties.es/barcelona/pedralbes/piso-de-210-m2-con-terraza-aparcamiento-piscina-y-vistas-en-alquiler-en-pedralbes-barcelona",
@@ -5641,8 +5653,8 @@
   "urls": [
    "https://durancarasso.es/barcelona/sagrada-familia/oficina-de-230-m2-en-alquiler-en-sagrada-familia-barcelona",
    "https://durancarasso.es/barcelona/22-arroba/edificio-de-4334-m2-en-alquiler-en-22-barcelona",
-   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-43-m2-en-alquiler-en-sagrada-familia-barcelona",
-   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-42-m2-en-alquiler-en-sagrada-familia-barcelona"
+   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-42-m2-en-alquiler-en-sagrada-familia-barcelona",
+   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-43-m2-en-alquiler-en-sagrada-familia-barcelona"
   ]
  },
  "7922": {
@@ -5929,8 +5941,8 @@
    "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
    "https://iadespana.es/anuncios/l-hospitalet-de-llobregat_08/alquiler",
-   "https://iadespana.es/anuncios/sitges_08/alquiler",
    "https://iadespana.es/anuncios/san-andres-del-rabanedo_24/alquiler",
+   "https://iadespana.es/anuncios/sitges_08/alquiler",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-pego-117m2/r175133",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-3-habitaciones-simancas-55m2/r174989",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-ibiza-60m2/r175761",
@@ -6489,13 +6501,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
