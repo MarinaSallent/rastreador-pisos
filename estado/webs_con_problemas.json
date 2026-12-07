@@ -16,7 +16,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 203,
+  "fallos": 204,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
