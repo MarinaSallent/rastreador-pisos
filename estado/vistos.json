@@ -410,7 +410,6 @@
    "https://capolra.com/es/alquiler/ref-5338",
    "https://capolra.com/es/alquiler/ref-5320",
    "https://capolra.com/es/alquiler/ref-3716",
-   "https://capolra.com/es/alquiler/ref-5048",
    "https://capolra.com/es/alquiler/ref-5030",
    "https://capolra.com/es/alquiler/ref-4801",
    "https://capolra.com/es/alquiler/ref-4247",
@@ -482,6 +481,7 @@
    "https://capolra.com/es/alquiler/ref-8435",
    "https://capolra.com/es/alquiler/ref-1428",
    "https://capolra.com/es/alquiler/ref-6870",
+   "https://capolra.com/es/alquiler/ref-5048",
    "https://capolra.com/es/alquiler/ref-1344",
    "https://capolra.com/es/alquiler/ref-4729",
    "https://capolra.com/es/alquiler/ref-1029",
@@ -1268,8 +1268,9 @@
  },
  "1223": {
   "desde": 1795273889.4975991,
-  "ultimo_nuevo": 1796389656.8721857,
+  "ultimo_nuevo": 1796638275.759095,
   "urls": [
+   "https://doncasa.com/propiedad-alquiler/oficina-barcelona-capital-refbajc4355-1-70034976551.500869",
    "https://doncasa.com/propiedad-alquiler/local-barcelona-capital-refbajc4355-70066865222.500869",
    "https://doncasa.com/propiedad-alquiler/oficina-barcelona-capital-refbajc4281-70060954712.500869",
    "https://doncasa.com/propiedad-alquiler/atico-badalona-refbaea4325-62570371246.500869",
@@ -6480,13 +6481,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
