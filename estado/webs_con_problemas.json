@@ -23,7 +23,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 298,
+  "fallos": 299,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -37,7 +37,7 @@
  "4685": {
   "desde": "05/12 12:22",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 87,
+  "fallos": 88,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
