@@ -1,11 +1,4 @@
 {
- "1112": {
-  "desde": "08/12 09:12",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 6,
-  "nombre": "Cleries Administració Finques",
-  "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
