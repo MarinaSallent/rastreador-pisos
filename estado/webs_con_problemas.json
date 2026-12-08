@@ -44,7 +44,7 @@
  "4685": {
   "desde": "05/12 12:22",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 98,
+  "fallos": 99,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
