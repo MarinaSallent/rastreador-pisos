@@ -34,17 +34,24 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
+ "4391": {
+  "desde": "09/12 12:14",
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by NewConnectionErr",
+  "fallos": 6,
+  "nombre": "Fincas Transfer",
+  "url": "https://www.fincastransfer.com/alquiler-de-inmuebles"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 317,
+  "fallos": 318,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 32,
+  "fallos": 33,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
