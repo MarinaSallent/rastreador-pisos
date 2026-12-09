@@ -30,7 +30,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 294,
+  "fallos": 295,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -44,7 +44,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 47,
+  "fallos": 48,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
