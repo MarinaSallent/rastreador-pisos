@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://lyrics.lyricfind.com/lyrics/michael-jackson-heal-the-world-1",
-   "https://b.azlyrics.com/?u=/lyrics/michaeljackson/healtheworld.html",
-   "https://www.youtube.com/watch?v=GBATSkfpOTc",
-   "https://www.letras.mus.br/michael-jackson/64241/",
-   "https://genius.com/Michael-jackson-heal-the-world-lyrics?referent_id=4504231"
+   "https://practicatest.cl/blog/normativa-de-transito/como-calcular-distancia-frenado",
+   "https://club.autodoc.es/magazin/que-es-la-distancia-de-frenado-y-como-calcularla",
+   "https://calculadoradora.com/calculadoras/movilidad/distancia-frenado",
+   "https://practicatest.com/preguntas/qB/la-distancia-de-frenado-es/aJyXpg==?s=0",
+   "https://fundacionavata.org/blog/como-calcular-la-distancia-de-frenado/"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -1287,8 +1287,17 @@
   "web": "https://www.finquesbou.es/"
  },
  "bourgeois": {
+  "candidatas": [
+   "https://www.instagram.com/accounts/onetap/",
+   "https://translate.yandex.com/en/dictionary/English-Russian/instagram.com%2Fnyxbcat",
+   "https://instapeep.com/es/instagram-profile-viewer",
+   "https://inflact.com/es/tools/instagram-search/",
+   "https://megastory.org/es/instagram-finder"
+  ],
+  "consulta": "\"Bourgeois Agency\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Bourgeois Agency",
+  "puntos": 0.0,
   "web": "https://www.ebourgeois.com",
   "web_dada": "https://www.ebourgeois.com"
  },
