@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://web.icam.es/actualidad/notificaciones-a-colegiados/",
-   "https://web.icam.es/",
-   "https://usuari.enotum.cat/webCiutada/login?codiOrganisme=1&locale=es",
-   "https://sede.seg-social.gob.es/wps/portal/sede/sede/Inicio/NotificacionesTelematicas/%21ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ3NTAwtDQx93A08XQ0cQ329Qy2NA43dDQz1g1OL9QuyHRUBBifjYQ%21%21/",
-   "https://masc.icam.es/plataforma-de-certificacion-landing/"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -1287,17 +1278,8 @@
   "web": "https://www.finquesbou.es/"
  },
  "bourgeois": {
-  "candidatas": [
-   "https://festivalcinemadrid.es/",
-   "https://www.planomato.com/es/madrid/p/festival-cine-madrid-2026",
-   "https://festivalcinemadrid.es/el-festival/",
-   "https://observatorio.clusteraudiovisualmadrid.es/evento/35o-edicion-del-festival-de-cine-de-madrid-pnr-2026/",
-   "https://www.youtube.com/festivalcinepnr"
-  ],
-  "consulta": "\"Bourgeois Agency\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Bourgeois Agency",
-  "puntos": 0.0,
   "web": "https://www.ebourgeois.com",
   "web_dada": "https://www.ebourgeois.com"
  },
