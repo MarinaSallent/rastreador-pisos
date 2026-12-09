@@ -1,8 +1,15 @@
 {
+ "11520": {
+  "desde": "09/12 12:29",
+  "error": "SSLError: HTTPSConnectionPool(host='pisoforum.com', port=443): Max retries exceeded with url: /seguros-alquiler (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALE",
+  "fallos": 6,
+  "nombre": "Piso Forum Real Estate SL",
+  "url": "https://pisoforum.com/seguros-alquiler"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 313,
+  "fallos": 314,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -62,10 +69,17 @@
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
+ "9688": {
+  "desde": "09/12 12:29",
+  "error": "SSLError: HTTPSConnectionPool(host='lainmobarcelona.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALER",
+  "fallos": 6,
+  "nombre": "Trize Inmo (2 oficinas)",
+  "url": "https://lainmobarcelona.com/alquiler/"
+ },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 315,
+  "fallos": 316,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
