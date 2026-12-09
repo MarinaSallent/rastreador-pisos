@@ -1067,7 +1067,7 @@
  },
  "1160": {
   "desde": 1795309694.7506578,
-  "ultimo_nuevo": 1796212477.722711,
+  "ultimo_nuevo": 1796819035.1743693,
   "urls": [
    "https://immomax.es/es/alquiler/ref-2083",
    "https://immomax.es/es/alquiler/ref-2403",
@@ -1106,6 +1106,7 @@
    "https://immomax.es/es/alquiler/ref-18424",
    "https://immomax.es/es/alquiler/ref-18428",
    "https://immomax.es/es/alquiler/ref-18452",
+   "https://immomax.es/es/alquiler/ref-18461",
    "https://immomax.es/es/alquiler/ref-8991",
    "https://immomax.es/es/alquiler/ref-18342",
    "https://immomax.es/es/alquiler/ref-18456",
@@ -5489,6 +5490,7 @@
   "desde": 1795273908.0031245,
   "ultimo_nuevo": 1795289057.203037,
   "urls": [
+   "https://martbel.com/immobles/piso-en-balmes-amueblado?portfolioCats=15",
    "https://martbel.com/immobles/29596?portfolioCats=15",
    "https://martbel.com/immobles/piso-en-cornella?portfolioCats=15",
    "https://martbel.com/immobles/precioso-piso-duplex-todo-exterior?portfolioCats=15",
@@ -5545,7 +5547,6 @@
    "https://martbel.com/immobles/piso-en-perfecto-estado-2?portfolioCats=15",
    "https://martbel.com/immobles/piso-en-sant-cugat-lista-para-entrar?portfolioCats=15",
    "https://martbel.com/immobles/piso-con-encanto?portfolioCats=15",
-   "https://martbel.com/immobles/piso-en-balmes-amueblado?portfolioCats=15",
    "https://martbel.com/immobles/piso-en-la-calle-corcega?portfolioCats=15",
    "https://martbel.com/immobles/despatx-sarria-sant-gervasi?portfolioCats=15",
    "https://martbel.com/immobles/piso-para-entrar-vivir-consell-cent?portfolioCats=15",
@@ -6531,13 +6532,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/113079224"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
