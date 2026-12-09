@@ -8,8 +8,8 @@
  },
  "12889": {
   "desde": "27/11 13:24",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Max retries exceeded with url: /inmuebles/alquiler (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 336,
+  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
+  "fallos": 337,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -23,7 +23,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 321,
+  "fallos": 322,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -51,7 +51,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 25,
+  "fallos": 26,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
