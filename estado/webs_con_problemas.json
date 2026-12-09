@@ -30,16 +30,9 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 280,
+  "fallos": 281,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "4256": {
-  "desde": "09/12 04:38",
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.finquescatalonia.es/villas-de-alquiler.html",
-  "fallos": 6,
-  "nombre": "Finques Catalonia (2 oficinas)",
-  "url": "https://www.finquescatalonia.es/villas-de-alquiler.html"
  },
  "4685": {
   "desde": "05/12 12:22",
@@ -58,7 +51,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
