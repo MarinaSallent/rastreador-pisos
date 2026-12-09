@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.linguaforum.eu/",
-   "https://www.linguaforum.eu/es/traductor-oficial-catalan/",
-   "https://www.linguaforum.eu/es/listado-de-precios/",
-   "https://www.linguaforum.eu/es/traducciones-lleida.htm",
-   "https://www.linguaforum.eu/ciekawostki-o-jezyku-angielskim/"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
