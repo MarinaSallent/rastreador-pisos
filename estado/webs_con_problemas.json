@@ -23,14 +23,14 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 342,
+  "fallos": 343,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 295,
+  "fallos": 296,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -40,13 +40,6 @@
   "fallos": 329,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "7665": {
-  "desde": "08/12 15:48",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 48,
-  "nombre": "Rices Inmobiliaria",
-  "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
  "9498": {
   "desde": "26/11 14:29",
