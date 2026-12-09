@@ -9,7 +9,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 315,
+  "fallos": 316,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -30,7 +30,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 328,
+  "fallos": 329,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -43,8 +43,8 @@
  },
  "4391": {
   "desde": "09/12 12:14",
-  "error": "SSLError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by SSLError(SSLError(1, '[",
-  "fallos": 8,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by NewConnectionErr",
+  "fallos": 9,
   "nombre": "Fincas Transfer",
   "url": "https://www.fincastransfer.com/alquiler-de-inmuebles"
  },
