@@ -34,8 +34,8 @@
   "desde": 1795282404.4260767,
   "ultimo_nuevo": 1796079819.7394938,
   "urls": [
-   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
+   "https://fincassole.com/property/local-comercial-en-local-comercial-difano-de-72-m-a-pie-d",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
    "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
@@ -3700,7 +3700,7 @@
  },
  "4681": {
   "desde": 1795273903.15812,
-  "ultimo_nuevo": 1796401058.6854227,
+  "ultimo_nuevo": 1796830172.0147052,
   "urls": [
    "https://nolkersconsulting.com/inmuebles/tipo-de-inmueble",
    "https://nolkersconsulting.com/inmuebles/arenys-de-mar",
@@ -3772,12 +3772,12 @@
    "https://nolkersconsulting.com/inmuebles/sant-pere-sta-caterina-i-la-ribera",
    "https://nolkersconsulting.com/inmuebles/zona-franca-port",
    "https://nolkersconsulting.com/inmuebles/en-buen-estado",
+   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-con-instalaciones-completas/20491502",
    "https://nolkersconsulting.com/inmueble/nave-industrial-en-alquiler-en-celra/27152713",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-polinya/27160934",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27158898",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27159328",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-l-hospitalet-de-llobregat/23969319",
-   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-sabadell/25302157",
    "https://nolkersconsulting.com/inmuebles/agencia-de-viajes",
    "https://nolkersconsulting.com/inmuebles/bar-de-copas",
    "https://nolkersconsulting.com/inmuebles/bloque-de-apartamentos",
@@ -3813,6 +3813,7 @@
    "https://nolkersconsulting.com/inmuebles/tienda-de-suministros-de-jardineriapiscina",
    "https://nolkersconsulting.com/inmuebles/isla-de-formentera",
    "https://nolkersconsulting.com/inmuebles/cesion-de-cuotas",
+   "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-sabadell/25302157",
    "https://nolkersconsulting.com/inmueble/nave-industrial-nueva-a-estrenar/25302040",
    "https://nolkersconsulting.com/inmueble/nave-industrial-en-alquiler-en-sabadell/25302280",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-sabadell/25302936",
@@ -5815,8 +5816,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-galdar-61390-78232",
    "https://solvia.es/es/propiedades/alquilar/locales-martorell-34583-43217",
    "https://solvia.es/es/propiedades/alquilar/locales-cartagena-79562-101453",
@@ -6539,13 +6540,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
