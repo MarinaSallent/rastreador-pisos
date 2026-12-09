@@ -20,6 +20,13 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
+ "13588": {
+  "desde": "09/12 01:09",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
+  "fallos": 6,
+  "nombre": "Gescym",
+  "url": "https://www.gescym.com/alquileres/"
+ },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
@@ -51,7 +58,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
@@ -65,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 308,
+  "fallos": 309,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
