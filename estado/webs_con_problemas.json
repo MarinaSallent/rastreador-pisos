@@ -2,7 +2,7 @@
  "11520": {
   "desde": "09/12 12:29",
   "error": "SSLError: HTTPSConnectionPool(host='pisoforum.com', port=443): Max retries exceeded with url: /seguros-alquiler (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALE",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Piso Forum Real Estate SL",
   "url": "https://pisoforum.com/seguros-alquiler"
  },
@@ -43,8 +43,8 @@
  },
  "4391": {
   "desde": "09/12 12:14",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by NewConnectionErr",
-  "fallos": 6,
+  "error": "SSLError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by SSLError(SSLError(1, '[",
+  "fallos": 7,
   "nombre": "Fincas Transfer",
   "url": "https://www.fincastransfer.com/alquiler-de-inmuebles"
  },
@@ -58,7 +58,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 35,
+  "fallos": 36,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
