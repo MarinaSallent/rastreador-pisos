@@ -44,7 +44,7 @@
  "4391": {
   "desde": "09/12 12:14",
   "error": "SSLError: HTTPSConnectionPool(host='www.fincastransfer.com', port=443): Max retries exceeded with url: /alquiler-de-inmuebles (Caused by SSLError(SSLError(1, '[",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Transfer",
   "url": "https://www.fincastransfer.com/alquiler-de-inmuebles"
  },
