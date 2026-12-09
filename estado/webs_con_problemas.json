@@ -23,7 +23,7 @@
  "13588": {
   "desde": "09/12 01:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -44,7 +44,7 @@
  "4685": {
   "desde": "05/12 12:22",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 120,
+  "fallos": 121,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
