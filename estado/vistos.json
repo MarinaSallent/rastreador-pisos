@@ -38,8 +38,8 @@
    "https://fincassole.com/property/local-comercial-en-plaza-de-sagarra-cerca-rambla",
    "https://fincassole.com/property/piso-en-08020",
    "https://fincassole.com/property/piso-en-oportunidad-en-santa-coloma",
-   "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
    "https://fincassole.com/property/local-comercial-en-calle-doctor-torras-i-bages-08922",
+   "https://fincassole.com/property/piso-en-piso-de-4-habitaciones-08922",
    "https://fincassole.com/property/piso-en-piso-recin-reformado-08922",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F",
    "https://fincassole.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffincassole.com%2Falquiler%2F&format=xml"
@@ -2896,13 +2896,13 @@
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample"
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina"
   ]
  },
  "2763": {
@@ -4922,8 +4922,10 @@
  },
  "6388": {
   "desde": 1795334389.2434797,
-  "ultimo_nuevo": 1796684831.7106922,
+  "ultimo_nuevo": 1796857797.8868995,
   "urls": [
+   "https://aproperties.es/barcelona/el-raval/piso-de-61-m2-con-vistas-en-alquiler-en-el-raval-barcelona",
+   "https://aproperties.es/barcelona/el-raval/piso-de-62-m2-con-vistas-en-alquiler-en-el-raval-barcelona",
    "https://aproperties.es/barcelona/el-gotic/piso-de-71-m2-con-vistas-en-alquiler-en-el-gotic-barcelona",
    "https://aproperties.es/barcelona/el-raval/piso-de-70-m2-con-piscina-en-alquiler-en-el-raval-barcelona",
    "https://aproperties.es/barcelona/montjuic/piso-de-47-m2-en-alquiler-en-montjuic-barcelona",
@@ -4934,6 +4936,7 @@
    "https://aproperties.es/barcelona/eixample-esquerra/piso-de-130-m2-con-terraza-y-vistas-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/barcelona/la-sagrada-familia/ab2612012-piso-de-91-m2-con-vistas-en-alquiler-en-la-sagrada-familia-barcelona",
    "https://aproperties.es/barcelona/la-sagrada-familia/piso-de-91-m2-con-vistas-en-alquiler-en-la-sagrada-familia-barcelona",
+   "https://aproperties.es/barcelona/sant-gervasi-galvany/atico-de-95-m2-con-terraza-y-vistas-en-alquiler-en-sant-gervasi-galvany-barcelona",
    "https://aproperties.es/viladecans/piso-de-60-m2-con-terraza-y-vistas-en-alquiler-en-viladecans",
    "https://aproperties.es/barcelona/les-corts/piso-de-95-m2-con-piscina-y-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-la-bonanova/piso-de-64-m2-en-alquiler-en-sant-gervasi-la-bonanova-barcelona",
@@ -5686,8 +5689,8 @@
   "urls": [
    "https://durancarasso.es/barcelona/sagrada-familia/oficina-de-230-m2-en-alquiler-en-sagrada-familia-barcelona",
    "https://durancarasso.es/barcelona/22-arroba/edificio-de-4334-m2-en-alquiler-en-22-barcelona",
-   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-43-m2-en-alquiler-en-sagrada-familia-barcelona",
-   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-42-m2-en-alquiler-en-sagrada-familia-barcelona"
+   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-42-m2-en-alquiler-en-sagrada-familia-barcelona",
+   "https://durancarasso.es/barcelona/sagrada-familia/local-comercial-de-43-m2-en-alquiler-en-sagrada-familia-barcelona"
   ]
  },
  "7922": {
@@ -5817,8 +5820,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-viladecans-163170-200924",
    "https://solvia.es/es/propiedades/alquilar/locales-vilanova-i-la-geltru-184315-223312",
    "https://solvia.es/es/propiedades/alquilar/locales-sevilla-220861-268106",
-   "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
+   "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
    "https://solvia.es/es/propiedades/alquilar/locales-alcala-de-xivert-17880-20412",
    "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
@@ -5827,8 +5830,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-galdar-61390-78232",
    "https://solvia.es/es/propiedades/alquilar/locales-martorell-34583-43217",
    "https://solvia.es/es/propiedades/alquilar/locales-cartagena-79562-101453",
@@ -5917,8 +5920,9 @@
  },
  "8564": {
   "desde": 1795273910.0491633,
-  "ultimo_nuevo": 1796822369.5936706,
+  "ultimo_nuevo": 1796857807.9742827,
   "urls": [
+   "https://iadespana.es/anuncio/inmueble-comercial-alquiler-3-habitaciones-barcelona-160m2/r175952",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-alicante-alacant-107m2/r173079",
    "https://iadespana.es/anuncio/piso-alquiler-3-habitaciones-madrid-120m2/r176127",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-benidorm-115m2/r176125",
@@ -5948,7 +5952,6 @@
    "https://iadespana.es/anuncio/casa-alquiler-5-habitaciones-vallromanes-289m2/r175409",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-8-habitaciones-orihuela-2000m2/r166756",
    "https://iadespana.es/anuncio/piso-alquiler-6-habitaciones-sant-andreu-de-llavaneres-284m2/r174947",
-   "https://iadespana.es/anuncio/inmueble-comercial-alquiler-linares-905m2/r175062",
    "https://iadespana.es/anuncios/barcelona-08/alquiler",
    "https://iadespana.es/anuncios/madrid-28/alquiler",
    "https://iadespana.es/anuncios/leon-24/alquiler",
@@ -5989,6 +5992,7 @@
    "https://iadespana.es/anuncios/murcia_30/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
    "https://iadespana.es/anuncios/sitges_08/alquiler",
+   "https://iadespana.es/anuncio/inmueble-comercial-alquiler-linares-905m2/r175062",
    "https://iadespana.es/anuncio/piso-alquiler-1-habitacion-leon-60m2/r174887",
    "https://iadespana.es/anuncios/denia_03/alquiler",
    "https://iadespana.es/anuncio/piso-alquiler-4-habitaciones-llanos-de-alba-84m2/r174665",
@@ -6553,11 +6557,11 @@
   "urls": [
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
