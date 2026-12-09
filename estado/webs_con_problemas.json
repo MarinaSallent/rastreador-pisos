@@ -16,14 +16,14 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 266,
+  "fallos": 267,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 338,
+  "fallos": 339,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -44,7 +44,7 @@
  "7665": {
   "desde": "08/12 15:48",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by ConnectTimeoutError(<HT",
-  "fallos": 45,
+  "fallos": 46,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
