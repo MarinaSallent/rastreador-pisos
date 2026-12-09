@@ -72,7 +72,7 @@
  "9688": {
   "desde": "09/12 12:29",
   "error": "SSLError: HTTPSConnectionPool(host='lainmobarcelona.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALER",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Trize Inmo (2 oficinas)",
   "url": "https://lainmobarcelona.com/alquiler/"
  },
