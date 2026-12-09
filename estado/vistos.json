@@ -1537,11 +1537,13 @@
  },
  "12911": {
   "desde": 1795362762.25174,
+  "ultimo_nuevo": 1796817873.9183733,
   "urls": [
    "https://inmoolaya.com/servicios/1224/reformas-integrales-de-locales",
    "https://inmoolaya.com/modules/properties/set-view.php?v=box&url=%2Fpropiedades-alquiler%2F",
    "https://inmoolaya.com/modules/properties/set-view.php?v=list&url=%2Fpropiedades-alquiler%2F",
    "https://inmoolaya.com/mapa-de-propiedades?st%5B%5D=4",
+   "https://inmoolaya.com/propiedad/13194/bar-restaurante/alquiler/espana/barcelona/barcelona/camp-de-l-arpa",
    "https://inmoolaya.com/propiedad/13064/alquiler-local-comercial-barcelona",
    "https://inmoolaya.com/propiedad/13053/alquiler-local-comercial-en-sant-marti-barcelona",
    "https://inmoolaya.com/propiedad/13020/alquiler-oficina-barcelona",
@@ -2591,20 +2593,21 @@
  },
  "1480": {
   "desde": 1795273894.0725265,
-  "ultimo_nuevo": 1795788225.511493,
+  "ultimo_nuevo": 1796817836.3566551,
   "urls": [
    "https://basmifinques.com/inmuebles?gestion=2",
    "https://basmifinques.com/oficinadespacho-alquiler-lesseps-2-gracia-barcelona-2212",
    "https://basmifinques.com/piso-alquiler-raval-36-ciutat-vella-barcelona-2186",
    "https://basmifinques.com/piso-alquiler-montcada-29-ciutat-vella-barcelona-2231",
+   "https://basmifinques.com/piso-alquiler-corsega-405-gracia-barcelona-2232",
    "https://basmifinques.com/piso-alquiler-montmany-37-gracia-barcelona-2227",
    "https://basmifinques.com/piso-alquiler-rossello-324-eixample-barcelona-2219",
    "https://basmifinques.com/piso-alquiler-g-v-corts-catalanes-757-eixample-barcelona-2207",
-   "https://basmifinques.com/piso-alquiler-augusta-147-sarria-sant-gervasi-barcelona-2224",
    "https://basmifinques.com/oficinadespacho-alquiler-tamarit-187-eixample-barcelona-2158",
    "https://basmifinques.com/local-alquiler-sant-antoni-90-ciutat-vella-barcelona-2178",
    "https://basmifinques.com/oficinadespacho-alquiler-diagonal-449-eixample-barcelona-2200",
    "https://basmifinques.com/local-alquiler-valencia-191-eixample-barcelona-2226",
+   "https://basmifinques.com/piso-alquiler-augusta-147-sarria-sant-gervasi-barcelona-2224",
    "https://basmifinques.com/inmuebles/maps?gestion=2"
   ]
  },
@@ -6533,8 +6536,8 @@
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
