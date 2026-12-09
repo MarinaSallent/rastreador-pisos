@@ -794,10 +794,11 @@
  },
  "11304": {
   "desde": 1795364506.937215,
-  "ultimo_nuevo": 1796811617.9617884,
+  "ultimo_nuevo": 1796814578.0720048,
   "urls": [
    "https://gesercat.net/inmuebles/tipo-de-inmueble",
    "https://gesercat.net/inmuebles/banyeres-del-penedes",
+   "https://gesercat.net/inmuebles/cerdanyola-del-valles",
    "https://gesercat.net/inmuebles/la-bisbal-del-penedes",
    "https://gesercat.net/inmuebles/molins-de-rei",
    "https://gesercat.net/inmuebles/roda-de-bera",
@@ -6524,13 +6525,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
