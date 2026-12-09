@@ -16,14 +16,14 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 257,
+  "fallos": 258,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 331,
+  "fallos": 332,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -61,13 +61,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "9688": {
-  "desde": "09/12 12:29",
-  "error": "SSLError: HTTPSConnectionPool(host='lainmobarcelona.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALER",
-  "fallos": 7,
-  "nombre": "Trize Inmo (2 oficinas)",
-  "url": "https://lainmobarcelona.com/alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
