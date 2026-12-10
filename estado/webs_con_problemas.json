@@ -58,7 +58,7 @@
  "12970": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='prishouse.com', port=443): Max retries exceeded with url: /categoria/alquilar/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Pris House SL",
   "url": "https://prishouse.com/categoria/alquilar/"
  },
@@ -107,7 +107,7 @@
  "4549": {
   "desde": "10/12 16:06",
   "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Jordi Vila Balaguer",
   "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
  },
@@ -121,14 +121,14 @@
  "5809": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='eurekaimmobles.com', port=443): Max retries exceeded with url: /property-category/en-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Eureka Immobles",
   "url": "https://eurekaimmobles.com/property-category/en-alquiler/"
  },
  "6280": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
