@@ -2,7 +2,7 @@
  "10271": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -19,13 +19,6 @@
   "fallos": 12,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
- "1112": {
-  "desde": "10/12 19:11",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 7,
-  "nombre": "Cleries Administració Finques",
-  "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
  "1203": {
   "desde": "27/11 19:55",
@@ -79,7 +72,7 @@
  "13555": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -128,7 +121,7 @@
  "4992": {
   "desde": "10/12 19:41",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivalco.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Vivalco Europa S.l (2 oficinas)",
   "url": "https://www.vivalco.com/properties/?status=928&type=406"
  },
