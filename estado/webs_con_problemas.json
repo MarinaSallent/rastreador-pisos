@@ -44,7 +44,7 @@
  "12533": {
   "desde": "10/12 16:07",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -93,7 +93,7 @@
  "13840": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -149,7 +149,7 @@
  "6595": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -170,7 +170,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 353,
+  "fallos": 354,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
