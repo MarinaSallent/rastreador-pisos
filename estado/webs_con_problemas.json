@@ -44,7 +44,7 @@
  "7665": {
   "desde": "09/12 23:40",
   "error": "SSLError: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by SSLError(SSLCertVerificationE",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Rices Inmobiliaria",
   "url": "https://www.inmobiliariarices.com/alquiler.php"
  },
