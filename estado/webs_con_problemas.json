@@ -48,13 +48,6 @@
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
- "7665": {
-  "desde": "09/12 23:40",
-  "error": "SSLError: HTTPSConnectionPool(host='www.inmobiliariarices.com', port=443): Max retries exceeded with url: /alquiler.php (Caused by SSLError(SSLCertVerificationE",
-  "fallos": 10,
-  "nombre": "Rices Inmobiliaria",
-  "url": "https://www.inmobiliariarices.com/alquiler.php"
- },
  "9498": {
   "desde": "26/11 14:29",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
