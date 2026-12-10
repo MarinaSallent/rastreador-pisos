@@ -107,9 +107,16 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 319,
+  "fallos": 320,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
+ },
+ "4992": {
+  "desde": "10/12 19:41",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivalco.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Vivalco Europa S.l (2 oficinas)",
+  "url": "https://www.vivalco.com/properties/?status=928&type=406"
  },
  "5809": {
   "desde": "10/12 16:06",
@@ -121,7 +128,7 @@
  "6280": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -142,14 +149,14 @@
  "6595": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
@@ -163,7 +170,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 355,
+  "fallos": 356,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
