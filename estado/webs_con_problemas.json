@@ -2,7 +2,7 @@
  "10271": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -142,7 +142,7 @@
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
