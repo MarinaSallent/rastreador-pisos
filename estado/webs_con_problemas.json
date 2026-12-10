@@ -41,17 +41,10 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
- "13555": {
-  "desde": "10/12 16:06",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 15,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
- },
  "2101": {
   "desde": "10/12 19:56",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.catrealestate.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Cat Real Estate SL",
   "url": "https://www.catrealestate.com/es/viviendas-lujo-barcelona/alquiler"
  },
@@ -82,13 +75,6 @@
   "fallos": 362,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "7303": {
-  "desde": "10/12 16:06",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 17,
-  "nombre": "Dinmo",
-  "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
  "9498": {
   "desde": "26/11 14:29",
