@@ -65,7 +65,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 303,
+  "fallos": 304,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -104,26 +104,12 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "4549": {
-  "desde": "10/12 19:56",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
-  "nombre": "Jordi Vila Balaguer",
-  "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
- },
  "4992": {
   "desde": "10/12 19:41",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.vivalco.com', port=443): Read timed out. (read timeout=20)",
   "fallos": 7,
   "nombre": "Vivalco Europa S.l (2 oficinas)",
   "url": "https://www.vivalco.com/properties/?status=928&type=406"
- },
- "6280": {
-  "desde": "10/12 16:06",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 17,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6476": {
   "desde": "10/12 16:06",
@@ -163,7 +149,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 358,
+  "fallos": 359,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
