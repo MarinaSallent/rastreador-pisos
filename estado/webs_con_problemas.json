@@ -23,7 +23,7 @@
  "1112": {
   "desde": "10/12 17:56",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Cleries Administració Finques",
   "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
@@ -86,7 +86,7 @@
  "13835": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
@@ -135,7 +135,7 @@
  "6476": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.solfinc.com', port=443): Max retries exceeded with url: /es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Grup Solfinc",
   "url": "https://www.solfinc.com/es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion=&alquiler=1&habitaciones=0&banos=0&price-min=40&price-max=1531000"
  },
