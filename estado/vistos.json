@@ -4196,12 +4196,6 @@
   "desde": 1795334370.108533,
   "ultimo_nuevo": 1796889018.1488817,
   "urls": [
-   "https://ficasso.com/es/barcelona/sants_montjuic/pisos/ref-1747",
-   "https://ficasso.com/es/barcelona/sarria_sant_gervasi/pisos/ref-1663",
-   "https://ficasso.com/es/barcelona/eixample/aticos/ref-1205",
-   "https://ficasso.com/es/barcelona/gracia/pisos/ref-1602",
-   "https://ficasso.com/es/barcelona/horta_guinardo/pisos/ref-2084",
-   "https://ficasso.com/es/barcelona/eixample/pisos/ref-1311",
    "https://ficasso.com/es/alquiler/ref-1052",
    "https://ficasso.com/es/alquiler/ref-1057",
    "https://ficasso.com/es/alquiler/ref-1205",
@@ -4210,6 +4204,12 @@
    "https://ficasso.com/es/alquiler/ref-2018",
    "https://ficasso.com/es/alquiler/ref-2072",
    "https://ficasso.com/es/alquiler/ref-2081",
+   "https://ficasso.com/es/barcelona/sants_montjuic/pisos/ref-1747",
+   "https://ficasso.com/es/barcelona/sarria_sant_gervasi/pisos/ref-1663",
+   "https://ficasso.com/es/barcelona/eixample/aticos/ref-1205",
+   "https://ficasso.com/es/barcelona/gracia/pisos/ref-1602",
+   "https://ficasso.com/es/barcelona/horta_guinardo/pisos/ref-2084",
+   "https://ficasso.com/es/barcelona/eixample/pisos/ref-1311",
    "https://ficasso.com/es/alquiler/ref-1151",
    "https://ficasso.com/es/alquiler/ref-1959",
    "https://ficasso.com/es/alquiler/ref-1146",
@@ -6564,13 +6564,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/113059615",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/111981871"
+   "https://akropolys.net/ad/111241851"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
