@@ -16,7 +16,7 @@
  "10916": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
@@ -93,7 +93,7 @@
  "13840": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -114,14 +114,14 @@
  "4549": {
   "desde": "10/12 16:06",
   "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Jordi Vila Balaguer",
   "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
  },
  "5809": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='eurekaimmobles.com', port=443): Max retries exceeded with url: /property-category/en-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Eureka Immobles",
   "url": "https://eurekaimmobles.com/property-category/en-alquiler/"
  },
@@ -149,7 +149,7 @@
  "6595": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
