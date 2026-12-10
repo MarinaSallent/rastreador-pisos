@@ -37,7 +37,7 @@
  "1223": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -93,7 +93,7 @@
  "13840": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -114,7 +114,7 @@
  "4549": {
   "desde": "10/12 16:06",
   "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Jordi Vila Balaguer",
   "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
  },
