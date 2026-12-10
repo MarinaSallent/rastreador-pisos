@@ -23,7 +23,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 385,
+  "fallos": 386,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -61,13 +61,6 @@
   "fallos": 321,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "6476": {
-  "desde": "10/12 16:06",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.solfinc.com', port=443): Max retries exceeded with url: /es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion",
-  "fallos": 9,
-  "nombre": "Grup Solfinc",
-  "url": "https://www.solfinc.com/es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion=&alquiler=1&habitaciones=0&banos=0&price-min=40&price-max=1531000"
  },
  "6584": {
   "desde": "29/11 03:50",
