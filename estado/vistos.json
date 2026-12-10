@@ -593,9 +593,9 @@
    "https://lucasfox.es/alquilar-vivienda/espana/costa-blanca/alicante/gran-alacant/casa-villa/alir73873.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/tetuan/ventilla-almenara/piso/madr74186.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/guindalera/piso/madr74167.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr28517.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/tetuan/ventilla-almenara/piso/madr73637.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/tetuan/valdeacederas/piso/madr74366.html",
-   "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr28517.html",
    "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr42671.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/cortes/piso/madr65933.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/la-seu/piso/valr59357.html",
@@ -6564,12 +6564,12 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633"
   ]
  },
