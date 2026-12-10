@@ -93,7 +93,7 @@
  "13840": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -135,14 +135,14 @@
  "6476": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.solfinc.com', port=443): Max retries exceeded with url: /es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Grup Solfinc",
   "url": "https://www.solfinc.com/es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion=&alquiler=1&habitaciones=0&banos=0&price-min=40&price-max=1531000"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 357,
+  "fallos": 358,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -156,7 +156,7 @@
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
