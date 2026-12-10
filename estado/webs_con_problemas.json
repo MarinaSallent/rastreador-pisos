@@ -2,7 +2,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 342,
+  "fallos": 343,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -47,13 +47,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "https://abarca.preview.softr.app/": {
-  "desde": "10/12 14:32",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://abarca.preview.softr.app/\", waiting until \"networkidle\"\n",
-  "fallos": 10,
-  "nombre": "Abarca",
-  "url": "https://abarca.preview.softr.app/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
