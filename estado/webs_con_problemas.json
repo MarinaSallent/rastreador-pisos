@@ -2,7 +2,7 @@
  "10271": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -16,28 +16,35 @@
  "10916": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
+ },
+ "1112": {
+  "desde": "10/12 16:36",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
+  "fallos": 6,
+  "nombre": "Cleries Administració Finques",
+  "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 345,
+  "fallos": 346,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
  "1223": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
  "12533": {
   "desde": "10/12 16:07",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -128,14 +135,14 @@
  "6280": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6476": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.solfinc.com', port=443): Max retries exceeded with url: /es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Grup Solfinc",
   "url": "https://www.solfinc.com/es/inmuebles-encontrados/?provincia=&poblacion=&ubicacion=&alquiler=1&habitaciones=0&banos=0&price-min=40&price-max=1531000"
  },
