@@ -2,7 +2,7 @@
  "10271": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -37,7 +37,7 @@
  "1223": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -65,7 +65,7 @@
  "12970": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='prishouse.com', port=443): Max retries exceeded with url: /categoria/alquilar/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Pris House SL",
   "url": "https://prishouse.com/categoria/alquilar/"
  },
@@ -128,7 +128,7 @@
  "5809": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='eurekaimmobles.com', port=443): Max retries exceeded with url: /property-category/en-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Eureka Immobles",
   "url": "https://eurekaimmobles.com/property-category/en-alquiler/"
  },
@@ -163,7 +163,7 @@
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
