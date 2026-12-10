@@ -9,7 +9,7 @@
  "10800": {
   "desde": "10/12 16:07",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -37,7 +37,7 @@
  "12533": {
   "desde": "10/12 16:07",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -51,7 +51,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 379,
+  "fallos": 380,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -114,7 +114,7 @@
  "5809": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='eurekaimmobles.com', port=443): Max retries exceeded with url: /property-category/en-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Eureka Immobles",
   "url": "https://eurekaimmobles.com/property-category/en-alquiler/"
  },
@@ -135,7 +135,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 355,
+  "fallos": 356,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
