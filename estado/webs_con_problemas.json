@@ -37,7 +37,7 @@
  "1223": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -79,7 +79,7 @@
  "13555": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -93,14 +93,14 @@
  "13840": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 365,
+  "fallos": 366,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -149,7 +149,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 352,
+  "fallos": 353,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
