@@ -4693,7 +4693,7 @@
  },
  "5902": {
   "desde": 1795282308.8460107,
-  "ultimo_nuevo": 1796810096.9601908,
+  "ultimo_nuevo": 1796918463.3354938,
   "urls": [
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-1720",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-1771",
@@ -4729,6 +4729,7 @@
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4202",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4204",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4208",
+   "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4214",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4207",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4210",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4209",
@@ -6579,13 +6580,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
