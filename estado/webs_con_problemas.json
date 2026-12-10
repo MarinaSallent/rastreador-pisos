@@ -16,7 +16,7 @@
  "10916": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
