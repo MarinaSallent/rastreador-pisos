@@ -2,7 +2,7 @@
  "10271": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -114,7 +114,7 @@
  "4549": {
   "desde": "10/12 16:06",
   "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Jordi Vila Balaguer",
   "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
  },
@@ -135,7 +135,7 @@
  "6280": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -163,7 +163,7 @@
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
