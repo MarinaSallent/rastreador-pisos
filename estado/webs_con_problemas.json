@@ -93,7 +93,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 369,
+  "fallos": 370,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -104,24 +104,17 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "4549": {
-  "desde": "10/12 16:06",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='fincaspadua.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Jordi Vila Balaguer",
-  "url": "https://fincaspadua.com/alquiler-regulacion-precios/"
- },
  "5809": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='eurekaimmobles.com', port=443): Max retries exceeded with url: /property-category/en-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Eureka Immobles",
   "url": "https://eurekaimmobles.com/property-category/en-alquiler/"
  },
  "6280": {
   "desde": "10/12 16:06",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -149,7 +142,7 @@
  "7303": {
   "desde": "10/12 16:06",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dinmo.es', port=443): Max retries exceeded with url: /en/rent-out-flat-barcelona/ (Caused by ConnectTimeoutError(<HTTP",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Dinmo",
   "url": "https://dinmo.es/en/rent-out-flat-barcelona/"
  },
