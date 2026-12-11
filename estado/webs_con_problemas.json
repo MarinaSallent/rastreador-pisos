@@ -20,13 +20,6 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
- "233": {
-  "desde": "11/12 14:07",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 13,
-  "nombre": "Finques Bou",
-  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
- },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
