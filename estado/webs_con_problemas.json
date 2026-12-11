@@ -1,4 +1,11 @@
 {
+ "10571": {
+  "desde": "11/12 08:37",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Reddfincas 3000 inversiones inmobiliarias",
+  "url": "https://www.reddfincas3000.com/alquiler/"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -9,14 +16,14 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 390,
+  "fallos": 391,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 311,
+  "fallos": 312,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -41,12 +48,33 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
+ "4681": {
+  "desde": "11/12 08:37",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
+  "fallos": 6,
+  "nombre": "Nolkers Consulting",
+  "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
+ },
+ "4971": {
+  "desde": "11/12 08:37",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
+  "fallos": 6,
+  "nombre": "Finques Ferreri (2 oficinas)",
+  "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
   "fallos": 366,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
+ },
+ "6712": {
+  "desde": "11/12 08:37",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Espai Bcn Flats",
+  "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
