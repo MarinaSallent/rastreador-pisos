@@ -2911,10 +2911,10 @@
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
-   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
    "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes"
@@ -3754,7 +3754,6 @@
    "https://nolkersconsulting.com/inmuebles/sant-andreu-de-la-barca",
    "https://nolkersconsulting.com/inmuebles/sant-antoni-de-vilamajor",
    "https://nolkersconsulting.com/inmuebles/sant-boi-de-llobregat",
-   "https://nolkersconsulting.com/inmuebles/sant-climent-de-llobregat",
    "https://nolkersconsulting.com/inmuebles/sant-cugat-del-valles",
    "https://nolkersconsulting.com/inmuebles/sant-esteve-sesrovires",
    "https://nolkersconsulting.com/inmuebles/sant-feliu-de-buixalleu",
@@ -3839,6 +3838,7 @@
    "https://nolkersconsulting.com/inmuebles/tienda-de-suministros-de-jardineriapiscina",
    "https://nolkersconsulting.com/inmuebles/isla-de-formentera",
    "https://nolkersconsulting.com/inmuebles/cesion-de-cuotas",
+   "https://nolkersconsulting.com/inmuebles/sant-climent-de-llobregat",
    "https://nolkersconsulting.com/inmueble/nave-en-alquiler-en-polinya/27160934",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27158898",
    "https://nolkersconsulting.com/inmueble/oficina-en-alquiler-en-barcelona/27159328",
@@ -6603,13 +6603,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
