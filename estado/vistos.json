@@ -3218,6 +3218,7 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
+   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
@@ -3258,7 +3259,6 @@
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
-   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic"
   ]
@@ -4269,9 +4269,10 @@
  },
  "4992": {
   "desde": 1795368186.0564861,
-  "ultimo_nuevo": 1796854194.894294,
+  "ultimo_nuevo": 1796991742.7193606,
   "urls": [
    "https://vivalco.com/property/ref-3515-estudio-en-alquiler-en-la-zona-de-barceloneta-barcelona-35-m2",
+   "https://vivalco.com/property/ref-4523-piso-de-alquiler-en-la-zona-de-sant-gervasi-barcelona-71-m2",
    "https://vivalco.com/property/ref-3875-piso-en-alquiler-en-la-zona-del-borne-barcelona-80m2",
    "https://vivalco.com/property/ref-4470-piso-en-alquiler-en-la-zona-de-el-gotic-barcelona-86m2",
    "https://vivalco.com/property/ref-2426-apartamento-en-alquiler-en-la-zona-de-eixample-barcelona-66-m2",
@@ -6594,12 +6595,12 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582"
   ]
  },
