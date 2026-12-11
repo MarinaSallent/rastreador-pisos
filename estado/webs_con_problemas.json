@@ -37,7 +37,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 340,
+  "fallos": 341,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -47,6 +47,13 @@
   "fallos": 382,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
+ },
+ "9264": {
+  "desde": "11/12 16:43",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.pratfinques.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Prat Finques",
+  "url": "https://www.pratfinques.com/venta-o-alquiler-en-el-prat/inmuebles-en-alquiler/to522;54"
  },
  "9498": {
   "desde": "26/11 14:29",
