@@ -3050,9 +3050,9 @@
   "desde": 1795273887.4153385,
   "ultimo_nuevo": 1796978798.0916576,
   "urls": [
+   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/les-corts/piso-ref-t21378-1-21378",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-t21371-0-21371",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-t21356-3-21356",
-   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-t21355-3-21355",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/horta-guinardo/oficina-ref-231leo4apmdb-21376",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p991mgr22-21368",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231lep482ara23-21338",
@@ -3062,7 +3062,7 @@
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/1-habitacion",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/2-habitaciones",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/3-habitaciones",
-   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/les-corts/piso-ref-t21378-1-21378",
+   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-t21355-3-21355",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-i21349-0-21349",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-i21337-1-21337",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-t21331-2-21331",
@@ -4045,6 +4045,7 @@
   "desde": 1795282325.733667,
   "ultimo_nuevo": 1796892924.9182003,
   "urls": [
+   "https://guinotprunera.com/es/alquiler/ref-17211",
    "https://guinotprunera.com/es/alquiler/ref-31862",
    "https://guinotprunera.com/es/alquiler/ref-31077",
    "https://guinotprunera.com/es/alquiler/ref-34051",
@@ -4149,7 +4150,6 @@
    "https://guinotprunera.com/es/alquiler/ref-16350",
    "https://guinotprunera.com/es/alquiler/ref-17425",
    "https://guinotprunera.com/es/alquiler/ref-16824",
-   "https://guinotprunera.com/es/alquiler/ref-17211",
    "https://guinotprunera.com/es/alquiler/ref-17004",
    "https://guinotprunera.com/es/alquiler/ref-16594",
    "https://guinotprunera.com/es/alquiler/ref-15873",
@@ -5855,8 +5855,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-sevilla-220861-268106",
    "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
-   "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
    "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
+   "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
    "https://solvia.es/es/propiedades/alquilar/locales-alcala-de-xivert-17880-20412",
    "https://solvia.es/es/propiedades/alquilar/locales-jerez-de-la-frontera-208444-253709",
    "https://solvia.es/es/propiedades/alquilar/locales-castellon-de-la-plana-castello-de-la-plana-70980-90499",
@@ -6022,10 +6022,10 @@
    "https://iadespana.es/anuncios/denia_03/alquiler",
    "https://iadespana.es/anuncios/benidorm_03/alquiler",
    "https://iadespana.es/anuncios/l-hospitalet-de-llobregat_08/alquiler",
-   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/orihuela_03/alquiler",
-   "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
+   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
+   "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-alicante-alacant-107m2/r173079",
    "https://iadespana.es/anuncios/a-coruna-15/alquiler",
    "https://iadespana.es/anuncios/murcia_30/alquiler",
@@ -6590,13 +6590,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
