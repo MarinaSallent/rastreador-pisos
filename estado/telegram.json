@@ -1,5 +1,5 @@
 {
- "offset": 382224922,
+ "offset": 382224924,
  "pendientes": {
   "038c11d23b": {
    "agencia": "Servicios Clarís Ipc",
@@ -220,8 +220,10 @@
   },
   "b89af72cb0": {
    "agencia": "Vivalco Europa S.l (2 oficinas)",
-   "estado": "avisado",
+   "enviado_por": "Marina",
+   "estado": "fallido",
    "fecha": 1796991742,
+   "resultado": "El formulario tiene captcha y no lo relleno por ti: envíalo tú desde el enlace.",
    "titulo": "Ref 4523 - Piso de alquiler en la zona de Sant Gervasi, Barcelona. 71 m2 - Vivalco Real Estate",
    "url": "https://www.vivalco.com/property/ref-4523-piso-de-alquiler-en-la-zona-de-sant-gervasi-barcelona-71-m2/"
   },
