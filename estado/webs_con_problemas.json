@@ -2,7 +2,7 @@
  "10571": {
   "desde": "11/12 08:37",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
@@ -30,7 +30,7 @@
  "2101": {
   "desde": "10/12 19:56",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.catrealestate.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Cat Real Estate SL",
   "url": "https://www.catrealestate.com/es/viviendas-lujo-barcelona/alquiler"
  },
@@ -65,7 +65,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 366,
+  "fallos": 367,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
