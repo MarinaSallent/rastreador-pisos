@@ -3220,11 +3220,12 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
-   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-ronda-general-mitre",
+   "https://atico.es/property/atico-en-venta-en-sagrada-familia",
+   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-eixample-esquerra",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
@@ -3240,7 +3241,6 @@
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-les-corts",
    "https://atico.es/property/atico-en-venta-en-sarria-2",
-   "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
    "https://atico.es/property/atico-en-venta-en-les-corts-2",
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
@@ -5867,8 +5867,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-sevilla-220861-268106",
    "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
-   "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
    "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
+   "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
    "https://solvia.es/es/propiedades/alquilar/locales-alcala-de-xivert-17880-20412",
    "https://solvia.es/es/propiedades/alquilar/locales-jerez-de-la-frontera-208444-253709",
    "https://solvia.es/es/propiedades/alquilar/locales-castellon-de-la-plana-castello-de-la-plana-70980-90499",
@@ -6603,13 +6603,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
