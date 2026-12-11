@@ -1,15 +1,8 @@
 {
- "10800": {
-  "desde": "10/12 16:07",
-  "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 10,
-  "nombre": "Residae Barcelona SL",
-  "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 356,
+  "fallos": 357,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -37,14 +30,14 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 305,
+  "fallos": 306,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
  "2101": {
   "desde": "10/12 19:56",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.catrealestate.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Cat Real Estate SL",
   "url": "https://www.catrealestate.com/es/viviendas-lujo-barcelona/alquiler"
  },
