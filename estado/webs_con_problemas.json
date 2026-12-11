@@ -23,21 +23,21 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 403,
+  "fallos": 404,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 349,
+  "fallos": 350,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 390,
+  "fallos": 391,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
