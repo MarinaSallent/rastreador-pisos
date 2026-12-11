@@ -13,13 +13,6 @@
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
- "12970": {
-  "desde": "10/12 16:06",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='prishouse.com', port=443): Max retries exceeded with url: /categoria/alquilar/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 10,
-  "nombre": "Pris House SL",
-  "url": "https://prishouse.com/categoria/alquilar/"
- },
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
