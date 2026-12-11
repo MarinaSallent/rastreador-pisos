@@ -1372,6 +1372,7 @@
   "urls": [
    "https://almihabitatges.com/detall/a_lloguer/local_comercial/barcelona/barcelona_capital/sant_andreu/el_bon_pastor/68424723438.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/49230978916.500843",
+   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/379941346.500843",
    "https://almihabitatges.com/detall/a_lloguer/atic/barcelona/barcelona_capital/sant_andreu/el_bon_pastor/98398817993.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/68353703280.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/sant_andreu/sant_andreu_barrio/66732513016.500843",
@@ -1387,8 +1388,7 @@
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/814207698.500843",
    "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/777609102.500843",
    "https://almihabitatges.com/detall/a_lloguer/apartament/barcelona/barcelona_capital/738890466.500843",
-   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/681514049.500843",
-   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/379941346.500843"
+   "https://almihabitatges.com/detall/a_lloguer/pis/barcelona/barcelona_capital/681514049.500843"
   ]
  },
  "12533": {
@@ -6604,13 +6604,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
