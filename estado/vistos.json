@@ -3220,10 +3220,12 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
-   "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-ronda-general-mitre",
+   "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
+   "https://atico.es/property/atico-en-venta-en-ciutat-vella",
+   "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
@@ -3235,7 +3237,6 @@
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervas",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-5",
-   "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-gracia-encarnacio",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
@@ -3246,7 +3247,6 @@
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-homero",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
-   "https://atico.es/property/atico-en-venta-en-ciutat-vella",
    "https://atico.es/property/atico-en-venta-en-gracia-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-la-bonanova-2",
    "https://atico.es/property/atico-en-venta-en-el-guinardo",
@@ -6034,10 +6034,10 @@
    "https://iadespana.es/anuncios/denia_03/alquiler",
    "https://iadespana.es/anuncios/benidorm_03/alquiler",
    "https://iadespana.es/anuncios/l-hospitalet-de-llobregat_08/alquiler",
-   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/orihuela_03/alquiler",
-   "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
+   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
+   "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-linares-905m2/r175062",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-alicante-alacant-107m2/r173079",
    "https://iadespana.es/anuncios/a-coruna-15/alquiler",
@@ -6603,13 +6603,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582"
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
