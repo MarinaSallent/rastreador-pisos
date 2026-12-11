@@ -30,7 +30,7 @@
  "2101": {
   "desde": "10/12 19:56",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.catrealestate.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Cat Real Estate SL",
   "url": "https://www.catrealestate.com/es/viviendas-lujo-barcelona/alquiler"
  },
