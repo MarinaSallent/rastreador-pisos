@@ -1,8 +1,15 @@
 {
+ "10057": {
+  "desde": "11/12 15:07",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.alquilerseguro.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Alquiler Seguro SAU",
+  "url": "https://www.alquilerseguro.es/rent"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 368,
+  "fallos": 369,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -30,7 +37,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 391,
+  "fallos": 392,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
