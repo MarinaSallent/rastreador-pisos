@@ -23,7 +23,7 @@
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
@@ -44,7 +44,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 401,
+  "fallos": 402,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -58,7 +58,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 397,
+  "fallos": 398,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
