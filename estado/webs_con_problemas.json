@@ -2,7 +2,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 382,
+  "fallos": 383,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -19,6 +19,13 @@
   "fallos": 343,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
+ },
+ "13934": {
+  "desde": "12/12 08:30",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
+  "fallos": 6,
+  "nombre": "DP Real Estate",
+  "url": "https://dprealestate.es/en/rent-en/"
  },
  "145": {
   "desde": "12/12 05:12",
@@ -65,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 387,
+  "fallos": 388,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
