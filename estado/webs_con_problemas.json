@@ -9,7 +9,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 415,
+  "fallos": 416,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -30,7 +30,7 @@
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
