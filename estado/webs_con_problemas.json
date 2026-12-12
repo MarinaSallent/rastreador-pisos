@@ -23,7 +23,7 @@
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 21,
+  "fallos": 22,
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
@@ -44,7 +44,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 410,
+  "fallos": 411,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
