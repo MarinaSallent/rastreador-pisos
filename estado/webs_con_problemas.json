@@ -20,13 +20,6 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
- "13934": {
-  "desde": "12/12 08:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 12,
-  "nombre": "DP Real Estate",
-  "url": "https://dprealestate.es/en/rent-en/"
- },
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
@@ -51,7 +44,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 399,
+  "fallos": 400,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
