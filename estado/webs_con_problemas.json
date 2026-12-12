@@ -23,7 +23,7 @@
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
