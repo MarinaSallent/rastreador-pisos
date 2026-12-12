@@ -2,7 +2,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 380,
+  "fallos": 381,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -19,6 +19,13 @@
   "fallos": 342,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
+ },
+ "145": {
+  "desde": "12/12 05:12",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Amat Immobiliaris",
+  "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
  "233": {
   "desde": "12/12 03:12",
@@ -44,7 +51,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 392,
+  "fallos": 393,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
