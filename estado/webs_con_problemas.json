@@ -30,7 +30,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 418,
+  "fallos": 419,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -44,7 +44,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 402,
+  "fallos": 403,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -58,7 +58,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 398,
+  "fallos": 399,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
