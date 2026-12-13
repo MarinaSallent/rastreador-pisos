@@ -16,7 +16,7 @@
  "10256": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atticussantcugat.com', port=443): Max retries exceeded with url: /listings/alquileres/ (Caused by ConnectTimeoutError(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Atticus Sant Cugat",
   "url": "https://atticussantcugat.com/listings/alquileres/"
  },
@@ -30,7 +30,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 429,
+  "fallos": 430,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -128,7 +128,7 @@
  "7666": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Dueñas 2000 Bcn SL",
   "url": "https://www.fincasduenas.com/alquilar/"
  },
@@ -142,7 +142,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 436,
+  "fallos": 437,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
