@@ -16,7 +16,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 372,
+  "fallos": 373,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -30,7 +30,7 @@
  "145": {
   "desde": "12/12 05:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.amatimmobiliaris.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 30,
+  "fallos": 31,
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
