@@ -2912,11 +2912,11 @@
    "https://bcn-advisors.com/propiedades/impresionante-loft-en-edificio-de-alto-standing",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
+   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes"
@@ -3222,13 +3222,14 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
+   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
+   "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
    "https://atico.es/property/atico-en-venta-en-sarria-2",
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
-   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella",
@@ -3255,7 +3256,6 @@
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample-2",
-   "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-5",
@@ -5063,8 +5063,10 @@
  },
  "6476": {
   "desde": 1795780896.7438095,
-  "ultimo_nuevo": 1796533558.773247,
+  "ultimo_nuevo": 1797137053.6756005,
   "urls": [
+   "https://solfinc.com/es/inmueble/piso-reformado-en-alquiler-en-la-calle-mallorca-en-el-barrio-de-la-sagrada-familia",
+   "https://solfinc.com/es/inmueble/maravilloso-piso-en-alquiler-en-el-barrio-de-montbau",
    "https://solfinc.com/es/inmueble/estudio-en-un-atico-con-terraza-situado-en-el-barrio-el-guinardo",
    "https://solfinc.com/es/inmueble/increible-parking-en-alquiler-con-doble-entrada-en-sicilia",
    "https://solfinc.com/es/inmueble/maravilloso-piso-de-alquiler-amueblado-en-la-calle-ferran-i-puig-el-putxet-i-el-farro-sarria-sant-gervasi",
@@ -6040,8 +6042,8 @@
    "https://iadespana.es/anuncios/orihuela_03/alquiler",
    "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
    "https://iadespana.es/anuncios/l-hospitalet-de-llobregat_08/alquiler",
-   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
+   "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/denia_03/alquiler",
    "https://iadespana.es/anuncios/cunit_43/alquiler",
    "https://iadespana.es/anuncio/piso-alquiler-1-habitacion-barcelona-46m2/r175898",
@@ -6612,11 +6614,11 @@
   "urls": [
    "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851"
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
