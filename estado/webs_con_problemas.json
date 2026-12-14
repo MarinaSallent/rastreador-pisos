@@ -1,11 +1,4 @@
 {
- "10649": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.rentamayores.es', port=443): Max retries exceeded with url: /productos/venta-con-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 7,
-  "nombre": "Renta Mayores",
-  "url": "https://www.rentamayores.es/productos/venta-con-alquiler/"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -48,13 +41,6 @@
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
- "3122": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 8,
-  "nombre": "Llar Quatre",
-  "url": "https://llar-quatre.com/alquiler/"
- },
  "3343": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
@@ -65,7 +51,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 408,
+  "fallos": 409,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
