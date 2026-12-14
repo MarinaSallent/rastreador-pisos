@@ -37,14 +37,14 @@
  "12533": {
   "desde": "14/12 12:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
  "12807": {
   "desde": "14/12 12:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
