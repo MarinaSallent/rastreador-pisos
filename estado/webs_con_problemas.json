@@ -9,7 +9,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 499,
+  "fallos": 500,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -51,14 +51,14 @@
  "4485": {
   "desde": "14/12 17:38",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 470,
+  "fallos": 471,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
