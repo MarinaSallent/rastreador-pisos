@@ -2,7 +2,7 @@
  "10271": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -37,7 +37,7 @@
  "12533": {
   "desde": "14/12 12:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -65,7 +65,7 @@
  "13555": {
   "desde": "14/12 12:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
