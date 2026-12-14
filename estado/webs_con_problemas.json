@@ -72,7 +72,7 @@
  "13835": {
   "desde": "14/12 12:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
@@ -86,7 +86,7 @@
  "150": {
   "desde": "14/12 12:47",
   "error": "ConnectionError: HTTPSConnectionPool(host='finqueselpallars.com', port=443): Max retries exceeded with url: /tag/alquiler-barcelona/ (Caused by NewConnectionErr",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Finques El Pallars",
   "url": "https://finqueselpallars.com/tag/alquiler-barcelona/"
  },
@@ -107,7 +107,7 @@
  "6280": {
   "desde": "14/12 12:08",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
