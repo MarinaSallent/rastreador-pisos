@@ -41,13 +41,6 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "368": {
-  "desde": "13/12 23:14",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.atico.es', port=443): Max retries exceeded with url: /status/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 6,
-  "nombre": "Ático",
-  "url": "https://www.atico.es/status/alquiler/"
- },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
