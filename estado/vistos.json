@@ -3224,6 +3224,7 @@
   "urls": [
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
+   "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
@@ -3234,7 +3235,6 @@
    "https://atico.es/property/atico-en-venta-en-ciutat-vella",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
-   "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-5",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
@@ -4725,7 +4725,6 @@
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3545",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3658",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3813",
-   "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3822",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3930",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3933",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3973",
@@ -4749,6 +4748,7 @@
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4208",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4214",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4215",
+   "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3822",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4216",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-2582",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4190",
@@ -5878,8 +5878,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-jerez-de-la-frontera-208444-253709",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
-   "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
    "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
+   "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
    "https://solvia.es/es/propiedades/alquilar/locales-alcala-de-xivert-17880-20412",
    "https://solvia.es/es/propiedades/alquilar/locales-castellon-de-la-plana-castello-de-la-plana-70980-90499",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
@@ -6614,13 +6614,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113057836",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/110583633"
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111981871"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
