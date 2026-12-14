@@ -6,13 +6,6 @@
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
- "10800": {
-  "desde": "14/12 12:09",
-  "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 16,
-  "nombre": "Residae Barcelona SL",
-  "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
- },
  "10916": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
@@ -23,7 +16,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 445,
+  "fallos": 446,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -110,13 +103,6 @@
   "fallos": 428,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "6280": {
-  "desde": "14/12 12:08",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 15,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6584": {
   "desde": "29/11 03:50",
