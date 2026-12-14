@@ -51,7 +51,7 @@
  "4485": {
   "desde": "14/12 17:38",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -72,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 470,
+  "fallos": 471,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
