@@ -2,7 +2,7 @@
  "10271": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -30,7 +30,7 @@
  "1223": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -51,7 +51,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 486,
+  "fallos": 487,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -65,7 +65,7 @@
  "13555": {
   "desde": "14/12 12:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -93,7 +93,7 @@
  "150": {
   "desde": "14/12 12:47",
   "error": "ConnectionError: HTTPSConnectionPool(host='finqueselpallars.com', port=443): Max retries exceeded with url: /tag/alquiler-barcelona/ (Caused by NewConnectionErr",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Finques El Pallars",
   "url": "https://finqueselpallars.com/tag/alquiler-barcelona/"
  },
@@ -114,7 +114,7 @@
  "6280": {
   "desde": "14/12 12:08",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
