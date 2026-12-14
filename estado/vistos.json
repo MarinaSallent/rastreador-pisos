@@ -3486,7 +3486,7 @@
  },
  "4037": {
   "desde": 1795309702.8293078,
-  "ultimo_nuevo": 1797239476.2320263,
+  "ultimo_nuevo": 1797240380.894359,
   "urls": [
    "https://optim-e.com/es/propiedades/2699",
    "https://optim-e.com/es/propiedades/2682",
@@ -3505,6 +3505,7 @@
    "https://optim-e.com/es/propiedades/2560",
    "https://optim-e.com/es/propiedades/2465",
    "https://optim-e.com/es/propiedades/2464",
+   "https://optim-e.com/es/propiedades/1969",
    "https://optim-e.com/es/propiedades/plazas/5-3149",
    "https://optim-e.com/es/propiedades/2670",
    "https://optim-e.com/es/propiedades/2597",
@@ -5886,8 +5887,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-galdar-61390-78232",
    "https://solvia.es/es/propiedades/alquilar/locales-martorell-34583-43217",
    "https://solvia.es/es/propiedades/alquilar/locales-cartagena-79562-101453",
@@ -6438,13 +6439,13 @@
   "desde": 1795282404.4260547,
   "ultimo_nuevo": 1796238052.4468772,
   "urls": [
-   "https://viviendasexclusivas.com/alquiler/es/ficha/apartamento/barcelona/sant-pere-santa-caterina-i-la-ribera/9602/30866765/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/local-comercial/sant-cugat-del-valles/torreblanca/9602/30896339/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/local-comercial/barcelona/l-antiga-esquerra-de-leixample/9602/29652151/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/oficina/barcelona/dreta-de-l-eixample/9602/30391603/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/oficina/barcelona/les-corts/9602/28249534/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/oficina/barcelona/les-corts/9602/28248986/es",
    "https://viviendasexclusivas.com/alquiler/es/ficha/local-comercial/barcelona/eixample/9602/30940255/es",
+   "https://viviendasexclusivas.com/alquiler/es/ficha/apartamento/barcelona/sant-pere-santa-caterina-i-la-ribera/9602/30866765/es",
    "https://viviendasexclusivas.com/alquiler/es/css/reset.css?x=20261027111149",
    "https://viviendasexclusivas.com/alquiler/es/css/fuentes.css?x=20261027111149",
    "https://viviendasexclusivas.com/alquiler/es/css/estilo.css?x=20261027111149",
@@ -6615,13 +6616,13 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/113059615",
+   "https://akropolys.net/ad/113057836",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/113079224"
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582"
   ]
  },
  "https://www.immoatic.com/buscador/en_alquiler/barcelona/?Referencia=": {
