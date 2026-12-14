@@ -6,13 +6,6 @@
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
- "10916": {
-  "desde": "14/12 08:40",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 7,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
  "1141": {
   "desde": "14/12 08:40",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
@@ -34,13 +27,6 @@
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
- "12533": {
-  "desde": "14/12 08:41",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 6,
-  "nombre": "HabitaRetail",
-  "url": "https://www.habitaretail.com/ca/"
- },
  "12807": {
   "desde": "14/12 08:41",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
@@ -61,13 +47,6 @@
   "fallos": 407,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
- },
- "13840": {
-  "desde": "14/12 08:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 7,
-  "nombre": "SG Properties",
-  "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "145": {
   "desde": "12/12 05:12",
@@ -96,13 +75,6 @@
   "fallos": 6,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
- },
- "6280": {
-  "desde": "14/12 08:41",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 7,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6584": {
   "desde": "29/11 03:50",
