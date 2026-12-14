@@ -1,11 +1,4 @@
 {
- "10113": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
-  "nombre": "Ofolome Property SLU",
-  "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
- },
  "10115": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='argoimmobles.com', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnec",
@@ -37,7 +30,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 467,
+  "fallos": 468,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -117,13 +110,6 @@
   "fallos": 6,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
- },
- "7530": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='informedemercado.gesticasa.es', port=443): Max retries exceeded with url: /alquiler-seguro/ (Caused by ConnectTimeoutE",
-  "fallos": 7,
-  "nombre": "Gesticasa",
-  "url": "https://informedemercado.gesticasa.es/alquiler-seguro/"
  },
  "7666": {
   "desde": "13/12 23:15",
