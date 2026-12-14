@@ -1238,7 +1238,6 @@
   "urls": [
    "https://monapart.com/viviendas-barcelona-alquiler/alquiler-piso-dosrius-balcon-jardin/CT0019-6905",
    "https://monapart.com/viviendas-barcelona-alquiler/alquiler-oficina-barcelona-distribucion-dividida/JA0020-6744",
-   "https://monapart.com/viviendas-barcelona-alquiler/oficinas-alquiler-eixample-barcelona-reformadas-varias/PM0173-4999",
    "https://monapart.com/viviendas-barcelona-alquiler/alquiler-piso-barcelona-terraza-3-habitaciones/AP0007-6826",
    "https://monapart.com/viviendas-barcelona-alquiler/alquiler-piso-sant-cugat-del-valles-terraza-piscin/JA0020-6749",
    "https://monapart.com/viviendas-barcelona-alquiler/alquiler-piso-barcelona-terraza-ascensor/JA0020-6742",
@@ -1268,7 +1267,8 @@
    "https://monapart.com/viviendas-barcelona-alquiler/Piso-alquiler-sagrada-familia-barcelona/HD0035-3948",
    "https://monapart.com/viviendas-barcelona-alquiler/piso-venta-manresa-amueblado-2habitaciones-parking/AP0007-4174",
    "https://monapart.com/viviendas-barcelona-alquiler/casa-adosada-amueblada-con-jardin-piscina-comunitaria-y-garaje-en-el-centro-de-sitges-barcelona/MP0076-3833",
-   "https://monapart.com/viviendas-barcelona-alquiler/piso-de-6-habitaciones-a-estrenar-en-sant-gervasi-galvany/GR0027-2574"
+   "https://monapart.com/viviendas-barcelona-alquiler/piso-de-6-habitaciones-a-estrenar-en-sant-gervasi-galvany/GR0027-2574",
+   "https://monapart.com/viviendas-barcelona-alquiler/oficinas-alquiler-eixample-barcelona-reformadas-varias/PM0173-4999"
   ]
  },
  "1222": {
@@ -4059,8 +4059,9 @@
  },
  "4932": {
   "desde": 1795282325.733667,
-  "ultimo_nuevo": 1797234019.0443816,
+  "ultimo_nuevo": 1797261856.6914437,
   "urls": [
+   "https://guinotprunera.com/es/alquiler/ref-31773",
    "https://guinotprunera.com/es/alquiler/ref-31592",
    "https://guinotprunera.com/es/alquiler/ref-17211",
    "https://guinotprunera.com/es/alquiler/ref-34121",
@@ -6644,10 +6645,10 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
