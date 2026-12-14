@@ -4358,7 +4358,7 @@
  },
  "5243": {
   "desde": 1795273898.6125286,
-  "ultimo_nuevo": 1797261251.2472389,
+  "ultimo_nuevo": 1797264256.5286334,
   "urls": [
    "https://maxricart.com/propiedades/alquiler/espectacular-casa-de-diseno-en-la-bonanova/1895",
    "https://maxricart.com/propiedades/alquiler/villa-de-800-m-con-6-dormitorios-y-acceso-directo-a-la-playa-en-el-passeig-maritim-de-gava-mar/3979",
@@ -4384,6 +4384,7 @@
    "https://maxricart.com/propiedades/alquiler/casa-adosada-de-300-m-con-5-dormitorios-y-piscina-comunitaria-cerca-de-la-playa-en-gava-mar/3781",
    "https://maxricart.com/propiedades/alquiler/piso-reformado-de-300-m-con-5-dormitorios-y-terraza-de-8-m-en-tres-torres-barcelona/4626",
    "https://maxricart.com/propiedades/alquiler/piso-de-293-m-con-2-dormitorios-y-terrazas-privadas-en-el-palau-moxo-ciutat-vella-barcelona/3578",
+   "https://maxricart.com/propiedades/alquiler/piso-amueblado-de-diseno-cen-el-eixample/4616",
    "https://maxricart.com/propiedades/alquiler/piso-de-232-m-con-5-dormitorios-terraza-y-parking-en-pedralbes-barcelona/3620",
    "https://maxricart.com/propiedades/alquiler/lujosa-casa-en-primera-linea-de-mar-en-gava-mar-800m/3979",
    "https://maxricart.com/propiedades/alquiler/preciosa-casa-adosada-en-gava-mar/3781",
@@ -5013,7 +5014,6 @@
    "https://aproperties.es/viladecans/piso-de-60-m2-con-terraza-y-vistas-en-alquiler-en-viladecans",
    "https://aproperties.es/barcelona/les-corts/piso-de-95-m2-con-piscina-y-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/sant-gervasi-la-bonanova/piso-de-64-m2-en-alquiler-en-sant-gervasi-la-bonanova-barcelona",
-   "https://aproperties.es/barcelona/lhospitalet-pl-europa/piso-de-82-m2-con-terraza-aparcamiento-y-vistas-en-alquiler-en-l-hospitalet-pl-europa-barcelona",
    "https://aproperties.es/barcelona/eixample-esquerra/piso-de-50-m2-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/mataro/piso-de-65-m2-con-piscina-y-sea-views-en-alquiler-en-mataro",
    "https://aproperties.es/barcelona/pedralbes/piso-de-210-m2-con-terraza-aparcamiento-piscina-y-vistas-en-alquiler-en-pedralbes-barcelona",
@@ -5029,6 +5029,7 @@
    "https://aproperties.es/barcelona/eixample-esquerra/piso-de-213-m2-con-aparcamiento-y-vistas-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/barcelona/diagonal-mar/atico-de-200-m2-con-terraza-aparcamiento-piscina-y-sea-views-en-alquiler-en-diagonal-mar-barcelona",
    "https://aproperties.es/barcelona/eixample-dreta/piso-de-207-m2-con-terraza-y-vistas-en-alquiler-en-eixample-dreta-barcelona",
+   "https://aproperties.es/barcelona/lhospitalet-pl-europa/piso-de-82-m2-con-terraza-aparcamiento-y-vistas-en-alquiler-en-l-hospitalet-pl-europa-barcelona",
    "https://aproperties.es/badalona/piso-de-102-m2-con-terraza-aparcamiento-piscina-y-sea-views-en-alquiler-en-badalona",
    "https://aproperties.es/barcelona/el-putxet-i-farro/piso-de-75-m2-en-alquiler-en-el-putget-i-farro-barcelona",
    "https://aproperties.es/barcelona/el-gotic/piso-de-71-m2-con-vistas-en-alquiler-en-el-gotic-barcelona",
@@ -6332,8 +6333,8 @@
   "desde": 1795273911.037688,
   "ultimo_nuevo": 1797253146.9574242,
   "urls": [
-   "https://lospisosdeines.com/ad/93944728",
    "https://lospisosdeines.com/ad/100718754",
+   "https://lospisosdeines.com/ad/93944728",
    "https://lospisosdeines.com/ad/105016748",
    "https://lospisosdeines.com/ad/82097329",
    "https://lospisosdeines.com/ad/100371074",
@@ -6648,11 +6649,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]

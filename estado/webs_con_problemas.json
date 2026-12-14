@@ -9,7 +9,7 @@
  "10800": {
   "desde": "14/12 12:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -23,7 +23,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 444,
+  "fallos": 445,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -65,7 +65,7 @@
  "13555": {
   "desde": "14/12 12:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -86,7 +86,7 @@
  "150": {
   "desde": "14/12 12:47",
   "error": "ConnectionError: HTTPSConnectionPool(host='finqueselpallars.com', port=443): Max retries exceeded with url: /tag/alquiler-barcelona/ (Caused by NewConnectionErr",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Finques El Pallars",
   "url": "https://finqueselpallars.com/tag/alquiler-barcelona/"
  },
@@ -128,7 +128,7 @@
  "6595": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
