@@ -16,7 +16,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 494,
+  "fallos": 495,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -33,13 +33,6 @@
   "fallos": 6,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
- "13835": {
-  "desde": "14/12 12:09",
-  "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 17,
-  "nombre": "Calma Brava Homes SL",
-  "url": "https://calmabravahomes.com/alquiler/"
  },
  "150": {
   "desde": "14/12 12:47",
@@ -61,13 +54,6 @@
   "fallos": 6,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "3248": {
-  "desde": "14/12 16:39",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='actiuimmobiliaria.com', port=443): Max retries exceeded with url: /properties/planta-baja-de-alquiler-en-coll-fava/ (C",
-  "fallos": 7,
-  "nombre": "Actiu Immobiliaria",
-  "url": "https://actiuimmobiliaria.com/properties/planta-baja-de-alquiler-en-coll-fava/"
  },
  "3367": {
   "desde": "27/11 19:55",
