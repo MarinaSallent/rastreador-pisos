@@ -16,7 +16,7 @@
  "10916": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
@@ -107,7 +107,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 423,
+  "fallos": 424,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -142,7 +142,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 455,
+  "fallos": 456,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
