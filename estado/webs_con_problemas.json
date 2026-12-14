@@ -6,13 +6,6 @@
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
- "1217": {
-  "desde": "14/12 18:48",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.monapart.com/viviendas-barcelona-alquiler\", waiting until \"networkid",
-  "fallos": 6,
-  "nombre": "Promoges (2 oficinas)",
-  "url": "https://www.monapart.com/viviendas-barcelona-alquiler"
- },
  "12533": {
   "desde": "14/12 12:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
@@ -37,7 +30,7 @@
  "1371": {
   "desde": "14/12 17:38",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.gonzalezmartinez.net/inmuebles/alquiler",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -65,14 +58,14 @@
  "4485": {
   "desde": "14/12 17:38",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 467,
+  "fallos": 468,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
