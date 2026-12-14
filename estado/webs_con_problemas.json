@@ -1,18 +1,4 @@
 {
- "10115": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='argoimmobles.com', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 6,
-  "nombre": "Argo Immobles",
-  "url": "https://argoimmobles.com/es/alquiler/"
- },
- "10256": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='atticussantcugat.com', port=443): Max retries exceeded with url: /listings/alquileres/ (Caused by ConnectTimeoutError(",
-  "fallos": 7,
-  "nombre": "Atticus Sant Cugat",
-  "url": "https://atticussantcugat.com/listings/alquileres/"
- },
  "10649": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.rentamayores.es', port=443): Max retries exceeded with url: /productos/venta-con-alquiler/ (Caused by ConnectTimeo",
@@ -30,7 +16,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 468,
+  "fallos": 469,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -100,7 +86,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 444,
+  "fallos": 445,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -110,13 +96,6 @@
   "fallos": 6,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
- },
- "7666": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 7,
-  "nombre": "Fincas Dueñas 2000 Bcn SL",
-  "url": "https://www.fincasduenas.com/alquilar/"
  },
  "9498": {
   "desde": "26/11 14:29",
