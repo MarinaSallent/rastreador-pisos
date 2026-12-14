@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://duckduckgo.com/",
+   "https://duckduckgo.com/?kad=es_ES",
+   "https://noai.duckduckgo.com/",
+   "https://duck.ai/",
+   "https://es.gizmodo.com/descargar/duckduckgo"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -1290,8 +1299,17 @@
   "web": "https://www.finquesbou.es/"
  },
  "bourgeois": {
+  "candidatas": [
+   "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13317752273",
+   "https://www.zhihu.com/question/580824800",
+   "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1476161749",
+   "https://www.zhihu.com/question/38987805",
+   "https://sensorstechforum.com/pokki-start-menu/"
+  ],
+  "consulta": "\"Bourgeois Agency\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Bourgeois Agency",
+  "puntos": 0.0,
   "web": "https://www.ebourgeois.com",
   "web_dada": "https://www.ebourgeois.com"
  },
