@@ -27,13 +27,6 @@
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
- "12807": {
-  "desde": "14/12 08:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
@@ -55,6 +48,13 @@
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
+ "233": {
+  "desde": "14/12 09:41",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
+ },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
@@ -69,33 +69,12 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "5040": {
-  "desde": "14/12 08:40",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 6,
-  "nombre": "Juvet Finques",
-  "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
- },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
   "fallos": 449,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "7762": {
-  "desde": "14/12 08:40",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 8,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
- },
- "9420": {
-  "desde": "14/12 08:40",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9498": {
   "desde": "26/11 14:29",
