@@ -23,7 +23,7 @@
  "10649": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.rentamayores.es', port=443): Max retries exceeded with url: /productos/venta-con-alquiler/ (Caused by ConnectTimeo",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Renta Mayores",
   "url": "https://www.rentamayores.es/productos/venta-con-alquiler/"
  },
@@ -72,7 +72,7 @@
  "3122": {
   "desde": "13/12 23:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
