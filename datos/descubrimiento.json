@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://boards.cruisecritic.com/topic/2940427-haven-suite-inviting-a-guest/",
+   "https://boards.cruisecritic.com/topic/3008867-vibe-purchase-confusion/",
+   "https://boards.cruisecritic.com/topic/3052442-help-aqua-2-bedroom-haven-room-question/",
+   "https://boards.cruisecritic.com/topic/3022325-ncl-viva-shuttle-buses-at-ports/",
+   "https://boards.cruisecritic.com/topic/3021298-thermal-suite-change-in-days-and-pricing/"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -515,8 +524,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://www.bebesymas.com/recien-nacido/nombres-nino-modernos-originales",
+   "https://alfabeticos.com/listas/nombres-masculinos-a-z/",
+   "https://significadodenombres.net/nombres-masculinos/",
+   "https://www.parabebes.com/los-mejores-nombres-de-nino-para-2026-4436.html",
+   "https://www.guiainfantil.com/nombres/nombres-para-ninos/184-nombres-para-ninos-varones-con-mucho-significado/"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -1290,8 +1308,17 @@
   "web": "https://www.finquesbou.es/"
  },
  "bourgeois": {
+  "candidatas": [
+   "https://www.lavozdeasturias.es/",
+   "https://www.lavozdeasturias.es/asturias/",
+   "http://www.lavozdeasturias.com/",
+   "https://www.lavozdeasturias.es/oviedo/",
+   "https://www.lavozdeasturias.es/actualidad/"
+  ],
+  "consulta": "\"Bourgeois Agency\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Bourgeois Agency",
+  "puntos": 0.0,
   "web": "https://www.ebourgeois.com",
   "web_dada": "https://www.ebourgeois.com"
  },
@@ -1499,6 +1526,10 @@
   "url_alquiler": "https://www.fincascanopujol.es/es/alquiler",
   "version": 3,
   "web": "https://www.fincascanopujol.es/"
+ },
+ "captacions": {
+  "estado": "busqueda_pendiente",
+  "marca": "Captacions Bcn"
  },
  "caralt valls associats": {
   "anuncios": 1,
