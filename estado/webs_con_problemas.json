@@ -2,7 +2,7 @@
  "10271": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -30,7 +30,7 @@
  "1223": {
   "desde": "14/12 12:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -93,7 +93,7 @@
  "150": {
   "desde": "14/12 12:47",
   "error": "ConnectionError: HTTPSConnectionPool(host='finqueselpallars.com', port=443): Max retries exceeded with url: /tag/alquiler-barcelona/ (Caused by NewConnectionErr",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Finques El Pallars",
   "url": "https://finqueselpallars.com/tag/alquiler-barcelona/"
  },
