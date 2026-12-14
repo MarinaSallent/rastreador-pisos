@@ -27,26 +27,12 @@
   "nombre": "Amat Immobiliaris",
   "url": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler"
  },
- "1813": {
-  "desde": "13/12 23:14",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 6,
-  "nombre": "Fincas Esteban",
-  "url": "https://fincasesteban.com/action/alquiler/"
- },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
   "fallos": 469,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
- },
- "3343": {
-  "desde": "13/12 23:15",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
-  "fallos": 6,
-  "nombre": "Re/max Condal (2 oficinas)",
-  "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
  "3367": {
   "desde": "27/11 19:55",
