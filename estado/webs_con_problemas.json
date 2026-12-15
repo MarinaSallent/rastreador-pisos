@@ -34,13 +34,6 @@
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
- "10916": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 24,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
  "11304": {
   "desde": "15/12 15:27",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
@@ -62,33 +55,12 @@
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
- "11852": {
-  "desde": "15/12 11:42",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 16,
-  "nombre": "Un Partiqular",
-  "url": "https://onepro.es/alquila-tu-vivienda/"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
   "fallos": 471,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
- },
- "1223": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 18,
-  "nombre": "Don Casa",
-  "url": "https://doncasa.com/propiedades-alquiler/"
- },
- "12488": {
-  "desde": "15/12 11:42",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 15,
-  "nombre": "Gumper Asesores Inmobiliarios",
-  "url": "https://gumperapi.com/es/alquilar/"
  },
  "12533": {
   "desde": "15/12 11:42",
@@ -153,13 +125,6 @@
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
- "1813": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 9,
-  "nombre": "Fincas Esteban",
-  "url": "https://fincasesteban.com/action/alquiler/"
- },
  "233": {
   "desde": "15/12 07:59",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
@@ -198,7 +163,7 @@
  "4485": {
   "desde": "14/12 17:38",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 33,
+  "fallos": 34,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -230,17 +195,10 @@
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
- "6280": {
-  "desde": "15/12 11:41",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 12,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
- },
  "6584": {
   "desde": "29/11 03:50",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 490,
+  "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
+  "fallos": 491,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -254,7 +212,7 @@
  "6712": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
@@ -271,13 +229,6 @@
   "fallos": 13,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
- },
- "7762": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 15,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
  "9420": {
   "desde": "15/12 11:41",
