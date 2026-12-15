@@ -2,7 +2,7 @@
  "10571": {
   "desde": "15/12 15:27",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
@@ -51,7 +51,7 @@
  "1371": {
   "desde": "15/12 02:45",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 29,
+  "fallos": 30,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -72,7 +72,7 @@
  "3168": {
   "desde": "14/12 17:38",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 41,
+  "fallos": 42,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -93,7 +93,7 @@
  "4681": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
