@@ -86,14 +86,14 @@
  "12807": {
   "desde": "15/12 11:42",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.inmoredes.es/inmuebles/alquiler",
-  "fallos": 507,
+  "fallos": 508,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -156,7 +156,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 503,
+  "fallos": 504,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -212,7 +212,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 480,
+  "fallos": 481,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -268,7 +268,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 478,
+  "fallos": 479,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
