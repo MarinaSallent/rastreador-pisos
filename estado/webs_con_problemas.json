@@ -2,7 +2,7 @@
  "1112": {
   "desde": "15/12 09:20",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles\", waiting until \"",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Cleries Administració Finques",
   "url": "https://www.cleries.com/ca/Llogar-Pis/Barcelona/listainmuebles"
  },
@@ -51,7 +51,7 @@
  "3168": {
   "desde": "14/12 17:38",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.superviabcn.com/inmuebles/alquiler",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
