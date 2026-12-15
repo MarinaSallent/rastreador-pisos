@@ -6,13 +6,6 @@
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
- "11304": {
-  "desde": "15/12 15:27",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 17,
-  "nombre": "Gesercat Assessors",
-  "url": "https://www.gesercat.net/inmuebles/alquiler"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -30,7 +23,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 456,
+  "fallos": 457,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -55,13 +48,6 @@
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
- "3168": {
-  "desde": "14/12 17:38",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 48,
-  "nombre": "Supervia Bcn SL",
-  "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
@@ -75,13 +61,6 @@
   "fallos": 10,
   "nombre": "Finques Teixidor (2 oficinas)",
   "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
- },
- "4485": {
-  "desde": "14/12 17:38",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 42,
-  "nombre": "Premium House (2 oficinas)",
-  "url": "https://www.premiumhouse.es/alquiler"
  },
  "4681": {
   "desde": "15/12 15:26",
