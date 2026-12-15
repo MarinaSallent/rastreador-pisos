@@ -79,7 +79,7 @@
  "3168": {
   "desde": "14/12 17:38",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 39,
+  "fallos": 40,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
