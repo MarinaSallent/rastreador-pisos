@@ -65,7 +65,7 @@
  "4681": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
@@ -82,13 +82,6 @@
   "fallos": 497,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "6712": {
-  "desde": "15/12 15:26",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 14,
-  "nombre": "Espai Bcn Flats",
-  "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
