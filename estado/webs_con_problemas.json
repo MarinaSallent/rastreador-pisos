@@ -6,13 +6,6 @@
   "nombre": "Ofolome Property SLU",
   "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
  },
- "10271": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 18,
-  "nombre": "MMRealEstate",
-  "url": "https://www.mmrealestate.com/es/mercados/montenegro"
- },
  "10571": {
   "desde": "15/12 15:27",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
@@ -51,7 +44,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 527,
+  "fallos": 528,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -75,13 +68,6 @@
   "fallos": 15,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
- },
- "13840": {
-  "desde": "15/12 11:42",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 15,
-  "nombre": "SG Properties",
-  "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "233": {
   "desde": "15/12 07:59",
