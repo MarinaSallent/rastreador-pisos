@@ -3241,6 +3241,7 @@
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-el-guinardo",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
@@ -3249,7 +3250,6 @@
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-homero",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
@@ -5934,8 +5934,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-jerez-de-la-frontera-208444-253709",
    "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
-   "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
    "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
+   "https://solvia.es/es/propiedades/alquilar/locales-altafulla-184269-223261",
    "https://solvia.es/es/propiedades/alquilar/locales-alcala-de-xivert-17880-20412",
    "https://solvia.es/es/propiedades/alquilar/locales-castellon-de-la-plana-castello-de-la-plana-70980-90499",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
@@ -6673,11 +6673,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
