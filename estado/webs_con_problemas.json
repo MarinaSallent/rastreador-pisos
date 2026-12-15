@@ -51,7 +51,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 515,
+  "fallos": 516,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -65,9 +65,16 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 458,
+  "fallos": 459,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
+ },
+ "375": {
+  "desde": "15/12 19:11",
+  "error": "SSLError: HTTPSConnectionPool(host='www.finquesteixidor.com', port=443): Max retries exceeded with url: /ca/alquiler-barcelona.cfm (Caused by SSLError(SSLCertVe",
+  "fallos": 6,
+  "nombre": "Finques Teixidor (2 oficinas)",
+  "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
  },
  "4485": {
   "desde": "14/12 17:38",
