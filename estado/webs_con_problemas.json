@@ -13,13 +13,6 @@
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
- "10412": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 15,
-  "nombre": "Finques Tebé SL",
-  "url": "https://finquestebe.com/alquiler/"
- },
  "10571": {
   "desde": "15/12 15:27",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
@@ -40,13 +33,6 @@
   "fallos": 9,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
- },
- "11445": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 16,
-  "nombre": "NITIA",
-  "url": "https://nitia.es/alquiler/"
  },
  "1151": {
   "desde": "15/12 11:41",
@@ -118,13 +104,6 @@
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
- "1424": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 18,
-  "nombre": "Atipika",
-  "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
- },
  "233": {
   "desde": "15/12 07:59",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
@@ -156,7 +135,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 451,
+  "fallos": 452,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -202,26 +181,12 @@
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
- "6595": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 19,
-  "nombre": "Immopep",
-  "url": "https://immopep.cat/es/alquiler/"
- },
  "6712": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
- },
- "7104": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 16,
-  "nombre": "Serviguest",
-  "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
  "7698": {
   "desde": "15/12 11:41",
@@ -236,13 +201,6 @@
   "fallos": 18,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
- },
- "9475": {
-  "desde": "15/12 11:41",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 21,
-  "nombre": "Fincas Calvo",
-  "url": "https://fincascalvo.com/alquileres/"
  },
  "9498": {
   "desde": "26/11 14:29",
