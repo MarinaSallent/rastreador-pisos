@@ -107,14 +107,14 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 520,
+  "fallos": 521,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 445,
+  "fallos": 446,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -128,7 +128,7 @@
  "1371": {
   "desde": "15/12 02:45",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 27,
+  "fallos": 28,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -170,7 +170,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 509,
+  "fallos": 510,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -268,7 +268,7 @@
  "7698": {
   "desde": "15/12 11:41",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
