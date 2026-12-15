@@ -114,7 +114,7 @@
  "1371": {
   "desde": "15/12 02:45",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.gonzalezmartinez.net/inmuebles/alquiler",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -177,7 +177,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 440,
+  "fallos": 441,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -191,7 +191,7 @@
  "4774": {
   "desde": "15/12 11:41",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -212,7 +212,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 481,
+  "fallos": 482,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -268,7 +268,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 481,
+  "fallos": 482,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
