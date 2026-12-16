@@ -20,13 +20,6 @@
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
- "10916": {
-  "desde": "16/12 06:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 10,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
  "11304": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
@@ -75,13 +68,6 @@
   "fallos": 464,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
- },
- "13555": {
-  "desde": "16/12 06:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 8,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
  },
  "1371": {
   "desde": "16/12 06:17",
@@ -142,16 +128,9 @@
  "4971": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 25,
+  "fallos": 26,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
- },
- "6280": {
-  "desde": "16/12 06:18",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 8,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6584": {
   "desde": "29/11 03:50",
