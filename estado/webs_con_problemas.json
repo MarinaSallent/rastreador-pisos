@@ -30,7 +30,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 485,
+  "fallos": 486,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -65,7 +65,7 @@
  "4485": {
   "desde": "16/12 06:18",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 26,
+  "fallos": 27,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
