@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://es.wikipedia.org/wiki/Jennifer_Lopez",
-   "https://en.wikipedia.org/wiki/Jennifer_Lopez",
-   "https://www.jenniferlopez.com/",
-   "https://www.lavanguardia.com/topics/jennifer-lopez",
-   "https://www.instagram.com/jlo/"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
