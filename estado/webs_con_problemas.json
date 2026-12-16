@@ -37,7 +37,7 @@
  "1371": {
   "desde": "16/12 06:17",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 24,
+  "fallos": 25,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -51,7 +51,7 @@
  "3168": {
   "desde": "16/12 06:18",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 26,
+  "fallos": 27,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -65,7 +65,7 @@
  "4485": {
   "desde": "16/12 06:18",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 25,
+  "fallos": 26,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
