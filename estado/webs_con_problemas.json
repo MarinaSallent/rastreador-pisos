@@ -1,10 +1,66 @@
 {
+ "10271": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
+  "fallos": 6,
+  "nombre": "MMRealEstate",
+  "url": "https://www.mmrealestate.com/es/mercados/montenegro"
+ },
+ "10571": {
+  "desde": "16/12 06:18",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Reddfincas 3000 inversiones inmobiliarias",
+  "url": "https://www.reddfincas3000.com/alquiler/"
+ },
+ "10800": {
+  "desde": "16/12 06:18",
+  "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
+  "fallos": 6,
+  "nombre": "Residae Barcelona SL",
+  "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
+ },
+ "10916": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
+  "fallos": 6,
+  "nombre": "Oller Senar Profesionales Asociados SLP",
+  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
+ },
+ "11304": {
+  "desde": "16/12 06:18",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Gesercat Assessors",
+  "url": "https://www.gesercat.net/inmuebles/alquiler"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
   "fallos": 488,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
+ },
+ "1223": {
+  "desde": "16/12 06:17",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
+  "fallos": 6,
+  "nombre": "Don Casa",
+  "url": "https://doncasa.com/propiedades-alquiler/"
+ },
+ "12533": {
+  "desde": "16/12 06:19",
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
+  "fallos": 6,
+  "nombre": "HabitaRetail",
+  "url": "https://www.habitaretail.com/ca/"
+ },
+ "12807": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
+  "fallos": 6,
+  "nombre": "Polenova & Partners SL",
+  "url": "https://polenovapartners.com/rent/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -20,17 +76,52 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
+ "13555": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
+  "fallos": 6,
+  "nombre": "GlamHabitat",
+  "url": "https://glamhabitat.es/alquilar/"
+ },
+ "1371": {
+  "desde": "16/12 06:17",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Gonzalez&Martinez",
+  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
+ },
+ "13840": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
+  "fallos": 6,
+  "nombre": "SG Properties",
+  "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
+ },
+ "233": {
+  "desde": "16/12 06:17",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
+ },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 522,
+  "fallos": 523,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
+ },
+ "3168": {
+  "desde": "16/12 06:18",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Supervia Bcn SL",
+  "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 465,
+  "fallos": 466,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -41,6 +132,20 @@
   "nombre": "Finques Teixidor (2 oficinas)",
   "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
  },
+ "4485": {
+  "desde": "16/12 06:18",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Premium House (2 oficinas)",
+  "url": "https://www.premiumhouse.es/alquiler"
+ },
+ "4681": {
+  "desde": "16/12 06:18",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
+  "fallos": 6,
+  "nombre": "Nolkers Consulting",
+  "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
+ },
  "4971": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
@@ -48,12 +153,33 @@
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
+ "6280": {
+  "desde": "16/12 06:18",
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
+  "fallos": 6,
+  "nombre": "Housing Bcn",
+  "url": "https://www.housing-bcn.com/property-offers/1"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 500,
+  "fallos": 501,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
+ },
+ "6595": {
+  "desde": "16/12 06:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
+  "fallos": 6,
+  "nombre": "Immopep",
+  "url": "https://immopep.cat/es/alquiler/"
+ },
+ "6712": {
+  "desde": "16/12 06:18",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Espai Bcn Flats",
+  "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
