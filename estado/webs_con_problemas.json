@@ -23,7 +23,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 545,
+  "fallos": 546,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -72,14 +72,14 @@
  "4681": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 27,
+  "fallos": 28,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
  "4971": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 49,
+  "fallos": 50,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
@@ -93,7 +93,7 @@
  "6712": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 25,
+  "fallos": 26,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
