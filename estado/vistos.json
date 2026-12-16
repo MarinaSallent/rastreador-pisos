@@ -6688,10 +6688,11 @@
  },
  "https://faciliteacasa.com/viviendas/alquilar/Barcelona": {
   "desde": 1795804563.5586896,
-  "ultimo_nuevo": 1797352315.0899858,
+  "ultimo_nuevo": 1797432517.1778893,
   "urls": [
    "https://faciliteacasa.com/vivienda/venta-viviendas-piso-can-gras-can-gras-463377",
    "https://faciliteacasa.com/vivienda/venta-piso-terrassa-430473",
+   "https://faciliteacasa.com/vivienda/venta-casa-aislada-piera-barcelona-residencial-can-marti-478422",
    "https://faciliteacasa.com/vivienda/venta-casa-independiente-terrassa-443344",
    "https://faciliteacasa.com/vivienda/venta-piso-vallparadis-terrassa-barcelona-a-2-minutos-del-parc-de-vallparadis-430412",
    "https://faciliteacasa.com/vivienda/casa-en-carrer-de-galla-placidia-sant-pere-de-ribes-347837",
@@ -6728,11 +6729,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
