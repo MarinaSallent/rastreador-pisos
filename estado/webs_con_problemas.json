@@ -1,11 +1,4 @@
 {
- "10571": {
-  "desde": "15/12 15:27",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 19,
-  "nombre": "Reddfincas 3000 inversiones inmobiliarias",
-  "url": "https://www.reddfincas3000.com/alquiler/"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -23,7 +16,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 459,
+  "fallos": 460,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
