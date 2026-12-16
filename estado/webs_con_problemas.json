@@ -50,8 +50,8 @@
  },
  "3168": {
   "desde": "16/12 06:18",
-  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.superviabcn.com/inmuebles/alquiler",
-  "fallos": 18,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 19,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -86,7 +86,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 516,
+  "fallos": 517,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
