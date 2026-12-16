@@ -62,13 +62,6 @@
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
- "233": {
-  "desde": "16/12 06:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 9,
-  "nombre": "Finques Bou",
-  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
- },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
@@ -121,7 +114,7 @@
  "6712": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
