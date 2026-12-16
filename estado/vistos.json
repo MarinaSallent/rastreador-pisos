@@ -2659,11 +2659,11 @@
    "https://finqueselpallars.com/venta-inmuebles/barcelona/6db3ec03-d59e-4132-89df-a489c3d6756f",
    "https://finqueselpallars.com/venta-inmuebles/montgat/44d80f45-bf70-485d-a593-1ea4c0f85761",
    "https://finqueselpallars.com/venta-inmuebles/barcelona/7d1ba4a8-5910-4b15-8462-be019f8d10b6",
-   "https://finqueselpallars.com/venta-inmuebles/barcelona/98910a90-0864-4797-a2ec-dd7a78b44221",
    "https://finqueselpallars.com/venta-inmuebles/barcelona/cb2513f4-707a-45bb-b6c6-bf1e963870d2",
    "https://finqueselpallars.com/venta-inmuebles/sant-quirze-del-valles/e01bb990-6ff2-4fdb-8ff4-01a7564dc13a",
    "https://finqueselpallars.com/venta-inmuebles/terrassa/8d12d770-259a-41c5-aae9-224457d58f20",
    "https://finqueselpallars.com/venta-inmuebles/collbato/1ee7acc3-526c-4a5c-8813-6080e537d68a",
+   "https://finqueselpallars.com/venta-inmuebles/barcelona/98910a90-0864-4797-a2ec-dd7a78b44221",
    "https://finqueselpallars.com/venta-inmuebles/vallirana/4d67ba75-dd56-4abb-8b89-7ea47d6bdc44",
    "https://finqueselpallars.com/venta-inmuebles/barcelona/92e71aad-5717-44d8-9693-c04f19f7c904",
    "https://finqueselpallars.com/venta-inmuebles/sant-cugat-del-valles/eeebcca4-c909-49cc-a7d3-81b6fbcc1dc8",
@@ -4106,6 +4106,7 @@
   "desde": 1795282325.733667,
   "ultimo_nuevo": 1797416245.8729331,
   "urls": [
+   "https://guinotprunera.com/es/alquiler/ref-31895",
    "https://guinotprunera.com/es/alquiler/ref-34277",
    "https://guinotprunera.com/es/alquiler/ref-17172",
    "https://guinotprunera.com/es/alquiler/ref-34209",
@@ -4164,7 +4165,6 @@
    "https://guinotprunera.com/es/alquiler/ref-32038",
    "https://guinotprunera.com/es/alquiler/ref-17217",
    "https://guinotprunera.com/es/alquiler/ref-33070",
-   "https://guinotprunera.com/es/alquiler/ref-31895",
    "https://guinotprunera.com/es/alquiler/ref-32040",
    "https://guinotprunera.com/es/alquiler/ref-32901",
    "https://guinotprunera.com/es/alquiler/ref-32884",
@@ -4789,7 +4789,7 @@
  },
  "5902": {
   "desde": 1795282308.8460107,
-  "ultimo_nuevo": 1797010965.6713362,
+  "ultimo_nuevo": 1797416545.48454,
   "urls": [
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-1720",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-1771",
@@ -4824,6 +4824,7 @@
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4208",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4214",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4215",
+   "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4217",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-3822",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4216",
    "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-2582",
@@ -6718,11 +6719,11 @@
   "desde": 1795804556.9860363,
   "urls": [
    "https://akropolys.net/ad/113059615",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113057836"
   ]
  },
