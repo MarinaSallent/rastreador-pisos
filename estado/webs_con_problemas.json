@@ -9,14 +9,14 @@
  "11187": {
   "desde": "17/12 18:01",
   "error": "SSLError: HTTPSConnectionPool(host='maxloyalty.es', port=443): Max retries exceeded with url: /propiedades/calle-almogavers87-4o-planta-de-barcelona/ (Caused by",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Max Loyalty Properties",
   "url": "https://maxloyalty.es/propiedades/calle-almogavers87-4o-planta-de-barcelona/"
  },
  "11304": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
  },
@@ -58,7 +58,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 582,
+  "fallos": 583,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -72,14 +72,14 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 508,
+  "fallos": 509,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
  "4485": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
