@@ -9,7 +9,7 @@
  "10271": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -104,6 +104,13 @@
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
+ "1435": {
+  "desde": "17/12 13:31",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='gestin3.com', port=443): Max retries exceeded with url: /categoria-producto/alquilar/ (Caused by ConnectTimeoutError(<",
+  "fallos": 6,
+  "nombre": "Gestin 3",
+  "url": "https://gestin3.com/categoria-producto/alquilar/"
+ },
  "1813": {
   "desde": "17/12 09:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
@@ -125,6 +132,13 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
+ "3875": {
+  "desde": "17/12 13:31",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincaseva.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
+  "fallos": 6,
+  "nombre": "Fincas Eva",
+  "url": "https://www.fincaseva.com/alquiler/"
+ },
  "6280": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
@@ -145,6 +159,13 @@
   "fallos": 14,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
+ },
+ "7666": {
+  "desde": "17/12 13:31",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConne",
+  "fallos": 6,
+  "nombre": "Fincas Dueñas 2000 Bcn SL",
+  "url": "https://www.fincasduenas.com/alquilar/"
  },
  "9498": {
   "desde": "26/11 14:29",
