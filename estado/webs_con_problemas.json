@@ -16,7 +16,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 511,
+  "fallos": 512,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -29,8 +29,8 @@
  },
  "12816": {
   "desde": "17/12 03:19",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.casabellalatevallar.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.casabellalatevallar.es', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeo",
+  "fallos": 8,
   "nombre": "Casa Bella La Teva Llar",
   "url": "https://www.casabellalatevallar.es/ads/alquiler/inmueble/"
  },
