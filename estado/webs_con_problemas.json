@@ -44,7 +44,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 522,
+  "fallos": 523,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -107,14 +107,14 @@
  "1435": {
   "desde": "17/12 13:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gestin3.com', port=443): Max retries exceeded with url: /categoria-producto/alquilar/ (Caused by ConnectTimeoutError(<",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Gestin 3",
   "url": "https://gestin3.com/categoria-producto/alquilar/"
  },
  "1813": {
   "desde": "17/12 09:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
@@ -135,7 +135,7 @@
  "3875": {
   "desde": "17/12 13:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincaseva.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Eva",
   "url": "https://www.fincaseva.com/alquiler/"
  },
@@ -156,14 +156,14 @@
  "6595": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
  "7666": {
   "desde": "17/12 13:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Dueñas 2000 Bcn SL",
   "url": "https://www.fincasduenas.com/alquilar/"
  },
