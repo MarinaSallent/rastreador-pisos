@@ -86,7 +86,7 @@
  "4681": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 35,
+  "fallos": 36,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
@@ -107,14 +107,14 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 531,
+  "fallos": 532,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
  "6712": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 39,
+  "fallos": 40,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
@@ -124,13 +124,6 @@
   "fallos": 7,
   "nombre": "Laxa Inmobiliaria",
   "url": "https://www.laxainmobiliaria.com/ads/alquiler/inmueble/"
- },
- "8945": {
-  "desde": "17/12 03:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lospisosdeines.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeoutEr",
-  "fallos": 7,
-  "nombre": "Los pisos de Inés",
-  "url": "https://www.lospisosdeines.com/ads/alquiler/inmueble/"
  },
  "9498": {
   "desde": "26/11 14:29",
