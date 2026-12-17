@@ -65,7 +65,7 @@
  "12807": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -107,7 +107,7 @@
  "1435": {
   "desde": "17/12 13:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gestin3.com', port=443): Max retries exceeded with url: /categoria-producto/alquilar/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gestin 3",
   "url": "https://gestin3.com/categoria-producto/alquilar/"
  },
@@ -149,7 +149,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 541,
+  "fallos": 542,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
