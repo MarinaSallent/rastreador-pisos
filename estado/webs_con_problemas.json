@@ -13,13 +13,6 @@
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
- "12096": {
-  "desde": "17/12 03:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.miahouse.es', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeoutError(<HT",
-  "fallos": 6,
-  "nombre": "Mia House",
-  "url": "https://www.miahouse.es/ads/alquiler/inmueble/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
