@@ -9,7 +9,7 @@
  "10271": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -30,7 +30,7 @@
  "1141": {
   "desde": "17/12 09:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -100,7 +100,7 @@
  "13840": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
