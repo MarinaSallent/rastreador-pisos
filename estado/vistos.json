@@ -1134,11 +1134,11 @@
    "https://immomax.es/es/alquiler/ref-18416",
    "https://immomax.es/es/alquiler/ref-18422",
    "https://immomax.es/es/alquiler/ref-18424",
+   "https://immomax.es/es/alquiler/ref-18428",
    "https://immomax.es/es/alquiler/ref-18452",
    "https://immomax.es/es/alquiler/ref-18461",
    "https://immomax.es/es/alquiler/ref-18462",
    "https://immomax.es/es/alquiler/ref-18465",
-   "https://immomax.es/es/alquiler/ref-18428",
    "https://immomax.es/es/alquiler/ref-16972",
    "https://immomax.es/es/alquiler/ref-8991",
    "https://immomax.es/es/alquiler/ref-18342",
@@ -2912,9 +2912,11 @@
  },
  "2545": {
   "desde": 1795273893.2776194,
+  "ultimo_nuevo": 1797507056.9980628,
   "urls": [
    "https://metresquadrats.com/ca/ca/lloguer/pis-a-barcelona-sant-gervasi-la-bonanova_a-021c.html",
    "https://metresquadrats.com/ca/ca/lloguer/oficina-a-barcelona-dreta-de-eixample_a-095.html",
+   "https://metresquadrats.com/ca/ca/lloguer/pis-a-barcelona-el-putxet-i-el-farro_a-152.html",
    "https://metresquadrats.com/ca/ca/lloguer/pis-a-garraf-garraf_bcn-a877.html"
   ]
  },
@@ -6745,11 +6747,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
