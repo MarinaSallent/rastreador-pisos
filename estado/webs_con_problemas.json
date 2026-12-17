@@ -27,13 +27,6 @@
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
- "12807": {
-  "desde": "17/12 09:16",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 20,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
@@ -86,7 +79,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 572,
+  "fallos": 573,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -96,13 +89,6 @@
   "fallos": 497,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "3875": {
-  "desde": "17/12 13:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincaseva.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 8,
-  "nombre": "Fincas Eva",
-  "url": "https://www.fincaseva.com/alquiler/"
  },
  "6280": {
   "desde": "17/12 09:16",
