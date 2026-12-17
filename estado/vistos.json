@@ -2958,9 +2958,9 @@
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes"
@@ -5072,8 +5072,9 @@
  },
  "6388": {
   "desde": 1795334389.2434797,
-  "ultimo_nuevo": 1797376606.2947047,
+  "ultimo_nuevo": 1797548493.679434,
   "urls": [
+   "https://aproperties.es/barcelona/turo-parc/piso-de-150-m2-con-vistas-en-alquiler-en-turo-park-barcelona",
    "https://aproperties.es/barcelona/les-corts/piso-de-185-m2-con-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/el-putxet-i-farro/piso-de-85-m2-en-alquiler-en-el-putget-i-farro-barcelona",
    "https://aproperties.es/barcelona/el-raval/piso-de-70-m2-con-piscina-en-alquiler-en-el-raval-barcelona",
@@ -5998,8 +5999,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-socuellamos-208910-256518",
    "https://solvia.es/es/propiedades/alquilar/locales-basauri-221834-269386",
    "https://solvia.es/es/propiedades/alquilar/nave-industrial-fuenterrebollo-216651-262683",
@@ -6756,11 +6757,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
