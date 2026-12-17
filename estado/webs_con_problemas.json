@@ -1,11 +1,4 @@
 {
- "10113": {
-  "desde": "17/12 09:16",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 13,
-  "nombre": "Ofolome Property SLU",
-  "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
- },
  "10508": {
   "desde": "17/12 13:26",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pimpamcapital.com', port=443): Max retries exceeded with url: /alquilar/alquiler/ (Caused by ConnectTimeoutError(<",
@@ -13,19 +6,26 @@
   "nombre": "Pimpam Capital SL",
   "url": "https://www.pimpamcapital.com/alquilar/alquiler/"
  },
+ "10571": {
+  "desde": "17/12 14:46",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Reddfincas 3000 inversiones inmobiliarias",
+  "url": "https://www.reddfincas3000.com/alquiler/"
+ },
+ "11304": {
+  "desde": "17/12 14:46",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Gesercat Assessors",
+  "url": "https://www.gesercat.net/inmuebles/alquiler"
+ },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
   "fallos": 524,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
- },
- "12533": {
-  "desde": "17/12 09:16",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 17,
-  "nombre": "HabitaRetail",
-  "url": "https://www.habitaretail.com/ca/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -48,12 +48,12 @@
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
- "13835": {
-  "desde": "17/12 09:16",
-  "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 15,
-  "nombre": "Calma Brava Homes SL",
-  "url": "https://calmabravahomes.com/alquiler/"
+ "1371": {
+  "desde": "17/12 14:46",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Gonzalez&Martinez",
+  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13840": {
   "desde": "17/12 09:16",
@@ -76,6 +76,13 @@
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
+ "233": {
+  "desde": "17/12 14:46",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
+ },
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
@@ -83,12 +90,40 @@
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
+ "3168": {
+  "desde": "17/12 14:46",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Supervia Bcn SL",
+  "url": "https://www.superviabcn.com/inmuebles/alquiler"
+ },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
   "fallos": 497,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
+ },
+ "4485": {
+  "desde": "17/12 14:46",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Premium House (2 oficinas)",
+  "url": "https://www.premiumhouse.es/alquiler"
+ },
+ "4681": {
+  "desde": "17/12 14:46",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
+  "fallos": 6,
+  "nombre": "Nolkers Consulting",
+  "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
+ },
+ "4971": {
+  "desde": "17/12 14:46",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
+  "fallos": 6,
+  "nombre": "Finques Ferreri (2 oficinas)",
+  "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
  "6280": {
   "desde": "17/12 09:16",
@@ -100,9 +135,16 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 543,
+  "fallos": 544,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
+ },
+ "6712": {
+  "desde": "17/12 14:46",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Espai Bcn Flats",
+  "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
  "7666": {
   "desde": "17/12 13:31",
