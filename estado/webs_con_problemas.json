@@ -145,12 +145,5 @@
   "fallos": 532,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
- },
- "https://www.akropolys.net/listadoads.aspx": {
-  "desde": "17/12 03:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.akropolys.net', port=443): Max retries exceeded with url: /listadoads.aspx (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 6,
-  "nombre": "Akropolys",
-  "url": "https://www.akropolys.net/listadoads.aspx"
  }
 }
