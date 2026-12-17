@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://en.wikipedia.org/wiki/Garth_Brooks",
+   "https://www.garthbrooks.com/",
+   "https://es.wikipedia.org/wiki/Garth_Brooks",
+   "https://www.ticketmaster.com/Garth-Brooks-tickets/artist/732705?calendar_view=1&msockid=05daa2c1b2b16c1c0ce1baf3b3d46d3e",
+   "https://en.wikipedia.org/wiki/Garth_Brooks_discography"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -1290,8 +1299,17 @@
   "web": "https://www.finquesbou.es/"
  },
  "bourgeois": {
+  "candidatas": [
+   "https://www.eltiempo.es/ourense.html",
+   "https://www.eltiempo.es/ciudad.html?v=por_hora",
+   "https://gal.eltiempo.es/Ourense.html",
+   "https://en.eltiempo.es/ourense.html",
+   "https://gal.eltiempo.es/ourense"
+  ],
+  "consulta": "\"Bourgeois Agency\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Bourgeois Agency",
+  "puntos": 0.0,
   "web": "https://www.ebourgeois.com",
   "web_dada": "https://www.ebourgeois.com"
  },
