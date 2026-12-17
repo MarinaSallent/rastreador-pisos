@@ -23,7 +23,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 533,
+  "fallos": 534,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -96,6 +96,13 @@
   "fallos": 16,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
+ },
+ "6224": {
+  "desde": "17/12 19:47",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='barnaflat.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Barnaflat",
+  "url": "https://barnaflat.com/es/alquiler"
  },
  "6584": {
   "desde": "29/11 03:50",
