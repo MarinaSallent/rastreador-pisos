@@ -2,7 +2,7 @@
  "10571": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
@@ -30,7 +30,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 566,
+  "fallos": 567,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -43,15 +43,15 @@
  },
  "1371": {
   "desde": "17/12 14:46",
-  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.gonzalezmartinez.net/inmuebles/alquiler",
-  "fallos": 22,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 23,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "233": {
   "desde": "17/12 14:46",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 21,
+  "fallos": 22,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -114,7 +114,7 @@
  "6712": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
