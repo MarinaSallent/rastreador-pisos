@@ -44,14 +44,14 @@
  "1223": {
   "desde": "17/12 09:15",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
  "12533": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -107,7 +107,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 569,
+  "fallos": 570,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -135,7 +135,7 @@
  "6595": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
