@@ -65,7 +65,7 @@
  "12807": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -86,7 +86,7 @@
  "13555": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -107,7 +107,7 @@
  "1435": {
   "desde": "17/12 13:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gestin3.com', port=443): Max retries exceeded with url: /categoria-producto/alquilar/ (Caused by ConnectTimeoutError(<",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Gestin 3",
   "url": "https://gestin3.com/categoria-producto/alquilar/"
  },
