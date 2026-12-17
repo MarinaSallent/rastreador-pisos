@@ -16,7 +16,7 @@
  "11304": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
  },
@@ -37,7 +37,7 @@
  "13220": {
   "desde": "30/11 03:22",
   "error": "SSLError: HTTPSConnectionPool(host='www.agarapropiedades.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLCertVerificationErr",
-  "fallos": 516,
+  "fallos": 517,
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
@@ -86,7 +86,7 @@
  "4681": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
@@ -107,7 +107,7 @@
  "6712": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
@@ -121,7 +121,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 550,
+  "fallos": 551,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
