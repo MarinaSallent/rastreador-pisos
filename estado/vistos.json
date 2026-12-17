@@ -582,7 +582,7 @@
  },
  "10858": {
   "desde": 1795282404.4271312,
-  "ultimo_nuevo": 1797329458.0242398,
+  "ultimo_nuevo": 1797515484.2018247,
   "urls": [
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/san-sebastian-de-los-reyes/piso/madr75318.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/guindalera/atico/madr75157.html",
@@ -595,6 +595,7 @@
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/guindalera/piso/madr75070.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/guindalera/piso/madr75155.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/salamanca/guindalera/piso/madr75152.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/san-francesc/piso/valr75148.html",
    "https://lucasfox.es/alquilar-vivienda/espana/galicia/vigo/piso/vigr72772.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/playa-malvarrosa/piso/valr73911.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/majadahonda/piso/madr75156.html",
@@ -3265,8 +3266,10 @@
   "urls": [
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
-   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
+   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
+   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-les-corts",
@@ -3286,11 +3289,9 @@
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-muntaner",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervas",
-   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
@@ -6751,9 +6752,9 @@
   "urls": [
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
