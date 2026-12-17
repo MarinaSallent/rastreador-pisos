@@ -9,16 +9,9 @@
  "10271": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
- },
- "10571": {
-  "desde": "16/12 06:18",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 43,
-  "nombre": "Reddfincas 3000 inversiones inmobiliarias",
-  "url": "https://www.reddfincas3000.com/alquiler/"
  },
  "10800": {
   "desde": "17/12 09:16",
@@ -86,7 +79,7 @@
  "13555": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -163,7 +156,7 @@
  "6595": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
