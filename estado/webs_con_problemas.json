@@ -93,14 +93,14 @@
  "4681": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 32,
+  "fallos": 33,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
  "4971": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 61,
+  "fallos": 62,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
@@ -128,7 +128,7 @@
  "7718": {
   "desde": "17/12 03:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.laxainmobiliaria.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeout",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Laxa Inmobiliaria",
   "url": "https://www.laxainmobiliaria.com/ads/alquiler/inmueble/"
  },
