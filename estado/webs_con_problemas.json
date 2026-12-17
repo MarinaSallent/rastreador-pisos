@@ -2,7 +2,7 @@
  "10571": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
@@ -16,7 +16,7 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 526,
+  "fallos": 527,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
  },
@@ -34,17 +34,10 @@
   "nombre": "Fincas y Servicios Juridicos Horta SL",
   "url": "https://www.agarapropiedades.com/es/alquiler"
  },
- "13555": {
-  "desde": "17/12 09:16",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 16,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
- },
  "1371": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -65,7 +58,7 @@
  "3168": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -93,7 +86,7 @@
  "4971": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
@@ -107,7 +100,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 546,
+  "fallos": 547,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
