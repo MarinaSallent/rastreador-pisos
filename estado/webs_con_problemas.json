@@ -58,7 +58,7 @@
  "12807": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -86,7 +86,7 @@
  "13835": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
