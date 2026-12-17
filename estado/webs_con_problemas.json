@@ -6,13 +6,6 @@
   "nombre": "Ofolome Property SLU",
   "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
  },
- "10271": {
-  "desde": "17/12 09:16",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 20,
-  "nombre": "MMRealEstate",
-  "url": "https://www.mmrealestate.com/es/mercados/montenegro"
- },
  "10508": {
   "desde": "17/12 13:26",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pimpamcapital.com', port=443): Max retries exceeded with url: /alquilar/alquiler/ (Caused by ConnectTimeoutError(<",
@@ -121,7 +114,7 @@
  "237": {
   "desde": "27/11 19:54",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.businfreu.net/alquiler/es/",
-  "fallos": 571,
+  "fallos": 572,
   "nombre": "Businfreu Fincas - Numància Habitat",
   "url": "https://www.businfreu.net/alquiler/es/"
  },
@@ -149,7 +142,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 542,
+  "fallos": 543,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
