@@ -51,7 +51,7 @@
  "12533": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
