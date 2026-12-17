@@ -51,7 +51,7 @@
  "233": {
   "desde": "17/12 14:46",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -86,14 +86,14 @@
  "4681": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
  "4971": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
