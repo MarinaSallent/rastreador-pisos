@@ -23,7 +23,7 @@
  "10916": {
   "desde": "17/12 09:16",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
@@ -51,7 +51,7 @@
  "12533": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -118,13 +118,6 @@
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
- "5942": {
-  "desde": "17/12 03:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.monturiolserveisimmobiliaris.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by Co",
-  "fallos": 7,
-  "nombre": "Monturiol Serveis Immobiliaris",
-  "url": "https://www.monturiolserveisimmobiliaris.com/ads/alquiler/inmueble/"
- },
  "6280": {
   "desde": "17/12 09:16",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
@@ -156,7 +149,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 541,
+  "fallos": 542,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
