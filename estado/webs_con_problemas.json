@@ -9,7 +9,7 @@
  "11304": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 32,
+  "fallos": 33,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
  },
@@ -29,15 +29,15 @@
  },
  "12816": {
   "desde": "17/12 03:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.casabellalatevallar.es', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeo",
-  "fallos": 6,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.casabellalatevallar.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 7,
   "nombre": "Casa Bella La Teva Llar",
   "url": "https://www.casabellalatevallar.es/ads/alquiler/inmueble/"
  },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 552,
+  "fallos": 553,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -72,7 +72,7 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 489,
+  "fallos": 490,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
@@ -100,7 +100,7 @@
  "4971": {
   "desde": "15/12 15:26",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 60,
+  "fallos": 61,
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
@@ -135,7 +135,7 @@
  "8945": {
   "desde": "17/12 03:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lospisosdeines.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Los pisos de Inés",
   "url": "https://www.lospisosdeines.com/ads/alquiler/inmueble/"
  },
@@ -149,7 +149,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 530,
+  "fallos": 531,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  },
