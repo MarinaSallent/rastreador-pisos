@@ -6,13 +6,6 @@
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
- "11187": {
-  "desde": "17/12 18:01",
-  "error": "SSLError: HTTPSConnectionPool(host='maxloyalty.es', port=443): Max retries exceeded with url: /propiedades/calle-almogavers87-4o-planta-de-barcelona/ (Caused by",
-  "fallos": 8,
-  "nombre": "Max Loyalty Properties",
-  "url": "https://maxloyalty.es/propiedades/calle-almogavers87-4o-planta-de-barcelona/"
- },
  "11304": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
@@ -65,7 +58,7 @@
  "3168": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
