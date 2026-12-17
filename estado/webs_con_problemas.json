@@ -1,11 +1,4 @@
 {
- "10508": {
-  "desde": "17/12 13:26",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pimpamcapital.com', port=443): Max retries exceeded with url: /alquilar/alquiler/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
-  "nombre": "Pimpam Capital SL",
-  "url": "https://www.pimpamcapital.com/alquilar/alquiler/"
- },
  "10571": {
   "desde": "17/12 14:46",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
@@ -65,7 +58,7 @@
  "233": {
   "desde": "17/12 14:46",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -93,7 +86,7 @@
  "4485": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
