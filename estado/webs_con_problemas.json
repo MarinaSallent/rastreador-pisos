@@ -58,23 +58,16 @@
  "3168": {
   "desde": "16/12 06:18",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 33,
+  "fallos": 34,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 490,
+  "fallos": 491,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
- },
- "360": {
-  "desde": "17/12 03:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.blanchroig.com', port=443): Max retries exceeded with url: /ads/lloguer/immoble/ (Caused by ConnectTimeoutError(<H",
-  "fallos": 6,
-  "nombre": "Blanch Roig Finques (3 oficinas)",
-  "url": "https://www.blanchroig.com/ads/lloguer/immoble/"
  },
  "4485": {
   "desde": "16/12 06:18",
@@ -114,7 +107,7 @@
  "6712": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 40,
+  "fallos": 41,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
