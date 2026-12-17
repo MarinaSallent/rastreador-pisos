@@ -16,9 +16,23 @@
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
-  "fallos": 510,
+  "fallos": 511,
   "nombre": "Bergua Gestió D'immobles",
   "url": "https://www.bergua.es/alquiler/es/"
+ },
+ "12096": {
+  "desde": "17/12 03:19",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.miahouse.es', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeoutError(<HT",
+  "fallos": 6,
+  "nombre": "Mia House",
+  "url": "https://www.miahouse.es/ads/alquiler/inmueble/"
+ },
+ "12816": {
+  "desde": "17/12 03:19",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.casabellalatevallar.es', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeo",
+  "fallos": 6,
+  "nombre": "Casa Bella La Teva Llar",
+  "url": "https://www.casabellalatevallar.es/ads/alquiler/inmueble/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -58,9 +72,16 @@
  "3367": {
   "desde": "27/11 19:55",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 488,
+  "fallos": 489,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
+ },
+ "360": {
+  "desde": "17/12 03:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.blanchroig.com', port=443): Max retries exceeded with url: /ads/lloguer/immoble/ (Caused by ConnectTimeoutError(<H",
+  "fallos": 6,
+  "nombre": "Blanch Roig Finques (3 oficinas)",
+  "url": "https://www.blanchroig.com/ads/lloguer/immoble/"
  },
  "4485": {
   "desde": "16/12 06:18",
@@ -83,6 +104,13 @@
   "nombre": "Finques Ferreri (2 oficinas)",
   "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
+ "5942": {
+  "desde": "17/12 03:18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.monturiolserveisimmobiliaris.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by Co",
+  "fallos": 6,
+  "nombre": "Monturiol Serveis Immobiliaris",
+  "url": "https://www.monturiolserveisimmobiliaris.com/ads/alquiler/inmueble/"
+ },
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
@@ -93,9 +121,23 @@
  "6712": {
   "desde": "16/12 06:18",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 36,
+  "fallos": 37,
   "nombre": "Espai Bcn Flats",
   "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
+ },
+ "7718": {
+  "desde": "17/12 03:19",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.laxainmobiliaria.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeout",
+  "fallos": 6,
+  "nombre": "Laxa Inmobiliaria",
+  "url": "https://www.laxainmobiliaria.com/ads/alquiler/inmueble/"
+ },
+ "8945": {
+  "desde": "17/12 03:19",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lospisosdeines.com', port=443): Max retries exceeded with url: /ads/alquiler/inmueble/ (Caused by ConnectTimeoutEr",
+  "fallos": 6,
+  "nombre": "Los pisos de Inés",
+  "url": "https://www.lospisosdeines.com/ads/alquiler/inmueble/"
  },
  "9498": {
   "desde": "26/11 14:29",
@@ -110,5 +152,12 @@
   "fallos": 530,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
+ },
+ "https://www.akropolys.net/listadoads.aspx": {
+  "desde": "17/12 03:19",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.akropolys.net', port=443): Max retries exceeded with url: /listadoads.aspx (Caused by ConnectTimeoutError(<HTTPSCo",
+  "fallos": 6,
+  "nombre": "Akropolys",
+  "url": "https://www.akropolys.net/listadoads.aspx"
  }
 }
