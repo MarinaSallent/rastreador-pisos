@@ -9,7 +9,7 @@
  "11304": {
   "desde": "18/12 08:34",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
  },
@@ -36,8 +36,8 @@
  },
  "1371": {
   "desde": "18/12 08:34",
-  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.gonzalezmartinez.net/inmuebles/alquiler",
-  "fallos": 8,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 9,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
