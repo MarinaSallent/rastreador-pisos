@@ -337,8 +337,8 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1797589544.9758434,
   "urls": [
-   "https://capolra.com/es/alquiler/ref-8001",
    "https://capolra.com/es/alquiler/ref-2830",
+   "https://capolra.com/es/alquiler/ref-8001",
    "https://capolra.com/es/alquiler/ref-7956",
    "https://capolra.com/es/alquiler/ref-8427",
    "https://capolra.com/es/alquiler/ref-6972",
@@ -1201,7 +1201,16 @@
  },
  "1203": {
   "desde": 1797586233.093044,
-  "urls": []
+  "ultimo_nuevo": 1797593741.8491259,
+  "urls": [
+   "https://bergua.es/alquiler/es/ficha/parking-de-moto/barcelona/dreta-de-l-eixample/2810/15604685/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/barcelona/la-dreta-de-l-eixample/2810/30761557/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/castelldefels/playa/2810/11525254/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/castelldefels/lluminetes/2810/14791435/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/castelldefels/playa/2810/14791158/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/castelldefels/playa/2810/11209079/es",
+   "https://bergua.es/alquiler/es/ficha/local-comercial/castelldefels/playa/2810/27640004/es"
+  ]
  },
  "12035": {
   "desde": 1795273914.6741834,
@@ -3296,8 +3305,9 @@
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
+   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
@@ -3307,7 +3317,6 @@
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-ronda-general-mitre",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
-   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-les-corts",
    "https://atico.es/property/atico-en-venta-en-gracia-2",
@@ -6016,8 +6025,8 @@
    "https://solvia.es/es/propiedades/alquilar/nave-industrial-valencia-215656-261540",
    "https://solvia.es/es/propiedades/alquilar/locales-sevilla-220861-268106",
    "https://solvia.es/es/propiedades/alquilar/locales-sant-boi-de-llobregat-207878-253096",
-   "https://solvia.es/es/propiedades/alquilar/locales-vilanova-i-la-geltru-184315-223312",
    "https://solvia.es/es/propiedades/alquilar/locales-viladecans-163170-200924",
+   "https://solvia.es/es/propiedades/alquilar/locales-vilanova-i-la-geltru-184315-223312",
    "https://solvia.es/es/propiedades/alquilar/locales-leganes-220510-267649",
    "https://solvia.es/es/propiedades/alquilar/locales-torrent-207396-252534",
    "https://solvia.es/es/propiedades/alquilar/locales-badalona-168112-206237",
@@ -6785,11 +6794,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
