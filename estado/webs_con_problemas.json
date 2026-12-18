@@ -23,7 +23,7 @@
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 569,
+  "fallos": 570,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
@@ -58,7 +58,7 @@
  "3168": {
   "desde": "17/12 14:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
