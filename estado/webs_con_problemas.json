@@ -6,13 +6,6 @@
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
- "10916": {
-  "desde": "18/12 03:52",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 6,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
  "11304": {
   "desde": "18/12 08:34",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
@@ -79,7 +72,7 @@
  "4681": {
   "desde": "18/12 08:34",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.nolkersconsulting.com/inmuebles/alquiler\", waiting until \"networkidl",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
  },
@@ -107,7 +100,7 @@
  "6584": {
   "desde": "29/11 03:50",
   "error": "SSLError: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
-  "fallos": 563,
+  "fallos": 564,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -131,6 +124,13 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
+ },
+ "https://abarca.preview.softr.app/": {
+  "desde": "18/12 08:59",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://abarca.preview.softr.app/\", waiting until \"networkidle\"\n",
+  "fallos": 6,
+  "nombre": "Abarca",
+  "url": "https://abarca.preview.softr.app/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
