@@ -6,13 +6,6 @@
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
- "11304": {
-  "desde": "18/12 08:34",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 12,
-  "nombre": "Gesercat Assessors",
-  "url": "https://www.gesercat.net/inmuebles/alquiler"
- },
  "1203": {
   "desde": "27/11 19:55",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bergua.es/alquiler/es/",
@@ -51,7 +44,7 @@
  "3168": {
   "desde": "18/12 08:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -65,7 +58,7 @@
  "4485": {
   "desde": "18/12 08:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -75,13 +68,6 @@
   "fallos": 10,
   "nombre": "Nolkers Consulting",
   "url": "https://www.nolkersconsulting.com/inmuebles/alquiler"
- },
- "4971": {
-  "desde": "18/12 08:34",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona\", waiting until \"n",
-  "fallos": 10,
-  "nombre": "Finques Ferreri (2 oficinas)",
-  "url": "https://www.ferreri.es/inmuebles/viviendas/alquiler/barcelona"
  },
  "6584": {
   "desde": "29/11 03:50",
