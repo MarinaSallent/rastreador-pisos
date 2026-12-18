@@ -2,7 +2,7 @@
  "11190": {
   "desde": "18/12 17:08",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://estudifaro.com/alquiler/",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Estudifaro",
   "url": "https://estudifaro.com/alquiler/"
  },
@@ -37,7 +37,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 572,
+  "fallos": 573,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
