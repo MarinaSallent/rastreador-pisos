@@ -3305,6 +3305,8 @@
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-5",
+   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
+   "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
@@ -3315,7 +3317,6 @@
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-la-nova-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-ronda-general-mitre",
-   "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-les-corts",
@@ -3326,7 +3327,6 @@
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-sarria-2",
-   "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-gracia-encarnacio",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella",
    "https://atico.es/property/atico-en-venta-en-el-guinardo-seglexx",
@@ -6794,10 +6794,10 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
