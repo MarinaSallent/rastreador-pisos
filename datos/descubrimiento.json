@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.mediamarkt.es/es/category/c%C3%A1maras-compactas-308.html",
-   "https://www.elcorteingles.es/fotografia-y-vlogging/electronica/camaras-digitales/?msockid=0e0390e2515c6784204988d1503666ce",
-   "https://www.amazon.es/camaras-digitales/b?node=930859031",
-   "https://www.fnac.es/foto-videocamara/Camaras-Digitales-Compactas/s98372",
-   "https://www.mediamarkt.es/es/category/fotograf%C3%ADa-306.html"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
