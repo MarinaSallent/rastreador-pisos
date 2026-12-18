@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://es.wikipedia.org/wiki/Will_Smith",
-   "https://en.wikipedia.org/wiki/Will_Smith",
-   "https://www.imdb.com/name/nm0000226/",
-   "https://www.lavanguardia.com/topics/will-smith",
-   "https://willsmith.com/"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
