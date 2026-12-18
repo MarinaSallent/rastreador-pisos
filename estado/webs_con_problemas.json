@@ -30,7 +30,7 @@
  "1371": {
   "desde": "18/12 08:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -47,13 +47,6 @@
   "fallos": 11,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "3367": {
-  "desde": "27/11 19:55",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html\", waiting un",
-  "fallos": 516,
-  "nombre": "Tecnocasa (166 oficinas)",
-  "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
  "4485": {
   "desde": "18/12 08:34",
@@ -75,13 +68,6 @@
   "fallos": 567,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "6712": {
-  "desde": "18/12 08:34",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.espaibcnflats.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 12,
-  "nombre": "Espai Bcn Flats",
-  "url": "https://www.espaibcnflats.net/inmuebles/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
