@@ -27,6 +27,13 @@
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
+ "13934": {
+  "desde": "18/12 22:33",
+  "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
+  "fallos": 6,
+  "nombre": "DP Real Estate",
+  "url": "https://dprealestate.es/en/rent-en/"
+ },
  "233": {
   "desde": "18/12 18:52",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
