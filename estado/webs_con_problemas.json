@@ -1,11 +1,4 @@
 {
- "11190": {
-  "desde": "18/12 17:08",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='estudifaro.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
-  "nombre": "Estudifaro",
-  "url": "https://estudifaro.com/alquiler/"
- },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -30,7 +23,7 @@
  "1371": {
   "desde": "18/12 18:53",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -44,7 +37,7 @@
  "3168": {
   "desde": "18/12 18:53",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
