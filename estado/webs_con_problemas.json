@@ -2,7 +2,7 @@
  "10571": {
   "desde": "18/12 08:34",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.reddfincas3000.com/alquiler/\", waiting until \"networkidle\"\n",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Reddfincas 3000 inversiones inmobiliarias",
   "url": "https://www.reddfincas3000.com/alquiler/"
  },
@@ -16,7 +16,7 @@
  "11304": {
   "desde": "18/12 08:34",
   "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesercat.net/inmuebles/alquiler\", waiting until \"networkidle\"\n",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gesercat Assessors",
   "url": "https://www.gesercat.net/inmuebles/alquiler"
  },
