@@ -584,12 +584,13 @@
  },
  "10858": {
   "desde": 1795282404.4271312,
-  "ultimo_nuevo": 1797598985.1928082,
+  "ultimo_nuevo": 1797622409.4761028,
   "urls": [
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/san-sebastian-de-los-reyes/piso/madr75318.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr68457.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/fuente-de-fresno/casa-villa/madr70889.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/san-sebastian-de-los-reyes/casa-villa/madr75166.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/san-francesc/piso/valr44091.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/san-francesc/piso/valr75148.html",
    "https://lucasfox.es/alquilar-vivienda/espana/galicia/vigo/piso/vigr72772.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/playa-malvarrosa/piso/valr73911.html",
@@ -607,6 +608,7 @@
    "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr42671.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/cortes/piso/madr65933.html",
    "https://lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/eixample/eixample-derecho/piso/bcnr74390.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/pla-del-remei/piso/valr39509.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr75002.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/chamberi/almagro/piso/madr75364.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/el-carmen/atico/valr42256.html",
@@ -2989,11 +2991,11 @@
    "https://bcn-advisors.com/propiedades/impresionante-loft-en-edificio-de-alto-standing",
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
-   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
    "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes"
@@ -6814,11 +6816,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
