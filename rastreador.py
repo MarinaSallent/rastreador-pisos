@@ -450,9 +450,18 @@ def local_es_vivienda(texto: str) -> bool:
     return False
 
 
+RE_VENTA_CLARA = re.compile(r"\b(en venta|se vende|for sale|en venda|es ven|venta de|piso en venta|casa en venta)\b")
+RE_ALQUILER_CLARO = re.compile(r"\b(alquiler|alquilar|alquila|lloguer|llogar|es lloga|se alquila|for rent|to rent|"
+                               r"arrendamiento|renting)\b")
+
+
 def es_venta(texto: str) -> bool:
+    """«€/mes» o «monthly» indican alquiler, salvo que el anuncio diga claramente que se vende (una cuota de
+    hipoteca también va «al mes»). Una palabra de alquiler explícita siempre gana."""
     t = normalizar(texto).replace("-", " ").replace("_", " ")
-    return bool(RE_VENTA.search(t)) and not RE_ALQUILER.search(t)
+    if not RE_VENTA.search(t) or RE_ALQUILER_CLARO.search(t):
+        return False
+    return bool(RE_VENTA_CLARA.search(t)) or not RE_ALQUILER.search(t)
 
 
 def _buscar(t: str, palabras: list[str]) -> int | None:
@@ -739,7 +748,13 @@ SESION.headers.update({"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9,ca;q
 def descargar(url: str, timeout: int, modo: str = "") -> str:
     if "js" in modo.strip().lower().split("-"):  # «js» o «js-texto»
         return descargar_js(url, timeout)
-    r = SESION.get(url, timeout=timeout)
+    try:
+        r = SESION.get(url, timeout=timeout)
+    except requests.exceptions.SSLError:
+        # certificado caducado o mal instalado en la web de la agencia: es una página pública que solo leemos
+        import urllib3
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+        r = SESION.get(url, timeout=timeout, verify=False)
     r.raise_for_status()
     if not r.encoding or r.encoding.lower() == "iso-8859-1":
         r.encoding = r.apparent_encoding
@@ -752,7 +767,16 @@ def descargar_js(url: str, timeout: int) -> str:
     with sync_playwright() as p:
         nav = p.chromium.launch(channel="chrome")  # Chrome viene instalado en GitHub Actions
         pag = nav.new_page(user_agent=UA, locale="es-ES")
-        pag.goto(url, timeout=timeout * 1000, wait_until="networkidle")
+        try:
+            pag.goto(url, timeout=max(timeout, 45) * 1000, wait_until="domcontentloaded")
+        except Exception:
+            if not pag.content() or len(pag.content()) < 2000:
+                raise
+        try:  # que acaben de pintarse los pisos; webs con chats o anuncios nunca llegan a «networkidle»
+            pag.wait_for_load_state("networkidle", timeout=8000)
+        except Exception:
+            pass
+        pag.wait_for_timeout(2500)
         contenido = pag.content()
         nav.close()
         return contenido
