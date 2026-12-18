@@ -2,7 +2,7 @@
  "11190": {
   "desde": "18/12 17:08",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://estudifaro.com/alquiler/",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Estudifaro",
   "url": "https://estudifaro.com/alquiler/"
  },
