@@ -1,8 +1,8 @@
 {
  "11190": {
   "desde": "18/12 17:08",
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://estudifaro.com/alquiler/",
-  "fallos": 10,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='estudifaro.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 11,
   "nombre": "Estudifaro",
   "url": "https://estudifaro.com/alquiler/"
  },
