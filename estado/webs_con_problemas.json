@@ -79,7 +79,7 @@
  "12156": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -107,14 +107,14 @@
  "12533": {
   "desde": "19/12 11:26",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
  "12807": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -135,7 +135,7 @@
  "13555": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -149,7 +149,7 @@
  "13588": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -240,7 +240,7 @@
  "5040": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
