@@ -69,13 +69,6 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "4839": {
-  "desde": "19/12 16:54",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 6,
-  "nombre": "Mauri Assessors",
-  "url": "https://www.mauriassessors.cat/popietats-lloguer/"
- },
  "9498": {
   "desde": "26/11 14:29",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
@@ -86,7 +79,7 @@
  "9644": {
   "desde": "19/12 16:34",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.domzula.com/seguro-impago-alquiler",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Domzula",
   "url": "https://www.domzula.com/seguro-impago-alquiler"
  },
