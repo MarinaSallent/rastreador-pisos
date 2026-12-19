@@ -2,7 +2,7 @@
  "10113": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Ofolome Property SLU",
   "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
  },
@@ -65,7 +65,7 @@
  "11852": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -149,7 +149,7 @@
  "13588": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -170,21 +170,21 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
  "1424": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
  "1813": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
@@ -198,7 +198,7 @@
  "3248": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='actiuimmobiliaria.com', port=443): Max retries exceeded with url: /properties/planta-baja-de-alquiler-en-coll-fava/ (C",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Actiu Immobiliaria",
   "url": "https://actiuimmobiliaria.com/properties/planta-baja-de-alquiler-en-coll-fava/"
  },
@@ -310,7 +310,7 @@
  "7698": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
