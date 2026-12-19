@@ -9,7 +9,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 49,
+  "fallos": 50,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -30,7 +30,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 34,
+  "fallos": 35,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -51,7 +51,7 @@
  "4485": {
   "desde": "19/12 07:59",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 23,
+  "fallos": 24,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -62,17 +62,10 @@
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
- "9644": {
-  "desde": "19/12 16:34",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.domzula.com/seguro-impago-alquiler",
-  "fallos": 14,
-  "nombre": "Domzula",
-  "url": "https://www.domzula.com/seguro-impago-alquiler"
- },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 610,
+  "fallos": 611,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
