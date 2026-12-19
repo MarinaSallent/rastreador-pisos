@@ -34,13 +34,6 @@
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
- "11852": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 13,
-  "nombre": "Un Partiqular",
-  "url": "https://onepro.es/alquila-tu-vivienda/"
- },
  "12156": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
@@ -82,13 +75,6 @@
   "fallos": 578,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "1302": {
-  "desde": "19/12 11:24",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 19,
-  "nombre": "Fernández Fincas (2 oficinas)",
-  "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
  "13555": {
   "desde": "19/12 11:25",
@@ -181,13 +167,6 @@
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
- "6584": {
-  "desde": "19/12 11:24",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 14,
-  "nombre": "Immobufalà",
-  "url": "https://www.immobufala.com/rent"
- },
  "6595": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
@@ -202,26 +181,12 @@
   "nombre": "Barcelona Property Company",
   "url": "https://barcelonapropertycompany.com/rentals/"
  },
- "6832": {
-  "desde": "19/12 11:24",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Arel Home",
-  "url": "https://www.arelhome.es/en-alquiler/"
- },
  "7104": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
   "fallos": 14,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
- },
- "7274": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 19,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
  "7698": {
   "desde": "19/12 11:25",
