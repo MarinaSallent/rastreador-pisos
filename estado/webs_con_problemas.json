@@ -1,11 +1,4 @@
 {
- "10412": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 13,
-  "nombre": "Finques Tebé SL",
-  "url": "https://finquestebe.com/alquiler/"
- },
  "10800": {
   "desde": "19/12 11:25",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
@@ -111,13 +104,6 @@
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
- "3501": {
-  "desde": "19/12 11:24",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 11,
-  "nombre": "Prota House (2 oficinas)",
-  "url": "https://www.protahouse.com/alquiler/"
- },
  "4485": {
   "desde": "19/12 07:59",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
@@ -131,13 +117,6 @@
   "fallos": 6,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
- },
- "7698": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 16,
-  "nombre": "Martbel",
-  "url": "https://martbel.com/lloguer/"
  },
  "9420": {
   "desde": "19/12 11:25",
@@ -163,7 +142,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 602,
+  "fallos": 603,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
