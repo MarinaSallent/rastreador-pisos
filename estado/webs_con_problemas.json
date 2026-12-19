@@ -2,7 +2,7 @@
  "10113": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Ofolome Property SLU",
   "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
  },
@@ -58,14 +58,14 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 32,
+  "fallos": 33,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
  "11852": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -79,7 +79,7 @@
  "12156": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -100,7 +100,7 @@
  "12488": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -114,7 +114,7 @@
  "12807": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -128,7 +128,7 @@
  "1302": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
@@ -163,7 +163,7 @@
  "13840": {
   "desde": "19/12 11:26",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -191,7 +191,7 @@
  "3168": {
   "desde": "19/12 07:58",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 20,
+  "fallos": 21,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -275,7 +275,7 @@
  "6595": {
   "desde": "19/12 11:24",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -317,7 +317,7 @@
  "7762": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
@@ -331,7 +331,7 @@
  "9475": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Calvo",
   "url": "https://fincascalvo.com/alquileres/"
  },
