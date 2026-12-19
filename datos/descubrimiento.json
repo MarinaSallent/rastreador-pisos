@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://en.m.wikipedia.org/wiki/Prism_(Katy_Perry_album)",
+   "https://es.m.wikipedia.org/wiki/Prism_(%C3%A1lbum)",
+   "https://www.discogs.com/release/6496715-Katy-Perry-Prism",
+   "https://genius.com/albums/Katy-perry/Prism",
+   "https://www.youtube.com/playlist?list=PLlq7Qg7QtlOEWDRUu-Y5s7dPe_YOK5EJB"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
