@@ -20,13 +20,6 @@
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
- "12807": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 18,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
@@ -51,7 +44,7 @@
  "233": {
   "desde": "19/12 16:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
