@@ -29,8 +29,8 @@
  },
  "11627": {
   "desde": "18/12 14:03",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 42,
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
+  "fallos": 43,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -89,13 +89,6 @@
   "fallos": 18,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
- },
- "13588": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 17,
-  "nombre": "Gescym",
-  "url": "https://www.gescym.com/alquileres/"
  },
  "1371": {
   "desde": "19/12 07:58",
@@ -174,13 +167,6 @@
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
- "6716": {
-  "desde": "19/12 11:24",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='barcelonapropertycompany.com', port=443): Max retries exceeded with url: /rentals/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 16,
-  "nombre": "Barcelona Property Company",
-  "url": "https://barcelonapropertycompany.com/rentals/"
- },
  "7104": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
@@ -212,16 +198,9 @@
  "9644": {
   "desde": "19/12 16:34",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.domzula.com/seguro-impago-alquiler",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Domzula",
   "url": "https://www.domzula.com/seguro-impago-alquiler"
- },
- "9677": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 19,
-  "nombre": "La Clau de Sarrià SL",
-  "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
