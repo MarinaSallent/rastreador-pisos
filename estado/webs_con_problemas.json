@@ -41,13 +41,6 @@
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
- "12488": {
-  "desde": "19/12 11:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 15,
-  "nombre": "Gumper Asesores Inmobiliarios",
-  "url": "https://gumperapi.com/es/alquilar/"
- },
  "12807": {
   "desde": "19/12 11:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
@@ -65,7 +58,7 @@
  "1371": {
   "desde": "19/12 07:58",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 22,
+  "fallos": 23,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
