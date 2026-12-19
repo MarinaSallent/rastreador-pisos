@@ -23,16 +23,9 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
- },
- "3168": {
-  "desde": "18/12 18:53",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
-  "nombre": "Supervia Bcn SL",
-  "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
@@ -44,7 +37,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 580,
+  "fallos": 581,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
