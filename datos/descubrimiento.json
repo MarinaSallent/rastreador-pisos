@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://es.wikipedia.org/wiki/Jennifer_Lopez",
-   "https://en.wikipedia.org/wiki/Jennifer_Lopez",
-   "https://www.jenniferlopez.com/",
-   "https://www.lavanguardia.com/topics/jennifer-lopez",
-   "https://www.britannica.com/biography/Jennifer-Lopez"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -524,17 +515,8 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
-  "candidatas": [
-   "https://zhidao.baidu.com/question/390580985566214565.html",
-   "https://www.zhihu.com/question/306277104",
-   "https://zhidao.baidu.com/question/1518065619499243940.html",
-   "https://www.zhihu.com/question/267630464",
-   "https://www.zhihu.com/question/22056130"
-  ],
-  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
-  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
