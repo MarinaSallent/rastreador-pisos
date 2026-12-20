@@ -86,7 +86,7 @@
  "1371": {
   "desde": "19/12 07:58",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 35,
+  "fallos": 36,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -156,7 +156,7 @@
  "6595": {
   "desde": "20/12 00:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
