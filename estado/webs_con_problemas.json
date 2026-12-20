@@ -16,7 +16,7 @@
  "10800": {
   "desde": "20/12 00:31",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -44,7 +44,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 50,
+  "fallos": 51,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -93,7 +93,7 @@
  "13840": {
   "desde": "20/12 00:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -163,7 +163,7 @@
  "7762": {
   "desde": "20/12 00:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
