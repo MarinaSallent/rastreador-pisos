@@ -30,7 +30,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "SSLError: HTTPSConnectionPool(host='bonhogar85.com', port=443): Max retries exceeded with url: /es/alquiler (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -65,7 +65,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 623,
+  "fallos": 624,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
