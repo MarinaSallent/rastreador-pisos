@@ -41,20 +41,6 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
- "233": {
-  "desde": "19/12 16:54",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 13,
-  "nombre": "Finques Bou",
-  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
- },
- "6584": {
-  "desde": "20/12 00:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 7,
-  "nombre": "Immobufalà",
-  "url": "https://www.immobufala.com/rent"
- },
  "7762": {
   "desde": "20/12 00:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
