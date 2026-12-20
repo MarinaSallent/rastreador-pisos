@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.zhihu.com/question/369246321",
-   "https://www.zhihu.com/question/23663633",
-   "https://www.zhihu.com/topic/20222472/intro",
-   "https://www.zhihu.com/question/652673458",
-   "https://www.zhihu.com/en/answer/739724042"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -8374,6 +8365,10 @@
  "unik": {
   "estado": "busqueda_pendiente",
   "marca": "Unik"
+ },
+ "unilaw": {
+  "estado": "busqueda_pendiente",
+  "marca": "Unilaw Finques"
  },
  "urban oasis": {
   "estado": "web_ok",
