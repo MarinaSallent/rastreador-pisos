@@ -27,13 +27,6 @@
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
- "1223": {
-  "desde": "20/12 00:29",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 6,
-  "nombre": "Don Casa",
-  "url": "https://doncasa.com/propiedades-alquiler/"
- },
  "12533": {
   "desde": "20/12 00:31",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
@@ -47,13 +40,6 @@
   "fallos": 578,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "13555": {
-  "desde": "20/12 00:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 6,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
  },
  "13934": {
   "desde": "18/12 22:33",
