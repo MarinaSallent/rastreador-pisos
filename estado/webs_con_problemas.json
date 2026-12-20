@@ -1,11 +1,4 @@
 {
- "10113": {
-  "desde": "20/12 00:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
-  "nombre": "Ofolome Property SLU",
-  "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
- },
  "10271": {
   "desde": "20/12 00:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
@@ -55,13 +48,6 @@
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
- "12807": {
-  "desde": "20/12 00:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
@@ -75,20 +61,6 @@
   "fallos": 6,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
- },
- "1371": {
-  "desde": "19/12 07:58",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 37,
-  "nombre": "Gonzalez&Martinez",
-  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
- "13840": {
-  "desde": "20/12 00:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 8,
-  "nombre": "SG Properties",
-  "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "13934": {
   "desde": "18/12 22:33",
@@ -110,20 +82,6 @@
   "fallos": 24,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
- },
- "5040": {
-  "desde": "20/12 00:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 6,
-  "nombre": "Juvet Finques",
-  "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
- },
- "6280": {
-  "desde": "20/12 00:30",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 7,
-  "nombre": "Housing Bcn",
-  "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6584": {
   "desde": "20/12 00:30",
