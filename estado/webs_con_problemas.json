@@ -2,7 +2,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 75,
+  "fallos": 76,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -40,20 +40,6 @@
   "fallos": 55,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
- },
- "3168": {
-  "desde": "20/12 08:39",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 32,
-  "nombre": "Supervia Bcn SL",
-  "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "4485": {
-  "desde": "20/12 08:39",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 26,
-  "nombre": "Premium House (2 oficinas)",
-  "url": "https://www.premiumhouse.es/alquiler"
  },
  "9498": {
   "desde": "26/11 14:29",
