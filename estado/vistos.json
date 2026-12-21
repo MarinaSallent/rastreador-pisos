@@ -17,13 +17,14 @@
  },
  "10006": {
   "desde": 1795362707.5219314,
-  "ultimo_nuevo": 1796127283.6375937,
+  "ultimo_nuevo": 1797845915.2923677,
   "urls": [
    "https://parellada.cat/ca/llogar-propietat/31012443",
    "https://parellada.cat/ca/llogar-propietat/30660424",
    "https://parellada.cat/ca/llogar-propietat/30279251",
    "https://parellada.cat/ca/llogar-propietat/29622521",
    "https://parellada.cat/ca/llogar-propietat/27591175",
+   "https://parellada.cat/ca/llogar-propietat/21750065",
    "https://parellada.cat/ca/llogar-propietat/30503075",
    "https://parellada.cat/ca/llogar-propietat/30808844",
    "https://parellada.cat/ca/llogar-propietat/29715986",
@@ -3231,6 +3232,7 @@
   "urls": [
    "https://tecnocasa.es/alquiler/piso/barcelona/sant-cugat-del-valles/680485.html",
    "https://tecnocasa.es/alquiler/piso/barcelona/barcelona/680312.html",
+   "https://tecnocasa.es/alquiler/casa-rural/barcelona/vilanova-i-la-geltru/679796.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/664395.html",
    "https://tecnocasa.es/alquiler/boxplaza-de-garaje/barcelona/sant-adria-de-besos/671531.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/675029.html",
@@ -3243,7 +3245,6 @@
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/676393.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/granollers/676211.html",
    "https://tecnocasa.es/alquiler/edificio/barcelona/badalona/599570.html",
-   "https://tecnocasa.es/alquiler/casa-rural/barcelona/vilanova-i-la-geltru/679796.html",
    "https://tecnocasa.es/css/app.css?id=542de0e44d15d180fe3bb1cf8221b17a"
   ]
  },
@@ -6818,11 +6819,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
