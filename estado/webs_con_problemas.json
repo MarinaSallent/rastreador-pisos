@@ -1,4 +1,11 @@
 {
+ "11354": {
+  "desde": "21/12 08:34",
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.gralen.es', port=443): Max retries exceeded with url: /propiedades-en-alquiler/ (Caused by NameResolutionError(\"H",
+  "fallos": 6,
+  "nombre": "GRALEN",
+  "url": "https://www.gralen.es/propiedades-en-alquiler/"
+ },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -65,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 631,
+  "fallos": 632,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
