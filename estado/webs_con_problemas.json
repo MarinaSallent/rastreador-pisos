@@ -2,7 +2,7 @@
  "1021": {
   "desde": "21/12 16:28",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Segarra & Froment Assessors",
   "url": "https://www.fincas-segarra.com/en-alquiler/"
  },
@@ -37,7 +37,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 84,
+  "fallos": 85,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
