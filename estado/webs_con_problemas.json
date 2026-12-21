@@ -41,6 +41,13 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
+ "3367": {
+  "desde": "21/12 17:16",
+  "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
+  "fallos": 6,
+  "nombre": "Tecnocasa (166 oficinas)",
+  "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
+ },
  "9498": {
   "desde": "26/11 14:29",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
