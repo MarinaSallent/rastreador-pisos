@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.youtube.com/watch?v=YQHsXMglC9A",
-   "https://en.wikipedia.org/wiki/Hello_(Adele_song)",
-   "https://www.youtube.com/watch?v=MWXt4WZCSFM",
-   "https://genius.com/Adele-hello-lyrics",
-   "https://es.wikipedia.org/wiki/Hello_(canci%C3%B3n_de_Adele)"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
