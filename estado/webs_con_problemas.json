@@ -27,17 +27,10 @@
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
- "1371": {
-  "desde": "21/12 07:33",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 11,
-  "nombre": "Gonzalez&Martinez",
-  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 21,
+  "fallos": 22,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
