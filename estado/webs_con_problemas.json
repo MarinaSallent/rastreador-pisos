@@ -9,14 +9,14 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 93,
+  "fallos": 94,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 85,
+  "fallos": 86,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -41,6 +41,13 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
+ "6538": {
+  "desde": "21/12 13:28",
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786",
+  "fallos": 6,
+  "nombre": "Fincas Azcoitia",
+  "url": "http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786"
+ },
  "9498": {
   "desde": "26/11 14:29",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
@@ -51,7 +58,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 649,
+  "fallos": 650,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
