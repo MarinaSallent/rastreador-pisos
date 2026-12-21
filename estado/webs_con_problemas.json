@@ -2,21 +2,21 @@
  "11354": {
   "desde": "21/12 08:34",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.gralen.es', port=443): Max retries exceeded with url: /propiedades-en-alquiler/ (Caused by NameResolutionError(\"H",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "GRALEN",
   "url": "https://www.gralen.es/propiedades-en-alquiler/"
  },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 90,
+  "fallos": 91,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 84,
+  "fallos": 85,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
