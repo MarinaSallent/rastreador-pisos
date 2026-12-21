@@ -586,7 +586,7 @@
  },
  "10858": {
   "desde": 1795282404.4271312,
-  "ultimo_nuevo": 1797622409.4761028,
+  "ultimo_nuevo": 1797854023.4196892,
   "urls": [
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/san-sebastian-de-los-reyes/piso/madr75318.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr68457.html",
@@ -608,6 +608,7 @@
    "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr28517.html",
    "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr42671.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/cortes/piso/madr65933.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/playa-malvarrosa/piso/valr75103.html",
    "https://lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/eixample/eixample-derecho/piso/bcnr74390.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/pla-del-remei/piso/valr39509.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr75002.html",
@@ -3320,6 +3321,7 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-gracia-encarnacio",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
@@ -3329,7 +3331,6 @@
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gevasi-johan-sebastian-bach",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
@@ -6061,8 +6062,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-socuellamos-208910-256518",
    "https://solvia.es/es/propiedades/alquilar/locales-basauri-221834-269386",
    "https://solvia.es/es/propiedades/alquilar/nave-industrial-fuenterrebollo-216651-262683",
@@ -6191,8 +6192,8 @@
    "https://iadespana.es/anuncios/barcelona-08/alquiler",
    "https://iadespana.es/anuncios/leon-24/alquiler",
    "https://iadespana.es/anuncios/alicante-03/alquiler",
-   "https://iadespana.es/anuncios/tarragona-43/alquiler",
    "https://iadespana.es/anuncios/illes-balears-07/alquiler",
+   "https://iadespana.es/anuncios/tarragona-43/alquiler",
    "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/valencia-46/alquiler",
    "https://iadespana.es/anuncios/murcia-30/alquiler",
@@ -6822,10 +6823,10 @@
   "desde": 1795804556.9860363,
   "urls": [
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
