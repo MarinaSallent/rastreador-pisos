@@ -2,7 +2,7 @@
  "11354": {
   "desde": "21/12 08:34",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.gralen.es', port=443): Max retries exceeded with url: /propiedades-en-alquiler/ (Caused by NameResolutionError(\"H",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "GRALEN",
   "url": "https://www.gralen.es/propiedades-en-alquiler/"
  },
@@ -16,7 +16,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 87,
+  "fallos": 88,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -40,13 +40,6 @@
   "fallos": 69,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
- },
- "6538": {
-  "desde": "21/12 13:28",
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786",
-  "fallos": 6,
-  "nombre": "Fincas Azcoitia",
-  "url": "http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786"
  },
  "9498": {
   "desde": "26/11 14:29",
