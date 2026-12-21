@@ -9,7 +9,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 107,
+  "fallos": 108,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -37,14 +37,14 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 78,
+  "fallos": 79,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
  "3367": {
   "desde": "21/12 17:16",
   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Tecnocasa (166 oficinas)",
   "url": "https://www.tecnocasa.es/alquiler/inmuebles/cataluna/barcelona.html"
  },
