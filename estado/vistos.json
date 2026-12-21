@@ -3325,6 +3325,7 @@
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
+   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-3",
    "https://atico.es/property/atico-en-venta-en-el-guinardo",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
@@ -3350,7 +3351,6 @@
    "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
    "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-4",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
-   "https://atico.es/property/atico-en-venta-en-la-dreta-de-leixample-2",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-les-corts",
@@ -3645,8 +3645,9 @@
  },
  "4041": {
   "desde": 1795273896.0997703,
-  "ultimo_nuevo": 1795536116.2660909,
+  "ultimo_nuevo": 1797877738.6862526,
   "urls": [
+   "https://finquespalau.com/piso-en-sant-just-desvern-es942679.html",
    "https://finquespalau.com/piso-en-barcelona-les-corts-con-ascensor-es660650.html",
    "https://finquespalau.com/piso-en-sant-just-desvern-mas-llui-con-piscina-es467621.html",
    "https://finquespalau.com/piso-en-esplugues-de-llobregat-montesa-con-ascensor-es1239054.html",
@@ -6059,8 +6060,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-girona-106606-135860",
    "https://solvia.es/es/propiedades/alquilar/locales-getafe-186075-225991",
    "https://solvia.es/es/propiedades/alquilar/oficina-ejido-el-205400-250450",
-   "https://solvia.es/es/propiedades/alquilar/nave-industrial-valencia-215656-261540",
    "https://solvia.es/es/propiedades/alquilar/locales-sevilla-220861-268106",
+   "https://solvia.es/es/propiedades/alquilar/nave-industrial-valencia-215656-261540",
    "https://solvia.es/es/propiedades/alquilar/locales-sant-boi-de-llobregat-207878-253096",
    "https://solvia.es/es/propiedades/alquilar/locales-madrid-221668-269190",
    "https://solvia.es/es/propiedades/alquilar/locales-vilanova-i-la-geltru-184315-223312",
@@ -6204,8 +6205,8 @@
    "https://iadespana.es/anuncios/barcelona-08/alquiler",
    "https://iadespana.es/anuncios/leon-24/alquiler",
    "https://iadespana.es/anuncios/alicante-03/alquiler",
-   "https://iadespana.es/anuncios/tarragona-43/alquiler",
    "https://iadespana.es/anuncios/illes-balears-07/alquiler",
+   "https://iadespana.es/anuncios/tarragona-43/alquiler",
    "https://iadespana.es/anuncios/valladolid-47/alquiler",
    "https://iadespana.es/anuncios/valencia-46/alquiler",
    "https://iadespana.es/anuncios/murcia-30/alquiler",
@@ -6835,11 +6836,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]

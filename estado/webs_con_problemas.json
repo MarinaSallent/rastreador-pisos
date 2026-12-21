@@ -2,21 +2,21 @@
  "1021": {
   "desde": "21/12 16:28",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Segarra & Froment Assessors",
   "url": "https://www.fincas-segarra.com/en-alquiler/"
  },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 110,
+  "fallos": 111,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 99,
+  "fallos": 100,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -40,6 +40,13 @@
   "fallos": 86,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
+ },
+ "4839": {
+  "desde": "21/12 19:29",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Mauri Assessors",
+  "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
  "9498": {
   "desde": "26/11 14:29",
