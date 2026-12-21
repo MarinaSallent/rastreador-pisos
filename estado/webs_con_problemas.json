@@ -2,7 +2,7 @@
  "11354": {
   "desde": "21/12 08:34",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.gralen.es', port=443): Max retries exceeded with url: /propiedades-en-alquiler/ (Caused by NameResolutionError(\"H",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "GRALEN",
   "url": "https://www.gralen.es/propiedades-en-alquiler/"
  },
@@ -16,7 +16,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 78,
+  "fallos": 79,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -37,14 +37,14 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 57,
+  "fallos": 58,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
