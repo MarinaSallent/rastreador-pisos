@@ -3232,6 +3232,7 @@
   "urls": [
    "https://tecnocasa.es/alquiler/piso/barcelona/sant-cugat-del-valles/680485.html",
    "https://tecnocasa.es/alquiler/piso/barcelona/barcelona/680312.html",
+   "https://tecnocasa.es/alquiler/casa-rural/barcelona/vilanova-i-la-geltru/679796.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/664395.html",
    "https://tecnocasa.es/alquiler/boxplaza-de-garaje/barcelona/sant-adria-de-besos/671531.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/675029.html",
@@ -3244,7 +3245,6 @@
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/676393.html",
    "https://tecnocasa.es/alquiler/local-comercial/barcelona/granollers/676211.html",
    "https://tecnocasa.es/alquiler/edificio/barcelona/badalona/599570.html",
-   "https://tecnocasa.es/alquiler/casa-rural/barcelona/vilanova-i-la-geltru/679796.html",
    "https://tecnocasa.es/css/app.css?id=542de0e44d15d180fe3bb1cf8221b17a"
   ]
  },
@@ -6059,8 +6059,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
+   "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
    "https://solvia.es/es/propiedades/alquilar/locales-socuellamos-208910-256518",
    "https://solvia.es/es/propiedades/alquilar/locales-basauri-221834-269386",
    "https://solvia.es/es/propiedades/alquilar/nave-industrial-fuenterrebollo-216651-262683",
@@ -6488,9 +6488,9 @@
   "desde": 1795273911.037688,
   "ultimo_nuevo": 1797253146.9574242,
   "urls": [
+   "https://lospisosdeines.com/ad/105016748",
    "https://lospisosdeines.com/ad/100718754",
    "https://lospisosdeines.com/ad/93944728",
-   "https://lospisosdeines.com/ad/105016748",
    "https://lospisosdeines.com/ad/82097329",
    "https://lospisosdeines.com/ad/100371074",
    "https://lospisosdeines.com/files/lospisosdeines/css/style.css"
@@ -6820,10 +6820,10 @@
   "desde": 1795804556.9860363,
   "urls": [
    "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
