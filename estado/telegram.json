@@ -1,13 +1,6 @@
 {
  "offset": 382224924,
  "pendientes": {
-  "038c11d23b": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282345,
-   "titulo": "Alquiler anual",
-   "url": "https://serviciosclaris.com/alquiler-anual/page/3"
-  },
   "0fc2d5ee82": {
    "agencia": "Area Retail",
    "estado": "avisado",
@@ -43,13 +36,6 @@
    "titulo": "800€al mes 37 0 0 Alquiler anual Otras casas – Barcelona 90.00 m2 Barcelona Nou Barris / Can Peguera, Nou Barris / Can P",
    "url": "https://serviciosclaris.com/properties/otras-casas-barcelona-90-00-m2-5"
   },
-  "387a528d37": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282397,
-   "titulo": "1,600€al mes 66 0 0 Alquiler anual Otras casas – Barcelona 85.00 m2 Barcelona Sant Andreu / El Congrés, Sant Andreu / El",
-   "url": "https://serviciosclaris.com/properties/otras-casas-barcelona-85-00-m2-3"
-  },
   "39347dc5a5": {
    "agencia": "Assessoria Balista Gestió Patrimonial SL",
    "estado": "avisado",
@@ -64,13 +50,6 @@
    "titulo": "Ficha Alquiler - Fincas Ollé",
    "url": "https://fincasolle.com/propiedad-alquiler/piso-en-poble-nou-con-zona-comunitaria-con-piscina--1851227"
   },
-  "518dbcbc6e": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282393,
-   "titulo": "Alquiler anual",
-   "url": "https://serviciosclaris.com/alquiler-anual/page/4"
-  },
   "597cb8cd82": {
    "agencia": "Reddfincas 3000 inversiones inmobiliarias",
    "estado": "avisado",
@@ -84,13 +63,6 @@
    "fecha": 1795804556,
    "titulo": "Piso En venta Calle de Natzaret, Santa Eulàlia",
    "url": "https://www.akropolys.net/ad/111241851"
-  },
-  "7649d58150": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282352,
-   "titulo": "1,200€al mes 53 0 0 Alquiler anual Otras casas – Barcelona 103.00 m2 Barcelona Sant Andreu, Sant Andreu, Barcelona Barce",
-   "url": "https://serviciosclaris.com/properties/otras-casas-barcelona-103-00-m2"
   },
   "7caad0affd": {
    "agencia": "Martbel",
@@ -112,13 +84,6 @@
    "fecha": 1795782453,
    "titulo": "Lista de Inmuebles",
    "url": "https://gesercat.net/inmuebles/concordia-can-rull"
-  },
-  "98ff1e0183": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282338,
-   "titulo": "3,300€al mes 51 0 0 Alquiler anual Otras casas – Barcelona 297.00 m2 Barcelona Sarrià - Sant Gervasi / El Putget, Sarrià",
-   "url": "https://serviciosclaris.com/properties/otras-casas-barcelona-297-00-m2"
   },
   "a8de67b121": {
    "agencia": "Aguilà-Bonfill",
@@ -150,20 +115,6 @@
    "titulo": "",
    "url": "https://inmoolaya.com/modules/properties/set-view.php?v=list&url=%2Fpropiedades-alquiler%2F"
   },
-  "c5a1e3fff9": {
-   "agencia": "Servicios Clarís Ipc",
-   "estado": "avisado",
-   "fecha": 1795282331,
-   "titulo": "1,600€al mes 46 0 0 Alquiler anual Otras casas – Barcelona 70.00 m2 Barcelona Sant Martí /  Parc Llacuna, Sant Martí /  ",
-   "url": "https://serviciosclaris.com/properties/otras-casas-barcelona-70-00-m2-4"
-  },
-  "c9dc506e8f": {
-   "agencia": "Martbel",
-   "estado": "avisado",
-   "fecha": 1795282404,
-   "titulo": "PIS RECENT REFORMAT",
-   "url": "https://martbel.com/immobles/pis-recent-reformat?portfolioCats=15"
-  },
   "cc973b945a": {
    "agencia": "Inmo Olaya SL",
    "estado": "avisado",
@@ -185,13 +136,6 @@
    "titulo": "Alquiler piso 3 habitaciones 63 m² Barcelona",
    "url": "https://www.iadespana.es/anuncio/piso-alquiler-3-habitaciones-barcelona-63m2/r174879"
   },
-  "dbcf65635e": {
-   "agencia": "Guinot Prunera",
-   "estado": "avisado",
-   "fecha": 1795282325,
-   "titulo": "CONFORT Y LUMINOSIDAD EN UNA VIVIENDA EXTERIOR CON ENCANTO",
-   "url": "https://guinotprunera.com/es/alquiler/ref-33797"
-  },
   "ead7037c00": {
    "agencia": "Almi Habitatges",
    "estado": "avisado",
@@ -207,5 +151,5 @@
    "url": "https://inmobiliaria.calvetpremium.com/es/alquiler/ref-4223"
   }
  },
- "resumen_problemas": "2026-12-20"
+ "resumen_problemas": "2026-12-21"
 }
