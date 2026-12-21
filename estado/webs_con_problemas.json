@@ -1,4 +1,11 @@
 {
+ "1021": {
+  "desde": "21/12 16:28",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
+  "fallos": 6,
+  "nombre": "Segarra & Froment Assessors",
+  "url": "https://www.fincas-segarra.com/en-alquiler/"
+ },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
