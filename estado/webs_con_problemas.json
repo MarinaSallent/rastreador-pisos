@@ -2,7 +2,7 @@
  "11354": {
   "desde": "21/12 08:34",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.gralen.es', port=443): Max retries exceeded with url: /propiedades-en-alquiler/ (Caused by NameResolutionError(\"H",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "GRALEN",
   "url": "https://www.gralen.es/propiedades-en-alquiler/"
  },
@@ -37,7 +37,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
