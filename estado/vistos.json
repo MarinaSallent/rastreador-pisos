@@ -3320,6 +3320,7 @@
   "desde": 1795273889.0414598,
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
+   "https://atico.es/property/atico-en-venta-en-gracia-encarnacio",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-sant-antoni-dels-sombrerers",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-via-augusta",
@@ -3331,7 +3332,6 @@
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-esquerra-de-leixample",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
-   "https://atico.es/property/atico-en-venta-en-gracia-encarnacio",
    "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi-copernic",
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-6",
    "https://atico.es/property/atico-en-venta-en-ciutat-vella-francesc-cambo",
@@ -4481,7 +4481,7 @@
  },
  "5243": {
   "desde": 1795273898.6125286,
-  "ultimo_nuevo": 1797264256.5286334,
+  "ultimo_nuevo": 1797853706.8621044,
   "urls": [
    "https://maxricart.com/propiedades/alquiler/espectacular-casa-de-diseno-en-la-bonanova/1895",
    "https://maxricart.com/propiedades/alquiler/villa-de-800-m-con-6-dormitorios-y-acceso-directo-a-la-playa-en-el-passeig-maritim-de-gava-mar/3979",
@@ -4504,10 +4504,11 @@
    "https://maxricart.com/propiedades/alquiler/atico-de-309-m-con-6-dormitorios-y-terraza-privada-en-can-rabia-tres-torres-barcelona/3248",
    "https://maxricart.com/propiedades/alquiler/piso-reformado-de-166-m-con-4-dormitorios-y-balcon-junto-a-la-avinguda-diagonal-eixample-barcelona/4561",
    "https://maxricart.com/propiedades/alquiler/duplex-de-240-m-con-3-dormitorios-terraza-privada-y-balcon-cerca-de-turo-park-galvany-barcelona/4709",
-   "https://maxricart.com/propiedades/alquiler/casa-adosada-de-300-m-con-5-dormitorios-y-piscina-comunitaria-cerca-de-la-playa-en-gava-mar/3781",
    "https://maxricart.com/propiedades/alquiler/piso-reformado-de-300-m-con-5-dormitorios-y-terraza-de-8-m-en-tres-torres-barcelona/4626",
    "https://maxricart.com/propiedades/alquiler/piso-de-293-m-con-2-dormitorios-y-terrazas-privadas-en-el-palau-moxo-ciutat-vella-barcelona/3578",
    "https://maxricart.com/propiedades/alquiler/piso-amueblado-de-diseno-cen-el-eixample/4616",
+   "https://maxricart.com/propiedades/alquiler/elegante-piso-reformado-en-finca-regia-junto-a-turo-park-148m/4732",
+   "https://maxricart.com/propiedades/alquiler/casa-adosada-de-300-m-con-5-dormitorios-y-piscina-comunitaria-cerca-de-la-playa-en-gava-mar/3781",
    "https://maxricart.com/propiedades/alquiler/piso-de-232-m-con-5-dormitorios-terraza-y-parking-en-pedralbes-barcelona/3620",
    "https://maxricart.com/propiedades/alquiler/lujosa-casa-en-primera-linea-de-mar-en-gava-mar-800m/3979",
    "https://maxricart.com/propiedades/alquiler/preciosa-casa-adosada-en-gava-mar/3781",
@@ -6060,8 +6061,8 @@
    "https://solvia.es/es/propiedades/alquilar/locales-tarragona-158881-196383",
    "https://solvia.es/es/propiedades/alquilar/locales-xeraco-201199-245942",
    "https://solvia.es/es/propiedades/alquilar/edificio-almaden-30-dormitorios-207005-252106",
-   "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
    "https://solvia.es/es/propiedades/alquilar/garaje-viladecans-209272-254667",
+   "https://solvia.es/es/propiedades/alquilar/locales-union-la-77431-98494",
    "https://solvia.es/es/propiedades/alquilar/locales-socuellamos-208910-256518",
    "https://solvia.es/es/propiedades/alquilar/locales-basauri-221834-269386",
    "https://solvia.es/es/propiedades/alquilar/nave-industrial-fuenterrebollo-216651-262683",
@@ -6820,11 +6821,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
