@@ -16,7 +16,7 @@
  "10412": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -44,7 +44,7 @@
  "11852": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -128,7 +128,7 @@
  "4774": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
