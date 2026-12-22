@@ -44,7 +44,7 @@
  "3168": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 20,
+  "fallos": 21,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -58,7 +58,7 @@
  "6528": {
   "desde": "22/12 08:54",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://fincasparater.com/arrendamiento/",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
