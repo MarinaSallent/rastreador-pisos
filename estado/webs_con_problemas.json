@@ -1,11 +1,4 @@
 {
- "10057": {
-  "desde": "22/12 14:55",
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.alquilerseguro.es/rent",
-  "fallos": 15,
-  "nombre": "Alquiler Seguro SAU",
-  "url": "https://www.alquilerseguro.es/rent"
- },
  "10113": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
@@ -51,7 +44,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 130,
+  "fallos": 131,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -86,7 +79,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 64,
+  "fallos": 65,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -166,13 +159,6 @@
   "fallos": 14,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
- },
- "9420": {
-  "desde": "22/12 14:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 18,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9475": {
   "desde": "22/12 14:30",
