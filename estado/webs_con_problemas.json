@@ -16,7 +16,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 140,
+  "fallos": 141,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -68,13 +68,6 @@
   "fallos": 14,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
- },
- "1813": {
-  "desde": "22/12 14:29",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 18,
-  "nombre": "Fincas Esteban",
-  "url": "https://fincasesteban.com/action/alquiler/"
  },
  "3168": {
   "desde": "22/12 05:34",
