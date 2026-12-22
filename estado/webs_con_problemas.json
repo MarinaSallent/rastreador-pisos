@@ -22,8 +22,8 @@
  },
  "1371": {
   "desde": "22/12 05:34",
-  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.gonzalezmartinez.net/inmuebles/alquiler",
-  "fallos": 18,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 19,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
