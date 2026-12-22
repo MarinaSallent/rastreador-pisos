@@ -2,7 +2,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 125,
+  "fallos": 126,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -23,7 +23,7 @@
  "1371": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
