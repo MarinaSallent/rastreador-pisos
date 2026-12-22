@@ -3005,10 +3005,10 @@
    "https://bcn-advisors.com/propiedades/extraordinaria-casa-de-lujo-en-alquiler-en-vallvidrera",
    "https://bcn-advisors.com/propiedades/marvilloso-loft-de-diseno-en-alquiler-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/increible-piso-modernista-reformado-a-estrenar-en-finca-esquinera-del-eixample",
-   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/increible-piso-reformado-con-elementos-originales-y-gran-terraza-en-gracia",
-   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
    "https://bcn-advisors.com/propiedades/formidable-y-luminoso-piso-alto-con-terraza-en-eixample",
+   "https://bcn-advisors.com/propiedades/impresionante-casa-de-obra-nueva-con-jardin-y-piscina",
+   "https://bcn-advisors.com/propiedades/fantastico-piso-reformado-a-estrenar-en-finca-regia-entre-eixample-y-el-born",
    "https://bcn-advisors.com/propiedades/casa-con-encanto-historico-y-gran-terraza-junto-a-la-sagrada-familia",
    "https://bcn-advisors.com/propiedades/esplendido-atico-duplex-con-grandes-terrazas-y-vistas-panoramicas-en-les-corts",
    "https://bcn-advisors.com/propiedades/increible-atico-con-grandes-terrazas-en-alquiler-en-pedralbes"
@@ -5158,8 +5158,10 @@
  },
  "6388": {
   "desde": 1795334389.2434797,
-  "ultimo_nuevo": 1797548493.679434,
+  "ultimo_nuevo": 1797980726.3793237,
   "urls": [
+   "https://aproperties.es/barcelona/la-sagrada-familia/piso-de-85-m2-en-alquiler-en-la-sagrada-familia-barcelona",
+   "https://aproperties.es/barcelona/eixample-esquerra/piso-de-64-m2-con-terraza-y-vistas-en-alquiler-en-eixample-esquerra-barcelona",
    "https://aproperties.es/barcelona/turo-parc/piso-de-150-m2-con-vistas-en-alquiler-en-turo-park-barcelona",
    "https://aproperties.es/barcelona/les-corts/piso-de-185-m2-con-vistas-en-alquiler-en-les-corts-barcelona",
    "https://aproperties.es/barcelona/el-putxet-i-farro/piso-de-85-m2-en-alquiler-en-el-putget-i-farro-barcelona",
@@ -6859,11 +6861,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
