@@ -58,7 +58,7 @@
  "6528": {
   "desde": "22/12 08:54",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://fincasparater.com/arrendamiento/",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
