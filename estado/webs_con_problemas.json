@@ -2,7 +2,7 @@
  "10057": {
   "desde": "22/12 14:55",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.alquilerseguro.es/rent",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Alquiler Seguro SAU",
   "url": "https://www.alquilerseguro.es/rent"
  },
@@ -16,7 +16,7 @@
  "10412": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -44,7 +44,7 @@
  "11852": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -100,21 +100,21 @@
  "1424": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
  "1813": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
  "3168": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 28,
+  "fallos": 29,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -149,7 +149,7 @@
  "7104": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
@@ -191,7 +191,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 693,
+  "fallos": 694,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
