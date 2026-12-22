@@ -2,7 +2,7 @@
  "10113": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ofolomeproperty.com', port=443): Max retries exceeded with url: /rent-a-flat-in-barcelona/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Ofolome Property SLU",
   "url": "https://ofolomeproperty.com/rent-a-flat-in-barcelona/"
  },
@@ -23,7 +23,7 @@
  "1151": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -65,7 +65,7 @@
  "1371": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 22,
+  "fallos": 23,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -121,14 +121,14 @@
  "4774": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
  "5040": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
@@ -170,7 +170,7 @@
  "9475": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Calvo",
   "url": "https://fincascalvo.com/alquileres/"
  },
