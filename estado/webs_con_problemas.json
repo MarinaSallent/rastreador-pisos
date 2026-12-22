@@ -9,7 +9,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 114,
+  "fallos": 115,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -30,7 +30,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 52,
+  "fallos": 53,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -58,7 +58,7 @@
  "6528": {
   "desde": "22/12 08:54",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://fincasparater.com/arrendamiento/",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
