@@ -23,7 +23,7 @@
  "11445": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
@@ -44,7 +44,7 @@
  "11852": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -128,14 +128,14 @@
  "4774": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
  "5040": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
