@@ -37,7 +37,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 135,
+  "fallos": 136,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -107,7 +107,7 @@
  "1813": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
@@ -128,7 +128,7 @@
  "4774": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
