@@ -1,13 +1,6 @@
 {
  "offset": 382224924,
  "pendientes": {
-  "0fc2d5ee82": {
-   "agencia": "Area Retail",
-   "estado": "avisado",
-   "fecha": 1795366612,
-   "titulo": "Ver inmueble",
-   "url": "https://arearetail.es/inmuebles/bdd9eb76531b42ab92ba7f90874bd3f9"
-  },
   "118133635a": {
    "agencia": "Finques Calvet SL (2 oficinas)",
    "estado": "avisado",
@@ -28,13 +21,6 @@
    "fecha": 1795803574,
    "titulo": "Se alquila, luminoso piso en sexta planta con vistas despejadas en la Sagrera, Barcelona",
    "url": "https://assessoriabalista.com/inmueble/se-alquila-luminoso-piso-en-sexta-planta-con-vistas-despejadas-en-la-sagrera-barcelona"
-  },
-  "459e80e51d": {
-   "agencia": "Finques Ollé",
-   "estado": "avisado",
-   "fecha": 1795366586,
-   "titulo": "Ficha Alquiler - Fincas Ollé",
-   "url": "https://fincasolle.com/propiedad-alquiler/piso-en-poble-nou-con-zona-comunitaria-con-piscina--1851227"
   },
   "73026ce62e": {
    "agencia": "Akropolys",
@@ -79,27 +65,6 @@
    "resultado": "El formulario tiene captcha y no lo relleno por ti: envíalo tú desde el enlace.",
    "titulo": "Ref 4523 - Piso de alquiler en la zona de Sant Gervasi, Barcelona. 71 m2 - Vivalco Real Estate",
    "url": "https://www.vivalco.com/property/ref-4523-piso-de-alquiler-en-la-zona-de-sant-gervasi-barcelona-71-m2/"
-  },
-  "c1ce7475de": {
-   "agencia": "Inmo Olaya SL",
-   "estado": "avisado",
-   "fecha": 1795366715,
-   "titulo": "",
-   "url": "https://inmoolaya.com/modules/properties/set-view.php?v=list&url=%2Fpropiedades-alquiler%2F"
-  },
-  "cc973b945a": {
-   "agencia": "Inmo Olaya SL",
-   "estado": "avisado",
-   "fecha": 1795366711,
-   "titulo": "",
-   "url": "https://inmoolaya.com/modules/properties/set-view.php?v=box&url=%2Fpropiedades-alquiler%2F"
-  },
-  "cdbc34c260": {
-   "agencia": "Optimum",
-   "estado": "avisado",
-   "fecha": 1795366599,
-   "titulo": "Alquiler la Vila de Gràcia OPT-1323 Ático en Vila de Gràcia 1.055,33 € / mes 26 m² 1 hab. 1 baño",
-   "url": "https://optim-e.com/es/propiedades/1181"
   },
   "d71594254e": {
    "agencia": "IAD España",
