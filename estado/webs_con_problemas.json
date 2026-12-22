@@ -30,7 +30,7 @@
  "1151": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -44,7 +44,7 @@
  "11852": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -72,7 +72,7 @@
  "1371": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 23,
+  "fallos": 24,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -107,7 +107,7 @@
  "1813": {
   "desde": "22/12 14:29",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasesteban.com', port=443): Max retries exceeded with url: /action/alquiler/ (Caused by ConnectTimeoutError(<HTTPSC",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Esteban",
   "url": "https://fincasesteban.com/action/alquiler/"
  },
@@ -142,7 +142,7 @@
  "6584": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -156,7 +156,7 @@
  "7698": {
   "desde": "22/12 14:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
