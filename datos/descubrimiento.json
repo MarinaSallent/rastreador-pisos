@@ -93,11 +93,7 @@
  },
  "activa": {
   "candidatas": [
-   "https://timp.pro/",
-   "https://timp.pro/panel/",
-   "https://2026.timp.pro/",
-   "https://web.timp.pro/",
-   "https://help.timp.pro/es/"
+   "https://www.forocoches.com/series/2014.html"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -528,8 +524,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://barcelonahacks.com/sagrada-familia-interior/",
+   "https://sagradafamilia.org.es/es/interior.html",
+   "https://www.barcelona.com/es/monumentos/sagrada-familia/interior",
+   "https://barcelona-sagrada-familia.es/interior/",
+   "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -782,8 +787,17 @@
   "web_dada": "https://www.adonaire.com"
  },
  "assessoria rangel": {
+  "candidatas": [
+   "https://ortopedias.aarg.ar/buenos-aires/la-plata/",
+   "https://www.redargentina.com.ar/la-plata/ortopedias",
+   "https://ortopedias.aarg.ar/buenos-aires/la-plata/ortopedias-ortopedia-en-la-plata-buenos-aires/",
+   "https://www.argentino.com.ar/la-plata/ortopedias",
+   "https://platenses.net/La-Plata/Ortopedias/"
+  ],
+  "consulta": "\"Assessoria Rangel\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Assessoria Rangel",
+  "puntos": 0.0,
   "web": "https://www.asesoriarangel.com",
   "web_dada": "https://www.asesoriarangel.com"
  },
@@ -1961,8 +1975,17 @@
   "marca": "Barcelona Real Estate Grup Comtal SL"
  },
  "condalreal": {
+  "candidatas": [
+   "https://store.epicgames.com/download?lang=es-ES",
+   "https://store.epicgames.com/?lang=en-US",
+   "https://store.epicgames.com/?lang=es-ES",
+   "https://store.epicgames.com/download?lang=en-US",
+   "https://store.epicgames.com/free-games?lang=es-ES"
+  ],
+  "consulta": "\"Condalreal\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Condalreal",
+  "puntos": 0.0,
   "web": "https://www.condalreal.com/",
   "web_dada": "https://www.condalreal.com/"
  },
@@ -2397,8 +2420,17 @@
   "web_dada": "https://www.durancarasso.com"
  },
  "durlet mar poblenou": {
+  "candidatas": [
+   "https://www.deporvillage.com/",
+   "https://www.deporvillage.com/deporvillage",
+   "https://www.deporvillage.net/",
+   "https://www.deporvillage.pt/deporvillage",
+   "https://www.deporvillage.net/deporvillage"
+  ],
+  "consulta": "\"Durlet Mar Poblenou\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Durlet Mar Poblenou",
+  "puntos": 0.0,
   "web": "https://www.durletapartaments.com",
   "web_dada": "https://www.durletapartaments.com"
  },
@@ -4328,8 +4360,17 @@
   "marca": "Immovial.com"
  },
  "imoom": {
+  "candidatas": [
+   "https://es.magicoloriage.com/",
+   "https://www.mundoprimaria.com/dibujos-para-colorear",
+   "https://www.supercoloring.com/es",
+   "https://www.canva.com/es_mx/colorear/plantillas/?msockid=1faf5b781d5161151c3b43401c0360d5",
+   "https://coloringcolorea.com/es/dibujos/"
+  ],
+  "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "imOOm",
+  "puntos": 0.0,
   "web": "https://www.immoom.com",
   "web_dada": "https://www.immoom.com"
  },
@@ -5113,8 +5154,17 @@
   "marca": "Lex Gestió Poblenou SLP"
  },
  "lisa": {
+  "candidatas": [
+   "https://www.tramitacastillayleon.jcyl.es/web/es/sede-electronica.html",
+   "https://www.jcyl.es/web/jcyl/Portada/es/Plantilla100Portada/1248366924958/_/_/_",
+   "https://www.jcyl.es/web/jcyl/Portada/es/Home/1246890364336/_/_/_",
+   "https://www.tramitacastillayleon.jcyl.es/web/es/tramites-servicios/buscador-tramites-servicios.html",
+   "https://www.ae.jcyl.es/carpetacyl/"
+  ],
+  "consulta": "\"Finques Lisa\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Finques Lisa",
+  "puntos": 0.0,
   "web": "https://www.finqueslisa.com/",
   "web_dada": "https://www.finqueslisa.com/"
  },
@@ -7340,8 +7390,17 @@
   "marca": "Romagosa & Partners"
  },
  "romeo": {
+  "candidatas": [
+   "https://www.lidl.es/c/frescos-frutas-y-verduras/s10089404",
+   "https://supers.com.es/lidl/fresas-congeladas-1/",
+   "https://www.kimbino.es/productos/fresas-congeladas/lidl/",
+   "https://www.lidl.es/",
+   "https://chollosdelsuper.com/supermercados/lidl/congelados"
+  ],
+  "consulta": "\"Finques Romeo\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Finques Romeo",
+  "puntos": 0.0,
   "web": "https://www.finques-romeo.com",
   "web_dada": "https://www.finques-romeo.com"
  },
@@ -8320,8 +8379,17 @@
   "marca": "Tres Angle Real Estate Global Business"
  },
  "tres consultores": {
+  "candidatas": [
+   "https://en.wikipedia.org/wiki/C_(programming_language)",
+   "https://www.c-and-a.com/es/es/shop?msockid=1faf5b781d5161151c3b43401c0360d5",
+   "https://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)",
+   "https://es.wikipedia.org/wiki/C",
+   "https://www.geeksforgeeks.org/c/c-programming-language/"
+  ],
+  "consulta": "\"C.B. Tres Consultores\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "C.B. Tres Consultores",
+  "puntos": 0.0,
   "web": "https://www.cb3consultores.com",
   "web_dada": "https://www.cb3consultores.com"
  },
