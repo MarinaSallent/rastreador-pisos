@@ -37,7 +37,7 @@
  "1141": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -51,7 +51,7 @@
  "1151": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -79,7 +79,7 @@
  "12156": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -135,7 +135,7 @@
  "13555": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -163,7 +163,7 @@
  "13840": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -198,7 +198,7 @@
  "350": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -212,7 +212,7 @@
  "3715": {
   "desde": "23/12 08:30",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.segermar.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Segermar",
   "url": "https://www.segermar.es/listado-propiedades/alquiler/"
  },
@@ -240,7 +240,7 @@
  "4774": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
