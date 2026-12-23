@@ -37,7 +37,7 @@
  "7138": {
   "desde": "23/12 18:07",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barcelonaprop.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Barcelona Prop / Finques Puentes",
   "url": "https://www.barcelonaprop.com/alquiler"
  },
