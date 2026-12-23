@@ -48,13 +48,6 @@
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
- "12807": {
-  "desde": "23/12 08:32",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 12,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
@@ -65,7 +58,7 @@
  "1371": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 45,
+  "fallos": 46,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -83,6 +76,13 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
+ "233": {
+  "desde": "23/12 12:36",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
+ },
  "3168": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
@@ -96,13 +96,6 @@
   "fallos": 18,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
- },
- "4483": {
-  "desde": "23/12 08:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 14,
-  "nombre": "La Llave Del Hogar",
-  "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
  },
  "4485": {
   "desde": "22/12 05:34",
@@ -138,20 +131,6 @@
   "fallos": 10,
   "nombre": "Finques Bonallar (2 oficinas)",
   "url": "https://www.finquesbonallar.com/es/alquiler-garage-montcada-i-reixac/"
- },
- "8254": {
-  "desde": "23/12 08:31",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='finquesgracia.cat', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Finques Gràcia",
-  "url": "https://finquesgracia.cat/alquiler/"
- },
- "9475": {
-  "desde": "23/12 08:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 12,
-  "nombre": "Fincas Calvo",
-  "url": "https://fincascalvo.com/alquileres/"
  },
  "9498": {
   "desde": "26/11 14:29",
