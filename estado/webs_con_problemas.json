@@ -51,7 +51,7 @@
  "1151": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -163,14 +163,14 @@
  "13840": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 71,
+  "fallos": 72,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -205,7 +205,7 @@
  "3501": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
@@ -219,7 +219,7 @@
  "4483": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "La Llave Del Hogar",
   "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
  },
@@ -296,14 +296,14 @@
  "6716": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='barcelonapropertycompany.com', port=443): Max retries exceeded with url: /rentals/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Barcelona Property Company",
   "url": "https://barcelonapropertycompany.com/rentals/"
  },
  "6832": {
   "desde": "23/12 08:31",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Arel Home",
   "url": "https://www.arelhome.es/en-alquiler/"
  },
@@ -317,7 +317,7 @@
  "7274": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
