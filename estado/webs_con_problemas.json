@@ -58,7 +58,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 149,
+  "fallos": 150,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -75,13 +75,6 @@
   "fallos": 13,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
- },
- "12533": {
-  "desde": "23/12 08:32",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 17,
-  "nombre": "HabitaRetail",
-  "url": "https://www.habitaretail.com/ca/"
  },
  "12807": {
   "desde": "23/12 08:32",
@@ -153,13 +146,6 @@
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
- "3715": {
-  "desde": "23/12 08:30",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.segermar.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
-  "nombre": "Segermar",
-  "url": "https://www.segermar.es/listado-propiedades/alquiler/"
- },
  "4483": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
@@ -216,26 +202,12 @@
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
- "7274": {
-  "desde": "23/12 08:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 10,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
- },
  "7312": {
   "desde": "23/12 08:31",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.finquesbonallar.com', port=443): Read timed out. (read timeout=20)",
   "fallos": 10,
   "nombre": "Finques Bonallar (2 oficinas)",
   "url": "https://www.finquesbonallar.com/es/alquiler-garage-montcada-i-reixac/"
- },
- "7762": {
-  "desde": "23/12 08:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 10,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
  "7793": {
   "desde": "23/12 08:31",
