@@ -93,7 +93,7 @@
  "1223": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -107,7 +107,7 @@
  "12533": {
   "desde": "23/12 08:32",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -142,7 +142,7 @@
  "13572": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -177,14 +177,14 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 118,
+  "fallos": 119,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
  "1424": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -261,7 +261,7 @@
  "6022": {
   "desde": "23/12 08:30",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
@@ -310,7 +310,7 @@
  "7104": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
