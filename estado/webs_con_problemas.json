@@ -65,7 +65,7 @@
  "233": {
   "desde": "23/12 12:36",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -89,13 +89,6 @@
   "fallos": 43,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
- },
- "4692": {
-  "desde": "23/12 08:30",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 16,
-  "nombre": "Pisos Plaza SL",
-  "url": "https://www.pisosplaza.es/alquiler/"
  },
  "9498": {
   "desde": "26/11 14:29",
