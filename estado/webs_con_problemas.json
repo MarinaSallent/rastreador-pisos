@@ -48,13 +48,6 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
- "1424": {
-  "desde": "22/12 14:29",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 16,
-  "nombre": "Atipika",
-  "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
- },
  "233": {
   "desde": "22/12 20:00",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
