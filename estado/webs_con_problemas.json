@@ -44,7 +44,7 @@
  "11445": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
@@ -93,7 +93,7 @@
  "1223": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -163,7 +163,7 @@
  "13840": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -205,7 +205,7 @@
  "3501": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
@@ -219,7 +219,7 @@
  "4483": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "La Llave Del Hogar",
   "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
  },
@@ -240,7 +240,7 @@
  "4774": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -275,7 +275,7 @@
  "6528": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
@@ -324,7 +324,7 @@
  "7312": {
   "desde": "23/12 08:31",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.finquesbonallar.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Finques Bonallar (2 oficinas)",
   "url": "https://www.finquesbonallar.com/es/alquiler-garage-montcada-i-reixac/"
  },
@@ -338,7 +338,7 @@
  "7762": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
@@ -366,7 +366,7 @@
  "9475": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Calvo",
   "url": "https://fincascalvo.com/alquileres/"
  },
