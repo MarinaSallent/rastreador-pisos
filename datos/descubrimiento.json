@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://en.m.wikipedia.org/wiki/Behind_These_Hazel_Eyes",
-   "https://m.youtube.com/watch?v=yipoOY56MbM",
-   "https://m.youtube.com/watch?v=usBLR9XFZxo",
-   "https://m.letras.com/kelly-clarkson/127717/traduccion.html",
-   "https://genius.com/Kelly-clarkson-behind-these-hazel-eyes-lyrics"
+   "https://www.emtmadrid.es/Home",
+   "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-plazas-Personal-de-Conduccion-de-auto.aspx",
+   "https://museo.emtmadrid.es/Imagenes/Documentos/Cronologia-EMT_1947-2023.aspx",
+   "https://blog.emtmadrid.es/2023/11/23/la-primera-linea-de-bus-rapid-en-madrid/",
+   "https://blog.emtmadrid.es/2023/01/31/lineas-t-al-trabajo-en-autobus/"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -528,13 +528,8 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
-  "candidatas": [
-   "https://aportamas.vidacaixa.es/login"
-  ],
-  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
-  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -3558,6 +3553,10 @@
  "glasir": {
   "estado": "busqueda_pendiente",
   "marca": "Glasir"
+ },
+ "glaso consultant": {
+  "estado": "busqueda_pendiente",
+  "marca": "Glaso Real Estate Consultant"
  },
  "global": {
   "anuncios": 0,
