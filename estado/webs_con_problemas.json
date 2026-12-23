@@ -58,14 +58,14 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 122,
+  "fallos": 123,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
  "233": {
   "desde": "23/12 12:36",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -96,13 +96,6 @@
   "fallos": 16,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
- },
- "7312": {
-  "desde": "23/12 08:31",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.finquesbonallar.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
-  "nombre": "Finques Bonallar (2 oficinas)",
-  "url": "https://www.finquesbonallar.com/es/alquiler-garage-montcada-i-reixac/"
  },
  "9498": {
   "desde": "26/11 14:29",
