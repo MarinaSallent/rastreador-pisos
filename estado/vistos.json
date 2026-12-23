@@ -6870,11 +6870,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
@@ -6891,8 +6891,8 @@
   "desde": 1795804853.0677803,
   "ultimo_nuevo": 1796808023.2869802,
   "urls": [
-   "https://mesmetres.com/local-comercial-en-tei-es1802191.html",
    "https://mesmetres.com/local-comercial-en-tei-es1783891.html",
+   "https://mesmetres.com/local-comercial-en-tei-es1802191.html",
    "https://mesmetres.com/local-comercial-en-tei-es1802673.html"
   ]
  },
