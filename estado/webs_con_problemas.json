@@ -44,7 +44,7 @@
  "1371": {
   "desde": "22/12 05:34",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 47,
+  "fallos": 48,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -96,20 +96,6 @@
   "fallos": 16,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
- },
- "6832": {
-  "desde": "23/12 08:31",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Arel Home",
-  "url": "https://www.arelhome.es/en-alquiler/"
- },
- "7104": {
-  "desde": "23/12 08:31",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 14,
-  "nombre": "Serviguest",
-  "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
  "7312": {
   "desde": "23/12 08:31",
