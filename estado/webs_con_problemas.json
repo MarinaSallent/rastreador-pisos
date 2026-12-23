@@ -23,7 +23,7 @@
  "10800": {
   "desde": "23/12 08:32",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -51,7 +51,7 @@
  "1151": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -79,7 +79,7 @@
  "12156": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -135,7 +135,7 @@
  "13555": {
   "desde": "23/12 08:32",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -177,7 +177,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 119,
+  "fallos": 120,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -198,21 +198,21 @@
  "350": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
  "3501": {
   "desde": "23/12 08:30",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
  "3715": {
   "desde": "23/12 08:30",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.segermar.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Segermar",
   "url": "https://www.segermar.es/listado-propiedades/alquiler/"
  },
@@ -268,21 +268,21 @@
  "6280": {
   "desde": "23/12 08:31",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
  "6528": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
  "6584": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -338,7 +338,7 @@
  "7762": {
   "desde": "23/12 08:31",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
@@ -387,7 +387,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 708,
+  "fallos": 709,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
