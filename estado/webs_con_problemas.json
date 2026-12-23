@@ -48,13 +48,6 @@
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
- "3168": {
-  "desde": "22/12 05:34",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 60,
-  "nombre": "Supervia Bcn SL",
-  "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
  "4485": {
   "desde": "22/12 05:34",
   "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
