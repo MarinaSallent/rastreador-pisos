@@ -340,8 +340,9 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1798109856.668818,
   "urls": [
-   "https://capolra.com/es/alquiler/ref-8193",
+   "https://capolra.com/es/alquiler/ref-1320",
    "https://capolra.com/es/alquiler/ref-8445",
+   "https://capolra.com/es/alquiler/ref-8193",
    "https://capolra.com/es/alquiler/ref-8001",
    "https://capolra.com/es/alquiler/ref-4247",
    "https://capolra.com/es/alquiler/ref-7677",
@@ -407,7 +408,6 @@
    "https://capolra.com/es/alquiler/ref-8002",
    "https://capolra.com/es/alquiler/ref-5338",
    "https://capolra.com/es/alquiler/ref-4147",
-   "https://capolra.com/es/alquiler/ref-1320",
    "https://capolra.com/es/alquiler/ref-3029",
    "https://capolra.com/es/alquiler/ref-2068",
    "https://capolra.com/es/alquiler/ref-1176",
@@ -3162,12 +3162,12 @@
  },
  "328": {
   "desde": 1795273887.4153385,
-  "ultimo_nuevo": 1798109531.3805194,
+  "ultimo_nuevo": 1798110432.8484585,
   "urls": [
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-t21397-2-21397",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-i21391-0-21391",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/les-corts/piso-ref-t21378-1-21378",
-   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231leo6dni2b-21404",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/local-ref-231leo6dni2b-21404",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231lep6dni2b-21399",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep745num31-21393",
    "https://shbarcelona.com/es/alquiler-pisos/vacacional/barcelona/sants-montjuic/piso-ref-111tt83pat2p-19952",
@@ -3176,6 +3176,7 @@
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/1-habitacion",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/2-habitaciones",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/3-habitaciones",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231leo6dni2b-21404",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/horta-guinardo/oficina-ref-231leo4apmdb-21376",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-t21371-0-21371",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p991mgr22-21368",
@@ -6902,9 +6903,9 @@
   "desde": 1795804556.9860363,
   "urls": [
    "https://akropolys.net/ad/111981871",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
