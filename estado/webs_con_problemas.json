@@ -1,38 +1,10 @@
 {
- "10263": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 17,
-  "nombre": "MG Grupo Inmobiliario",
-  "url": "https://mgbcn.com/alquiler"
- },
- "10271": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 13,
-  "nombre": "MMRealEstate",
-  "url": "https://www.mmrealestate.com/es/mercados/montenegro"
- },
- "10412": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 20,
-  "nombre": "Finques Tebé SL",
-  "url": "https://finquestebe.com/alquiler/"
- },
  "10800": {
   "desde": "24/12 16:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
   "fallos": 14,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
- },
- "10916": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 13,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
  "1141": {
   "desde": "24/12 18:51",
@@ -90,33 +62,12 @@
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
- "1223": {
-  "desde": "24/12 16:08",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 17,
-  "nombre": "Don Casa",
-  "url": "https://doncasa.com/propiedades-alquiler/"
- },
- "12488": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
-  "nombre": "Gumper Asesores Inmobiliarios",
-  "url": "https://gumperapi.com/es/alquilar/"
- },
  "12533": {
   "desde": "24/12 16:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
   "fallos": 19,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
- },
- "12807": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 17,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -131,20 +82,6 @@
   "fallos": 13,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
- },
- "13555": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
- },
- "13572": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 16,
-  "nombre": "Punt Immobiliari",
-  "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
  "13588": {
   "desde": "24/12 16:09",
@@ -313,13 +250,6 @@
   "fallos": 14,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
- },
- "7698": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 16,
-  "nombre": "Martbel",
-  "url": "https://martbel.com/lloguer/"
  },
  "7762": {
   "desde": "24/12 16:09",
