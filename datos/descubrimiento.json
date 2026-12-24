@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://www.filmweb.pl/person/Tim+Burton-14/filmography",
+   "https://www.filmweb.pl/film/Mroczne+cienie-2012-483333",
+   "https://www.filmweb.pl/film/Du%C5%BCa+ryba-2003-36365",
+   "https://www.filmweb.pl/film/Sweeney+Todd%3A+Demoniczny+golibroda+z+Fleet+Street-2007-191945",
+   "https://www.filmweb.pl/person/Tim+Burton-14"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -519,8 +528,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://www.youtube.com/watch?v=MzBlHP2e8Ww",
+   "https://www.letras.com/abraham-mateo/maniaca/",
+   "https://www.youtube.com/watch?v=jWo7rm1YNAE",
+   "https://genius.com/Abraham-mateo-maniaca-lyrics",
+   "https://music.youtube.com/watch?v=MzBlHP2e8Ww&list=PLSYbV1H4VkCeqHDY2HJ3mv0AefHWvtPPw"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
