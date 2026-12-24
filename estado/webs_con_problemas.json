@@ -2,7 +2,7 @@
  "10263": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -51,7 +51,7 @@
  "1151": {
   "desde": "24/12 15:22",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -93,14 +93,14 @@
  "1223": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
  "12488": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -135,14 +135,14 @@
  "13555": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
  "13572": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -156,7 +156,7 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -170,7 +170,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 122,
+  "fallos": 123,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -198,7 +198,7 @@
  "350": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -219,7 +219,7 @@
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -240,7 +240,7 @@
  "4839": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -261,7 +261,7 @@
  "6280": {
   "desde": "24/12 16:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -296,7 +296,7 @@
  "6832": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Arel Home",
   "url": "https://www.arelhome.es/en-alquiler/"
  },
@@ -317,21 +317,21 @@
  "7698": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
  "7762": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
  "9420": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
