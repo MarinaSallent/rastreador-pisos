@@ -340,6 +340,7 @@
   "desde": 1795294600.0463243,
   "ultimo_nuevo": 1798109856.668818,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-8444",
    "https://capolra.com/es/alquiler/ref-5660",
    "https://capolra.com/es/alquiler/ref-5432",
    "https://capolra.com/es/alquiler/ref-8002",
@@ -361,7 +362,6 @@
    "https://capolra.com/es/alquiler/ref-7446",
    "https://capolra.com/es/alquiler/ref-6210",
    "https://capolra.com/es/alquiler/ref-2436",
-   "https://capolra.com/es/alquiler/ref-8444",
    "https://capolra.com/es/alquiler/ref-1242",
    "https://capolra.com/es/alquiler/ref-1103",
    "https://capolra.com/es/alquiler/ref-1015",
@@ -4537,7 +4537,7 @@
  },
  "5243": {
   "desde": 1795273898.6125286,
-  "ultimo_nuevo": 1798026078.3971376,
+  "ultimo_nuevo": 1798117965.7661285,
   "urls": [
    "https://maxricart.com/propiedades/alquiler/espectacular-casa-de-diseno-en-la-bonanova/1895",
    "https://maxricart.com/propiedades/alquiler/villa-de-800-m-con-6-dormitorios-y-acceso-directo-a-la-playa-en-el-passeig-maritim-de-gava-mar/3979",
@@ -4547,6 +4547,7 @@
    "https://maxricart.com/propiedades/alquiler/casa-de-480-m-con-6-dormitorios-piscina-privada-y-jardin-en-can-caralleu-sarria-barcelona/3211",
    "https://maxricart.com/propiedades/alquiler/impresionante-atico-en-pedralbes-600m/2806",
    "https://maxricart.com/propiedades/alquiler/casa-de-700-m-con-6-dormitorios-jardin-y-piscina-en-la-bonanova-barcelona/1468",
+   "https://maxricart.com/propiedades/alquiler/caracter-y-elegancia-en-rambla-catalunya/4746",
    "https://maxricart.com/propiedades/alquiler/villa-reformada-de-416-m-con-6-dormitorios-y-jardin-privado-en-sarria-barcelona/4385",
    "https://maxricart.com/propiedades/alquiler/piso-vacacional-de-264-m-con-5-dormitorios-y-balcon-en-el-passeig-de-gracia-eixample-barcelona/4364",
    "https://maxricart.com/propiedades/alquiler/exclusivo-piso-a-estrenar-en-finca-modernista-catalogada-en-rambla-catalunya-226m/4038",
@@ -6905,11 +6906,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
