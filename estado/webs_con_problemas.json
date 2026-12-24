@@ -16,7 +16,7 @@
  "10412": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -86,7 +86,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 179,
+  "fallos": 180,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -100,7 +100,7 @@
  "12488": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -247,7 +247,7 @@
  "5040": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
@@ -289,7 +289,7 @@
  "6716": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='barcelonapropertycompany.com', port=443): Max retries exceeded with url: /rentals/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Barcelona Property Company",
   "url": "https://barcelonapropertycompany.com/rentals/"
  },
@@ -317,7 +317,7 @@
  "7698": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
@@ -352,7 +352,7 @@
  "9677": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "La Clau de Sarrià SL",
   "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
