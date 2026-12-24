@@ -27,13 +27,6 @@
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
- "11852": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 14,
-  "nombre": "Un Partiqular",
-  "url": "https://onepro.es/alquila-tu-vivienda/"
- },
  "11966": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
@@ -62,17 +55,10 @@
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
- "1302": {
-  "desde": "24/12 16:08",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 13,
-  "nombre": "Fernández Fincas (2 oficinas)",
-  "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
- },
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -201,13 +187,6 @@
   "fallos": 10,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
- },
- "9420": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 12,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9475": {
   "desde": "24/12 16:09",
