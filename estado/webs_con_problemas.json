@@ -2,7 +2,7 @@
  "10263": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -149,7 +149,7 @@
  "13588": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -191,14 +191,14 @@
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
  "350": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -282,7 +282,7 @@
  "6595": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -303,7 +303,7 @@
  "7104": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
