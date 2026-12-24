@@ -37,7 +37,7 @@
  "1141": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -65,7 +65,7 @@
  "11852": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -114,7 +114,7 @@
  "12807": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -184,7 +184,7 @@
  "1424": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -240,7 +240,7 @@
  "4839": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -275,7 +275,7 @@
  "6584": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
