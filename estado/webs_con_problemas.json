@@ -30,28 +30,28 @@
  "10916": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
  "11445": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
  "1151": {
   "desde": "24/12 15:22",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
  "11627": {
   "desde": "18/12 14:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 184,
+  "fallos": 185,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -79,14 +79,14 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 186,
+  "fallos": 187,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
  "1223": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -135,7 +135,7 @@
  "13572": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -170,7 +170,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 169,
+  "fallos": 170,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -198,7 +198,7 @@
  "3501": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
@@ -226,7 +226,7 @@
  "4774": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -324,7 +324,7 @@
  "9420": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
