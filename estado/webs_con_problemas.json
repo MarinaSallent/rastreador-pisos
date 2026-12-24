@@ -58,16 +58,9 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
- "13840": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 17,
-  "nombre": "SG Properties",
-  "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "13930": {
   "desde": "20/12 17:27",
@@ -114,7 +107,7 @@
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -146,12 +139,12 @@
   "nombre": "Arel Home",
   "url": "https://www.arelhome.es/en-alquiler/"
  },
- "7104": {
-  "desde": "24/12 16:08",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 13,
-  "nombre": "Serviguest",
-  "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
+ "7138": {
+  "desde": "24/12 23:44",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barcelonaprop.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConne",
+  "fallos": 6,
+  "nombre": "Barcelona Prop / Finques Puentes",
+  "url": "https://www.barcelonaprop.com/alquiler"
  },
  "7274": {
   "desde": "24/12 16:09",
