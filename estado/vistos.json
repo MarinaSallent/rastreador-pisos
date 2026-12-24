@@ -594,7 +594,7 @@
  },
  "10858": {
   "desde": 1795282404.4271312,
-  "ultimo_nuevo": 1798109269.6472836,
+  "ultimo_nuevo": 1798116480.070675,
   "urls": [
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/san-sebastian-de-los-reyes/piso/madr75318.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/malasana/piso/madr70542.html",
@@ -616,6 +616,7 @@
    "https://lucasfox.es/alquilar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/menr42671.html",
    "https://lucasfox.es/alquilar-vivienda/espana/madrid/madrid-ciudad/cortes/piso/madr65933.html",
    "https://lucasfox.es/alquilar-vivienda/espana/barcelona/esplugues/piso/sjdr75437.html",
+   "https://lucasfox.es/alquilar-vivienda/espana/barcelona/esplugues/piso/sjdr75426.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/extramurs/piso/valr51338.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/pla-del-remei/piso/valr39509.html",
    "https://lucasfox.es/alquilar-vivienda/espana/valencia/valencia-ciudad/ruzafa/piso/valr75002.html",
@@ -6904,11 +6905,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111241851",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
