@@ -51,7 +51,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 191,
+  "fallos": 192,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -97,17 +97,10 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
- "1424": {
-  "desde": "24/12 16:08",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 11,
-  "nombre": "Atipika",
-  "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
- },
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
