@@ -51,7 +51,7 @@
  "4685": {
   "desde": "24/12 10:47",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barnaquatre.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Barnaquatre Gestió de finques SL",
   "url": "https://www.barnaquatre.com/es/alquilar/"
  },
