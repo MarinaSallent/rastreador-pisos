@@ -2,21 +2,21 @@
  "10263": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
  "10271": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
  "10412": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -30,14 +30,14 @@
  "10916": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
  "1141": {
   "desde": "24/12 18:51",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -86,7 +86,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 189,
+  "fallos": 190,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -219,7 +219,7 @@
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -254,14 +254,14 @@
  "6022": {
   "desde": "24/12 16:08",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
  "6280": {
   "desde": "24/12 16:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -303,14 +303,14 @@
  "7104": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
  "7274": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
@@ -331,7 +331,7 @@
  "9420": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
