@@ -79,7 +79,7 @@
  "12156": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -100,7 +100,7 @@
  "12488": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -128,7 +128,7 @@
  "1302": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
@@ -177,7 +177,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 160,
+  "fallos": 161,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -191,7 +191,7 @@
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -226,7 +226,7 @@
  "4692": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
  },
@@ -275,7 +275,7 @@
  "6584": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
