@@ -2,7 +2,7 @@
  "10263": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -37,7 +37,7 @@
  "1141": {
   "desde": "24/12 18:51",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -107,7 +107,7 @@
  "12533": {
   "desde": "24/12 16:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -170,14 +170,14 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 131,
+  "fallos": 132,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 171,
+  "fallos": 172,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -268,7 +268,7 @@
  "6528": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
@@ -296,7 +296,7 @@
  "6832": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Arel Home",
   "url": "https://www.arelhome.es/en-alquiler/"
  },
@@ -310,7 +310,7 @@
  "7274": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
@@ -338,7 +338,7 @@
  "9475": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Fincas Calvo",
   "url": "https://fincascalvo.com/alquileres/"
  },
