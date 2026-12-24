@@ -2,7 +2,7 @@
  "10263": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -16,7 +16,7 @@
  "10412": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -72,7 +72,7 @@
  "11966": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Fincas Bernal",
   "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
  },
@@ -254,7 +254,7 @@
  "6022": {
   "desde": "24/12 16:08",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
@@ -275,7 +275,7 @@
  "6584": {
   "desde": "24/12 16:08",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -310,7 +310,7 @@
  "7274": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
@@ -331,7 +331,7 @@
  "9420": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
