@@ -65,14 +65,14 @@
  "11852": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
  "11966": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Bernal",
   "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
  },
@@ -107,7 +107,7 @@
  "12533": {
   "desde": "24/12 16:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -135,7 +135,7 @@
  "13555": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -177,7 +177,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 161,
+  "fallos": 162,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -261,7 +261,7 @@
  "6280": {
   "desde": "24/12 16:09",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
