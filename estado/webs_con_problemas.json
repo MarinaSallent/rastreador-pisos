@@ -2,7 +2,7 @@
  "10263": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -16,7 +16,7 @@
  "1141": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
@@ -37,7 +37,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 201,
+  "fallos": 202,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -58,7 +58,7 @@
  "12156": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Golden Gate Homes",
   "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
@@ -86,7 +86,7 @@
  "1302": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
