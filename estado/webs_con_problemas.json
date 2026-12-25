@@ -100,7 +100,7 @@
  "13588": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -212,7 +212,7 @@
  "6528": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
@@ -240,7 +240,7 @@
  "7104": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
@@ -289,7 +289,7 @@
  "9677": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "La Clau de Sarrià SL",
   "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
