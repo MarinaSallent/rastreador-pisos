@@ -9,7 +9,7 @@
  "10412": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -156,7 +156,7 @@
  "4774": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -191,7 +191,7 @@
  "6584": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -205,7 +205,7 @@
  "7104": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
@@ -233,7 +233,7 @@
  "9420": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
