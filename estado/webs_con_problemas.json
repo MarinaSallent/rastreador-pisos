@@ -1,11 +1,4 @@
 {
- "1141": {
-  "desde": "24/12 18:51",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-toscano.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConn",
-  "fallos": 11,
-  "nombre": "Toscano Finques",
-  "url": "https://www.fincas-toscano.com/alquiler"
- },
  "11445": {
   "desde": "24/12 16:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
@@ -72,7 +65,7 @@
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -82,13 +75,6 @@
   "fallos": 17,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
- },
- "3501": {
-  "desde": "24/12 16:08",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 17,
-  "nombre": "Prota House (2 oficinas)",
-  "url": "https://www.protahouse.com/alquiler/"
  },
  "4485": {
   "desde": "24/12 16:08",
