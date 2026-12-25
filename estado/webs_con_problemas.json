@@ -23,14 +23,14 @@
  "11445": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
  "1151": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -100,7 +100,7 @@
  "13588": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -142,7 +142,7 @@
  "350": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -184,7 +184,7 @@
  "4774": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -212,7 +212,7 @@
  "6528": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
  },
@@ -261,7 +261,7 @@
  "7762": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
