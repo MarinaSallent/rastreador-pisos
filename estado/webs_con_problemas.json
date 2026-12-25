@@ -1,8 +1,8 @@
 {
  "11627": {
   "desde": "18/12 14:03",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 190,
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
+  "fallos": 191,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -37,7 +37,7 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -96,13 +96,6 @@
   "fallos": 6,
   "nombre": "Barcelona Prop / Finques Puentes",
   "url": "https://www.barcelonaprop.com/alquiler"
- },
- "7274": {
-  "desde": "24/12 16:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 14,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
  "9498": {
   "desde": "26/11 14:29",
