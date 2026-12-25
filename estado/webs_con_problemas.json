@@ -69,13 +69,6 @@
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
- "7138": {
-  "desde": "24/12 23:44",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barcelonaprop.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 6,
-  "nombre": "Barcelona Prop / Finques Puentes",
-  "url": "https://www.barcelonaprop.com/alquiler"
- },
  "9498": {
   "desde": "26/11 14:29",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.inmoredes.es/inmuebles/alquiler",
