@@ -132,13 +132,6 @@
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
- "6584": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 15,
-  "nombre": "Immobufalà",
-  "url": "https://www.immobufala.com/rent"
- },
  "7021": {
   "desde": "25/12 14:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='080realestate.com', port=443): Max retries exceeded with url: /quiero-alquilar/ (Caused by NameResolutionError(\"HTTPS",
@@ -166,13 +159,6 @@
   "fallos": 19,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
- },
- "9475": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 18,
-  "nombre": "Fincas Calvo",
-  "url": "https://fincascalvo.com/alquileres/"
  },
  "9498": {
   "desde": "26/11 14:29",
