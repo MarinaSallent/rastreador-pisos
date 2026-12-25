@@ -2,7 +2,7 @@
  "10263": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -107,14 +107,14 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 20,
+  "fallos": 21,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 138,
+  "fallos": 139,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -156,7 +156,7 @@
  "3840": {
   "desde": "25/12 14:10",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.on-bcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Estudi Immobiliari On",
   "url": "https://www.on-bcn.com/alquilar"
  },
@@ -177,7 +177,7 @@
  "4692": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
  },
@@ -191,7 +191,7 @@
  "4839": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -219,7 +219,7 @@
  "6584": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
