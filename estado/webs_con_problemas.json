@@ -30,7 +30,7 @@
  "1151": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -72,7 +72,7 @@
  "12488": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -93,7 +93,7 @@
  "13572": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -142,7 +142,7 @@
  "350": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -198,7 +198,7 @@
  "5040": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
@@ -233,7 +233,7 @@
  "7021": {
   "desde": "25/12 14:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='080realestate.com', port=443): Max retries exceeded with url: /quiero-alquilar/ (Caused by NameResolutionError(\"HTTPS",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "080 Real Estate",
   "url": "https://080realestate.com/quiero-alquilar/"
  },
