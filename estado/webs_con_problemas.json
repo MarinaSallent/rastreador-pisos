@@ -30,7 +30,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 203,
+  "fallos": 204,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -72,14 +72,14 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 25,
+  "fallos": 26,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 142,
+  "fallos": 143,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -100,16 +100,9 @@
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 28,
+  "fallos": 29,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "350": {
-  "desde": "25/12 14:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 20,
-  "nombre": "Bachs Finques",
-  "url": "https://www.finquesbachs.com/lloguer/"
  },
  "3501": {
   "desde": "25/12 14:10",
@@ -149,7 +142,7 @@
  "4839": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -222,13 +215,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "9677": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 19,
-  "nombre": "La Clau de Sarrià SL",
-  "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
