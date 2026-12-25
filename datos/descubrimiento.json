@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://www.reddit.com/r/socialwork/comments/1xsst0/smith_college_school_of_social_work/",
+   "https://www.reddit.com/r/adamsmith/comments/zche7/ysk_adam_smith_spoke_of_landlords_as_cruel/",
+   "https://www.reddit.com/r/castiron/comments/e8a4vy/smith_and_clark/",
+   "https://www.reddit.com/r/bodybuilding/comments/2xc2y7/smith_machine_do_you_count_the_bar/",
+   "https://www.reddit.com/r/maninthehighcastle/comments/9lthzn/spoilers_hoover_and_smith/"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
