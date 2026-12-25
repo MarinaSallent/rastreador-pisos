@@ -9,7 +9,7 @@
  "10412": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
@@ -44,7 +44,7 @@
  "11852": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
  },
@@ -65,7 +65,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 202,
+  "fallos": 203,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -93,7 +93,7 @@
  "13572": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -114,7 +114,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 140,
+  "fallos": 141,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -128,7 +128,7 @@
  "1424": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -142,7 +142,7 @@
  "350": {
   "desde": "25/12 14:09",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Bachs Finques",
   "url": "https://www.finquesbachs.com/lloguer/"
  },
@@ -268,7 +268,7 @@
  "9420": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
