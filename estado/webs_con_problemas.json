@@ -219,7 +219,7 @@
  "6584": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
