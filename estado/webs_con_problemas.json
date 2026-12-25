@@ -16,7 +16,7 @@
  "11445": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
@@ -51,7 +51,7 @@
  "12488": {
   "desde": "25/12 14:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 20,
+  "fallos": 21,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -128,16 +128,9 @@
  "3840": {
   "desde": "25/12 14:10",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.on-bcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Estudi Immobiliari On",
   "url": "https://www.on-bcn.com/alquilar"
- },
- "4483": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 15,
-  "nombre": "La Llave Del Hogar",
-  "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
  },
  "4485": {
   "desde": "24/12 16:08",
@@ -170,7 +163,7 @@
  "5040": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
@@ -180,13 +173,6 @@
   "fallos": 16,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
- },
- "6528": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 14,
-  "nombre": "Fincas Parater SLP",
-  "url": "https://fincasparater.com/arrendamiento/"
  },
  "6584": {
   "desde": "25/12 14:10",
@@ -209,17 +195,10 @@
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
- "7274": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 19,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
- },
  "7698": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 17,
+  "fallos": 18,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
