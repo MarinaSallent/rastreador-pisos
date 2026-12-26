@@ -9,7 +9,7 @@
  "10115": {
   "desde": "26/12 12:13",
   "error": "ReadTimeout: HTTPSConnectionPool(host='argoimmobles.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Argo Immobles",
   "url": "https://argoimmobles.com/es/alquiler/"
  },
@@ -30,7 +30,7 @@
  "10271": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -51,7 +51,7 @@
  "10800": {
   "desde": "26/12 12:13",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -121,7 +121,7 @@
  "1223": {
   "desde": "26/12 12:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Don Casa",
   "url": "https://doncasa.com/propiedades-alquiler/"
  },
@@ -142,7 +142,7 @@
  "12807": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -170,7 +170,7 @@
  "13572": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -191,28 +191,28 @@
  "13840": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 164,
+  "fallos": 165,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 198,
+  "fallos": 199,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
  "1424": {
   "desde": "26/12 12:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -226,7 +226,7 @@
  "3122": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -240,7 +240,7 @@
  "3343": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Re/max Condal (2 oficinas)",
   "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
@@ -296,7 +296,7 @@
  "4774": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -338,14 +338,14 @@
  "6584": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
  "6595": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -394,14 +394,14 @@
  "7530": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='informedemercado.gesticasa.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Gesticasa",
   "url": "https://informedemercado.gesticasa.es/alquiler-seguro/"
  },
  "7666": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Dueñas 2000 Bcn SL",
   "url": "https://www.fincasduenas.com/alquilar/"
  },
@@ -422,7 +422,7 @@
  "9420": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
@@ -450,7 +450,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 770,
+  "fallos": 771,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
