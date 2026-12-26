@@ -174,13 +174,6 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "4774": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 16,
-  "nombre": "Ari Inversions",
-  "url": "https://www.ariinversions.com/llogar/"
- },
  "6022": {
   "desde": "25/12 14:09",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -194,13 +187,6 @@
   "fallos": 15,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
- },
- "6595": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 19,
-  "nombre": "Immopep",
-  "url": "https://immopep.cat/es/alquiler/"
  },
  "6832": {
   "desde": "26/12 12:12",
