@@ -44,7 +44,7 @@
  "10649": {
   "desde": "26/12 12:13",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.rentamayores.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Renta Mayores",
   "url": "https://www.rentamayores.es/productos/venta-con-alquiler/"
  },
@@ -142,7 +142,7 @@
  "12807": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -156,14 +156,14 @@
  "1302": {
   "desde": "26/12 12:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
  "13555": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "GlamHabitat",
   "url": "https://glamhabitat.es/alquilar/"
  },
@@ -212,7 +212,7 @@
  "1424": {
   "desde": "26/12 12:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -261,7 +261,7 @@
  "368": {
   "desde": "26/12 12:11",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.atico.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Ático",
   "url": "https://www.atico.es/status/alquiler/"
  },
@@ -345,7 +345,7 @@
  "6595": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -373,7 +373,7 @@
  "7104": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
@@ -387,14 +387,14 @@
  "7277": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='somoscasa.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
  },
  "7530": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='informedemercado.gesticasa.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gesticasa",
   "url": "https://informedemercado.gesticasa.es/alquiler-seguro/"
  },
@@ -443,14 +443,14 @@
  "9677": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "La Clau de Sarrià SL",
   "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 769,
+  "fallos": 770,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
