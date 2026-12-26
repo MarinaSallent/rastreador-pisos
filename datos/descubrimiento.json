@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://m.youtube.com/watch?v=HoShdpzmHjo",
+   "https://m.youtube.com/watch?v=bESGLojNYSo",
+   "https://es.m.wikipedia.org/wiki/Poker_Face",
+   "https://en.m.wikipedia.org/wiki/Poker_face_(song)",
+   "https://m.letras.com/lady-gaga/1319251/"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
