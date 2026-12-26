@@ -23,7 +23,7 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 38,
+  "fallos": 39,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -40,13 +40,6 @@
   "fallos": 210,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
- },
- "1424": {
-  "desde": "26/12 12:11",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 13,
-  "nombre": "Atipika",
-  "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
  "3168": {
   "desde": "24/12 16:08",
