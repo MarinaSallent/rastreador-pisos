@@ -36,8 +36,8 @@
  },
  "11627": {
   "desde": "18/12 14:03",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 216,
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
+  "fallos": 217,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -121,7 +121,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 204,
+  "fallos": 205,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -160,13 +160,6 @@
   "nombre": "Re/max Condal (2 oficinas)",
   "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
- "3875": {
-  "desde": "26/12 12:12",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.fincaseva.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 13,
-  "nombre": "Fincas Eva",
-  "url": "https://www.fincaseva.com/alquiler/"
- },
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
@@ -174,26 +167,12 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "6022": {
-  "desde": "25/12 14:09",
-  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 31,
-  "nombre": "Inmofinders",
-  "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
- },
  "6528": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
   "fallos": 15,
   "nombre": "Fincas Parater SLP",
   "url": "https://fincasparater.com/arrendamiento/"
- },
- "6832": {
-  "desde": "26/12 12:12",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Arel Home",
-  "url": "https://www.arelhome.es/en-alquiler/"
  },
  "7021": {
   "desde": "25/12 14:10",
@@ -215,13 +194,6 @@
   "fallos": 19,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
- },
- "9420": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 17,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9475": {
   "desde": "26/12 12:13",
