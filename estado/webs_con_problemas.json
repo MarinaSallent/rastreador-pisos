@@ -23,7 +23,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 205,
+  "fallos": 206,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -135,7 +135,7 @@
  "7021": {
   "desde": "25/12 14:10",
   "error": "ConnectionError: HTTPSConnectionPool(host='080realestate.com', port=443): Max retries exceeded with url: /quiero-alquilar/ (Caused by NameResolutionError(\"HTTPS",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "080 Real Estate",
   "url": "https://080realestate.com/quiero-alquilar/"
  },
@@ -145,20 +145,6 @@
   "fallos": 21,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
- },
- "7762": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 23,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
- },
- "9420": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 19,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9498": {
   "desde": "26/11 14:29",
