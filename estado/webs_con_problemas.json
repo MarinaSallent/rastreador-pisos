@@ -114,7 +114,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 216,
+  "fallos": 217,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -128,14 +128,14 @@
  "12488": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
  "12533": {
   "desde": "26/12 12:13",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.habitaretail.com', port=443): Max retries exceeded with url: /ca/ (Caused by NewConnectionError(\"HTTPSConnection(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
  },
@@ -191,7 +191,7 @@
  "13840": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -212,7 +212,7 @@
  "1424": {
   "desde": "26/12 12:11",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -352,7 +352,7 @@
  "6595": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='immopep.cat', port=443): Max retries exceeded with url: /es/alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Immopep",
   "url": "https://immopep.cat/es/alquiler/"
  },
@@ -366,7 +366,7 @@
  "6832": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arelhome.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Arel Home",
   "url": "https://www.arelhome.es/en-alquiler/"
  },
@@ -394,7 +394,7 @@
  "7277": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='somoscasa.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
  },
@@ -415,7 +415,7 @@
  "7698": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 23,
+  "fallos": 24,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
  },
@@ -429,7 +429,7 @@
  "9420": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
