@@ -6,13 +6,6 @@
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
- "10412": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 11,
-  "nombre": "Finques Tebé SL",
-  "url": "https://finquestebe.com/alquiler/"
- },
  "10800": {
   "desde": "26/12 12:13",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
@@ -51,7 +44,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 222,
+  "fallos": 223,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -89,13 +82,6 @@
   "fallos": 18,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
- },
- "13588": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
-  "nombre": "Gescym",
-  "url": "https://www.gescym.com/alquileres/"
  },
  "1371": {
   "desde": "24/12 16:08",
@@ -153,13 +139,6 @@
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
- "3343": {
-  "desde": "26/12 12:12",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 12,
-  "nombre": "Re/max Condal (2 oficinas)",
-  "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
- },
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
@@ -188,13 +167,6 @@
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
- "7277": {
-  "desde": "26/12 12:12",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='somoscasa.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 19,
-  "nombre": "Somoscasa SL",
-  "url": "https://somoscasa.com/alquiler/"
- },
  "9475": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
@@ -208,13 +180,6 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "9677": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='laclaudesarria.com', port=443): Max retries exceeded with url: /property-status/alquiler/ (Caused by ConnectTimeoutErr",
-  "fallos": 13,
-  "nombre": "La Clau de Sarrià SL",
-  "url": "https://laclaudesarria.com/property-status/alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
