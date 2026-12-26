@@ -34,13 +34,6 @@
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
- "1151": {
-  "desde": "25/12 14:09",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 33,
-  "nombre": "Fincas Gandia Servicios Inmobiliarios",
-  "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
- },
  "11627": {
   "desde": "18/12 14:03",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='dlginmobiliariacollblanc.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTT",
@@ -54,13 +47,6 @@
   "fallos": 13,
   "nombre": "Un Partiqular",
   "url": "https://onepro.es/alquila-tu-vivienda/"
- },
- "11966": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasbernal.com', port=443): Max retries exceeded with url: /resultados-de-la-busqueda/?es_category%5B0%5D=14 (Ca",
-  "fallos": 12,
-  "nombre": "Fincas Bernal",
-  "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
  },
  "12186": {
   "desde": "18/12 13:18",
