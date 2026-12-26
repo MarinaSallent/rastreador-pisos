@@ -6,13 +6,6 @@
   "nombre": "Toscano Finques",
   "url": "https://www.fincas-toscano.com/alquiler"
  },
- "11445": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 28,
-  "nombre": "NITIA",
-  "url": "https://nitia.es/alquiler/"
- },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -33,13 +26,6 @@
   "fallos": 578,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
- },
- "1302": {
-  "desde": "26/12 12:11",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 19,
-  "nombre": "Fernández Fincas (2 oficinas)",
-  "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
  "1371": {
   "desde": "24/12 16:08",
