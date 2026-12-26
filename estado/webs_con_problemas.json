@@ -6,13 +6,6 @@
   "nombre": "Argo Immobles",
   "url": "https://argoimmobles.com/es/alquiler/"
  },
- "10256": {
-  "desde": "26/12 12:13",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='atticussantcugat.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 18,
-  "nombre": "Atticus Sant Cugat",
-  "url": "https://atticussantcugat.com/listings/alquileres/"
- },
  "10263": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
@@ -40,13 +33,6 @@
   "fallos": 15,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
- },
- "10916": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 19,
-  "nombre": "Oller Senar Profesionales Asociados SLP",
-  "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
  "1141": {
   "desde": "26/12 12:11",
@@ -132,13 +118,6 @@
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
- "13555": {
-  "desde": "26/12 12:13",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='glamhabitat.es', port=443): Max retries exceeded with url: /alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnection(",
-  "fallos": 13,
-  "nombre": "GlamHabitat",
-  "url": "https://glamhabitat.es/alquilar/"
- },
  "13572": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
@@ -156,7 +135,7 @@
  "1371": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 37,
+  "fallos": 38,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -230,13 +209,6 @@
   "nombre": "Fincas Eva",
   "url": "https://www.fincaseva.com/alquiler/"
  },
- "4483": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='lallavedelhogarinmobiliaria.es', port=443): Max retries exceeded with url: /en-alquiler (Caused by ConnectTimeoutError",
-  "fallos": 11,
-  "nombre": "La Llave Del Hogar",
-  "url": "https://lallavedelhogarinmobiliaria.es/en-alquiler"
- },
  "4485": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
@@ -244,26 +216,12 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "4692": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 17,
-  "nombre": "Pisos Plaza SL",
-  "url": "https://www.pisosplaza.es/alquiler/"
- },
  "4774": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
   "fallos": 16,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
- },
- "4839": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 16,
-  "nombre": "Mauri Assessors",
-  "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
  "5040": {
   "desde": "25/12 14:10",
@@ -341,20 +299,6 @@
   "fallos": 14,
   "nombre": "Gesticasa",
   "url": "https://informedemercado.gesticasa.es/alquiler-seguro/"
- },
- "7666": {
-  "desde": "26/12 12:12",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 17,
-  "nombre": "Fincas Dueñas 2000 Bcn SL",
-  "url": "https://www.fincasduenas.com/alquilar/"
- },
- "7762": {
-  "desde": "26/12 12:12",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 12,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
  "9420": {
   "desde": "26/12 12:13",
