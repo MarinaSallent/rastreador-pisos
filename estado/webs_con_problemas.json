@@ -65,7 +65,7 @@
  "3840": {
   "desde": "25/12 14:10",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.on-bcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 18,
+  "fallos": 19,
   "nombre": "Estudi Immobiliari On",
   "url": "https://www.on-bcn.com/alquilar"
  },
