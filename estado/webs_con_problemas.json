@@ -72,7 +72,7 @@
  "11445": {
   "desde": "25/12 14:10",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 27,
+  "fallos": 28,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
@@ -170,7 +170,7 @@
  "13572": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='puntimmobiliari.es', port=443): Max retries exceeded with url: /viviendas-en-alquiler/ (Caused by ConnectTimeoutError(",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
@@ -191,7 +191,7 @@
  "13840": {
   "desde": "26/12 12:13",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
@@ -289,7 +289,7 @@
  "4692": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pisosplaza.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
  },
@@ -303,7 +303,7 @@
  "4839": {
   "desde": "26/12 12:12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -324,7 +324,7 @@
  "6280": {
   "desde": "26/12 12:12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.housing-bcn.com', port=443): Max retries exceeded with url: /property-offers/1 (Caused by NewConnectionError(\"HTT",
-  "fallos": 19,
+  "fallos": 20,
   "nombre": "Housing Bcn",
   "url": "https://www.housing-bcn.com/property-offers/1"
  },
@@ -387,7 +387,7 @@
  "7277": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='somoscasa.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Somoscasa SL",
   "url": "https://somoscasa.com/alquiler/"
  },
@@ -401,7 +401,7 @@
  "7666": {
   "desde": "26/12 12:12",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.fincasduenas.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Fincas Dueñas 2000 Bcn SL",
   "url": "https://www.fincasduenas.com/alquilar/"
  },
