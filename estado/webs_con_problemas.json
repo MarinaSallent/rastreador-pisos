@@ -20,26 +20,12 @@
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
- "11852": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='onepro.es', port=443): Max retries exceeded with url: /alquila-tu-vivienda/ (Caused by ConnectTimeoutError(<HTTPSConne",
-  "fallos": 17,
-  "nombre": "Un Partiqular",
-  "url": "https://onepro.es/alquila-tu-vivienda/"
- },
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
   "fallos": 212,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
- },
- "12488": {
-  "desde": "25/12 14:11",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 23,
-  "nombre": "Gumper Asesores Inmobiliarios",
-  "url": "https://gumperapi.com/es/alquilar/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -79,7 +65,7 @@
  "3168": {
   "desde": "24/12 16:08",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 32,
+  "fallos": 33,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -96,13 +82,6 @@
   "fallos": 27,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
- },
- "4774": {
-  "desde": "25/12 14:10",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 15,
-  "nombre": "Ari Inversions",
-  "url": "https://www.ariinversions.com/llogar/"
  },
  "5040": {
   "desde": "25/12 14:10",
