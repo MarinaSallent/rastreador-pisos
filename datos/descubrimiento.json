@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://gemini.google.com/?hl=es",
+   "https://gemini.google.com/?hl=en-CA",
+   "https://enterprise.gemini.google.com/",
+   "https://gemini.google.com/?hl=es-MX",
+   "https://gemini.google.com/?hl=fr"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
