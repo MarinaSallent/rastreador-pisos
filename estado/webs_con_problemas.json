@@ -9,7 +9,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 252,
+  "fallos": 253,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -36,8 +36,8 @@
  },
  "13934": {
   "desde": "18/12 22:33",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 230,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='dprealestate.es', port=443): Max retries exceeded with url: /en/rent-en/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
+  "fallos": 231,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -54,6 +54,13 @@
   "fallos": 17,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
+ },
+ "6538": {
+  "desde": "27/12 15:44",
+  "error": "ConnectTimeout: HTTPConnectionPool(host='www.fincasazcoitia.com', port=80): Max retries exceeded with url: /busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=d",
+  "fallos": 6,
+  "nombre": "Fincas Azcoitia",
+  "url": "http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786"
  },
  "9498": {
   "desde": "26/11 14:29",
