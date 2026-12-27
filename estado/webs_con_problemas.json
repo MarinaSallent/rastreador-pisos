@@ -50,15 +50,15 @@
  },
  "4485": {
   "desde": "27/12 10:13",
-  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
-  "fallos": 21,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 22,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
  "6538": {
   "desde": "27/12 15:44",
   "error": "ConnectTimeout: HTTPConnectionPool(host='www.fincasazcoitia.com', port=80): Max retries exceeded with url: /busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=d",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fincas Azcoitia",
   "url": "http://www.fincasazcoitia.com/busqueda/?Localidad=all&Tipo=piso&Precio=&order-by=date-new&pageid=786"
  },
