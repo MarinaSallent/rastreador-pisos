@@ -30,7 +30,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 174,
+  "fallos": 175,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -54,13 +54,6 @@
   "fallos": 43,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
- },
- "7021": {
-  "desde": "25/12 14:10",
-  "error": "ConnectionError: HTTPSConnectionPool(host='080realestate.com', port=443): Max retries exceeded with url: /quiero-alquilar/ (Caused by NameResolutionError(\"HTTPS",
-  "fallos": 39,
-  "nombre": "080 Real Estate",
-  "url": "https://080realestate.com/quiero-alquilar/"
  },
  "9498": {
   "desde": "26/11 14:29",
