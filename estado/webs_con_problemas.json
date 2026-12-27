@@ -50,8 +50,8 @@
  },
  "4485": {
   "desde": "27/12 10:13",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 20,
+  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
+  "fallos": 21,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
