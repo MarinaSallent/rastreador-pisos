@@ -6,13 +6,6 @@
   "nombre": "Finques Tebé SL",
   "url": "https://finquestebe.com/alquiler/"
  },
- "1151": {
-  "desde": "27/12 23:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
-  "nombre": "Fincas Gandia Servicios Inmobiliarios",
-  "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
- },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -103,20 +96,6 @@
   "fallos": 7,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
- },
- "5040": {
-  "desde": "27/12 23:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 7,
-  "nombre": "Juvet Finques",
-  "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
- },
- "6022": {
-  "desde": "27/12 23:19",
-  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 6,
-  "nombre": "Inmofinders",
-  "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
  "7698": {
   "desde": "27/12 23:19",
