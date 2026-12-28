@@ -338,8 +338,9 @@
  },
  "1060": {
   "desde": 1795294600.0463243,
-  "ultimo_nuevo": 1798109856.668818,
+  "ultimo_nuevo": 1798459476.9384863,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-8446",
    "https://capolra.com/es/alquiler/ref-5452",
    "https://capolra.com/es/alquiler/ref-8442",
    "https://capolra.com/es/alquiler/ref-8194",
@@ -3167,11 +3168,11 @@
  },
  "328": {
   "desde": 1795273887.4153385,
-  "ultimo_nuevo": 1798110432.8484585,
+  "ultimo_nuevo": 1798459448.363702,
   "urls": [
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-t21397-2-21397",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/ciutat-vella/piso-ref-i21391-0-21391",
-   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/les-corts/piso-ref-t21378-1-21378",
+   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/eixample/piso-ref-t21388-4-21388",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/local-ref-231leo6dni2b-21404",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231lep6dni2b-21399",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep745num31-21393",
@@ -3181,6 +3182,7 @@
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/1-habitacion",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/2-habitaciones",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/3-habitaciones",
+   "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/les-corts/piso-ref-t21378-1-21378",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231leo6dni2b-21404",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/horta-guinardo/oficina-ref-231leo4apmdb-21376",
    "https://shbarcelona.com/es/alquiler-pisos/temporada/barcelona/sarria-sant-gervasi/piso-ref-t21371-0-21371",
@@ -3361,9 +3363,9 @@
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
    "https://atico.es/property/atico-en-venta-en-el-parc-i-la-llacuna-del-poblenou",
-   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
-   "https://atico.es/property/atico-en-venta-en-les-corts-2",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya-2",
+   "https://atico.es/property/atico-en-venta-en-les-corts-2",
+   "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-8",
    "https://atico.es/property/atico-en-venta-en-sarria-2",
    "https://atico.es/property/atico-en-venta-sant-joan-despi",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-galvany-7",
@@ -6246,8 +6248,9 @@
  },
  "8564": {
   "desde": 1795273910.0491633,
-  "ultimo_nuevo": 1798383849.5971138,
+  "ultimo_nuevo": 1798459495.3321712,
   "urls": [
+   "https://iadespana.es/anuncio/piso-alquiler-5-habitaciones-madrid-211m2/r177102",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-torredembarra-196m2/r176896",
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-torredembarra-196m2/r176794",
    "https://iadespana.es/anuncio/piso-alquiler-3-habitaciones-palma-de-mallorca-111m2/r176778",
@@ -6277,7 +6280,6 @@
    "https://iadespana.es/anuncio/inmueble-comercial-alquiler-lliria-371m2/r175748",
    "https://iadespana.es/anuncio/piso-alquiler-4-habitaciones-nules-114m2/r175177",
    "https://iadespana.es/anuncio/piso-alquiler-2-habitaciones-madrid-76m2/r175557",
-   "https://iadespana.es/anuncio/piso-alquiler-1-habitacion-ibiza-72m2/r175556",
    "https://iadespana.es/anuncios/madrid-28/alquiler",
    "https://iadespana.es/anuncios/barcelona-08/alquiler",
    "https://iadespana.es/anuncios/leon-24/alquiler",
@@ -6317,6 +6319,7 @@
    "https://iadespana.es/anuncios/benidorm_03/alquiler",
    "https://iadespana.es/anuncios/sant-pere-de-ribes_08/alquiler",
    "https://iadespana.es/anuncios/el-vendrell_43/alquiler",
+   "https://iadespana.es/anuncio/piso-alquiler-1-habitacion-ibiza-72m2/r175556",
    "https://iadespana.es/anuncio/parking-alquiler-vilanova-i-la-geltru-12m2/r175469",
    "https://iadespana.es/anuncio/piso-alquiler-4-habitaciones-madrid-287m2/r175463",
    "https://iadespana.es/anuncios/vilanova-i-la-geltru_08/alquiler",
@@ -6918,10 +6921,10 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
