@@ -338,8 +338,9 @@
  },
  "1060": {
   "desde": 1795294600.0463243,
-  "ultimo_nuevo": 1798462807.049449,
+  "ultimo_nuevo": 1798476641.4478498,
   "urls": [
+   "https://capolra.com/es/alquiler/ref-8447",
    "https://capolra.com/es/alquiler/ref-6724",
    "https://capolra.com/es/alquiler/ref-8446",
    "https://capolra.com/es/alquiler/ref-5452",
@@ -6933,11 +6934,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
