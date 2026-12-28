@@ -55,13 +55,6 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "4774": {
-  "desde": "27/12 23:19",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 7,
-  "nombre": "Ari Inversions",
-  "url": "https://www.ariinversions.com/llogar/"
- },
  "4839": {
   "desde": "27/12 23:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
@@ -75,13 +68,6 @@
   "fallos": 6,
   "nombre": "Martbel",
   "url": "https://martbel.com/lloguer/"
- },
- "9420": {
-  "desde": "27/12 23:20",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9498": {
   "desde": "26/11 14:29",
