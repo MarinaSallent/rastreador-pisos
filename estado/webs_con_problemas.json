@@ -23,7 +23,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 246,
+  "fallos": 247,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -37,7 +37,7 @@
  "12186": {
   "desde": "18/12 13:18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 259,
+  "fallos": 260,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -65,7 +65,7 @@
  "13835": {
   "desde": "27/12 23:20",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
@@ -107,7 +107,7 @@
  "4774": {
   "desde": "27/12 23:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ariinversions.com', port=443): Max retries exceeded with url: /llogar/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Ari Inversions",
   "url": "https://www.ariinversions.com/llogar/"
  },
@@ -135,7 +135,7 @@
  "6584": {
   "desde": "27/12 23:19",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -184,7 +184,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 804,
+  "fallos": 805,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
