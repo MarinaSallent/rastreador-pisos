@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://es.m.wikipedia.org/wiki/21_(%C3%A1lbum)",
-   "https://en.m.wikipedia.org/wiki/21_(Adele_album)",
-   "https://www.youtube.com/playlist?list=PLqC0BHAcW3Wev1d0r4d_c4mT3kEeL8xb-",
-   "https://genius.com/albums/Adele/21",
-   "https://archive.org/details/09-one-and-only_202505"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -528,17 +519,8 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
-  "candidatas": [
-   "https://es.wikipedia.org/wiki/Faro_de_Alejandr%C3%ADa",
-   "https://historia.nationalgeographic.com.es/antiguo-egipto/faro-alejandria-luz-mediterraneo_14214",
-   "https://www.worldhistory.org/trans/es/1-17205/el-faro-de-alejandria/",
-   "https://www.lifeder.com/faro-de-alejandria/",
-   "https://muchahistoria.com/faro-de-alejandria/"
-  ],
-  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
-  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
