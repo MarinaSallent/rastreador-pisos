@@ -3476,7 +3476,6 @@
   "ultimo_nuevo": 1798472100.074156,
   "urls": [
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/87937/CAT/born-carders-temporada.htm",
-   "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/109506/CAT/sant-antoni-sepulveda-3-hab.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/86606/CAT/hospitalet-llobregat-pl-europa.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/109093/CAT/camp-arpa-trobador-temporada-vacacional.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/96205/CAT/sants-alcolea.htm",
@@ -3491,6 +3490,7 @@
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/39290/CAT/born-plaça-santa-caterina-parking.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/100788/CAT/horta-pedrell-parking.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/17248/CAT/rbla-catalunya-diputacion-237.htm",
+   "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/109506/CAT/sant-antoni-sepulveda-3-hab.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/41297/CAT/eixample-esquerre-comte-urgell.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/54976/CAT/eixample-esquerre-valencia-.htm",
    "https://finquesteixidor.com/ca/alquiler-pisos-barcelona.cfm/ID/53043/CAT/passeig-gracia-ptge-mercader.htm",
@@ -6950,11 +6950,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
