@@ -9,7 +9,7 @@
  "10271": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mmrealestate.com', port=443): Max retries exceeded with url: /es/mercados/montenegro (Caused by ConnectTimeoutErro",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
@@ -23,7 +23,7 @@
  "10800": {
   "desde": "29/12 17:18",
   "error": "ConnectionError: HTTPSConnectionPool(host='residaebarcelona.com', port=443): Max retries exceeded with url: /es/alquiler-de-inmuebles (Caused by NewConnectionEr",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Residae Barcelona SL",
   "url": "https://residaebarcelona.com/es/alquiler-de-inmuebles"
  },
@@ -93,7 +93,7 @@
  "12488": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -121,7 +121,7 @@
  "1302": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesfernandez.com', port=443): Max retries exceeded with url: /venta-alquiler-inmuebles/ (Caused by ConnectTime",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Fernández Fincas (2 oficinas)",
   "url": "https://www.finquesfernandez.com/venta-alquiler-inmuebles/"
  },
@@ -177,7 +177,7 @@
  "1424": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='atipika.com', port=443): Max retries exceeded with url: /es/pisos-casas-alquiler-barcelona/ (Caused by ConnectTimeoutE",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
@@ -198,7 +198,7 @@
  "3501": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
@@ -247,7 +247,7 @@
  "6022": {
   "desde": "29/12 17:17",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
@@ -296,14 +296,14 @@
  "7104": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
  },
  "7274": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
