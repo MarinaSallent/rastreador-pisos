@@ -20,13 +20,6 @@
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
- "11445": {
-  "desde": "29/12 17:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 12,
-  "nombre": "NITIA",
-  "url": "https://nitia.es/alquiler/"
- },
  "1151": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
@@ -163,7 +156,7 @@
  "3168": {
   "desde": "29/12 11:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 22,
+  "fallos": 23,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -201,13 +194,6 @@
   "fallos": 10,
   "nombre": "Pisos Plaza SL",
   "url": "https://www.pisosplaza.es/alquiler/"
- },
- "4839": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 8,
-  "nombre": "Mauri Assessors",
-  "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
  "5040": {
   "desde": "29/12 17:17",
@@ -257,20 +243,6 @@
   "fallos": 9,
   "nombre": "Serviguest",
   "url": "https://serviguest.com/alquiler-temporal-barcelona-2/"
- },
- "7274": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 15,
-  "nombre": "Fincas Moragas",
-  "url": "https://fincasmoragas.com/tipo/alquiler/"
- },
- "7698": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='martbel.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-  "fallos": 9,
-  "nombre": "Martbel",
-  "url": "https://martbel.com/lloguer/"
  },
  "7762": {
   "desde": "29/12 17:17",
