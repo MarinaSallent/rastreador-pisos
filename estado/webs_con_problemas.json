@@ -27,6 +27,13 @@
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
+ "13835": {
+  "desde": "29/12 07:59",
+  "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
+  "fallos": 6,
+  "nombre": "Calma Brava Homes SL",
+  "url": "https://calmabravahomes.com/alquiler/"
+ },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
