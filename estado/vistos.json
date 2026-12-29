@@ -2962,11 +2962,12 @@
  },
  "237": {
   "desde": 1795294585.5041847,
-  "ultimo_nuevo": 1797613974.7693996,
+  "ultimo_nuevo": 1798554688.5177062,
   "urls": [
    "https://businfreu.net/alquiler/es/ficha/parking/barcelona/les-corts/4969/31148160/es",
    "https://businfreu.net/alquiler/es/ficha/parking/barcelona/les-corts/4969/31019518/es",
    "https://businfreu.net/alquiler/es/ficha/negocio/barcelona/les-corts/4969/30837762/es",
+   "https://businfreu.net/alquiler/es/ficha/piso/barcelona/les-corts/4969/30740288/es",
    "https://businfreu.net/alquiler/es/ficha/parking/barcelona/sants/4969/28678058/es",
    "https://businfreu.net/alquiler/es/ficha/parking/barcelona/les-corts/4969/28668676/es",
    "https://businfreu.net/alquiler/es/ficha/despacho/barcelona/les-corts/4969/28236369/es",
@@ -6949,11 +6950,11 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/112855582",
+   "https://akropolys.net/ad/110583633",
    "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
