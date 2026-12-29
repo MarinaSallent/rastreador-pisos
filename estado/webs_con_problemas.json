@@ -2,7 +2,7 @@
  "10263": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='mgbcn.com', port=443): Max retries exceeded with url: /alquiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "MG Grupo Inmobiliario",
   "url": "https://mgbcn.com/alquiler"
  },
@@ -30,7 +30,7 @@
  "10916": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
  },
@@ -142,7 +142,7 @@
  "13588": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gescym.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Gescym",
   "url": "https://www.gescym.com/alquileres/"
  },
@@ -282,7 +282,7 @@
  "6716": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='barcelonapropertycompany.com', port=443): Max retries exceeded with url: /rentals/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Barcelona Property Company",
   "url": "https://barcelonapropertycompany.com/rentals/"
  },
@@ -303,7 +303,7 @@
  "7274": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasmoragas.com', port=443): Max retries exceeded with url: /tipo/alquiler/ (Caused by ConnectTimeoutError(<HTTPSCon",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Fincas Moragas",
   "url": "https://fincasmoragas.com/tipo/alquiler/"
  },
