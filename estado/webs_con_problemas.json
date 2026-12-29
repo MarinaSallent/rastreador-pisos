@@ -37,7 +37,7 @@
  "11445": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='nitia.es', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "NITIA",
   "url": "https://nitia.es/alquiler/"
  },
@@ -93,7 +93,7 @@
  "12488": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='gumperapi.com', port=443): Max retries exceeded with url: /es/alquilar/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Gumper Asesores Inmobiliarios",
   "url": "https://gumperapi.com/es/alquilar/"
  },
@@ -107,7 +107,7 @@
  "12807": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Polenova & Partners SL",
   "url": "https://polenovapartners.com/rent/"
  },
@@ -149,21 +149,21 @@
  "1371": {
   "desde": "29/12 11:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 20,
+  "fallos": 21,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13840": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "SG Properties",
   "url": "https://sgproperties.es/alquiler-propiedad-inmobiliaria/"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 259,
+  "fallos": 260,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -198,7 +198,7 @@
  "3501": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.protahouse.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnect",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Prota House (2 oficinas)",
   "url": "https://www.protahouse.com/alquiler/"
  },
