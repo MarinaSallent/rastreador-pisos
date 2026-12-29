@@ -6,26 +6,12 @@
   "nombre": "MMRealEstate",
   "url": "https://www.mmrealestate.com/es/mercados/montenegro"
  },
- "10412": {
-  "desde": "29/12 17:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquestebe.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 11,
-  "nombre": "Finques Tebé SL",
-  "url": "https://finquestebe.com/alquiler/"
- },
  "10916": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='ollersenar.com', port=443): Max retries exceeded with url: /legal/abogado-arrendamientos/ (Caused by ConnectTimeoutErr",
   "fallos": 12,
   "nombre": "Oller Senar Profesionales Asociados SLP",
   "url": "https://ollersenar.com/legal/abogado-arrendamientos/"
- },
- "1151": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 11,
-  "nombre": "Fincas Gandia Servicios Inmobiliarios",
-  "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
  "11627": {
   "desde": "18/12 14:03",
@@ -47,13 +33,6 @@
   "fallos": 15,
   "nombre": "Fincas Bernal",
   "url": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14"
- },
- "12156": {
-  "desde": "29/12 17:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.goldengatehomes.es', port=443): Max retries exceeded with url: /search-results/?status%5B%5D=alquilar (Caused by C",
-  "fallos": 17,
-  "nombre": "Golden Gate Homes",
-  "url": "https://www.goldengatehomes.es/search-results/?status%5B%5D=alquilar"
  },
  "12186": {
   "desde": "28/12 23:05",
@@ -82,13 +61,6 @@
   "fallos": 13,
   "nombre": "HabitaRetail",
   "url": "https://www.habitaretail.com/ca/"
- },
- "12807": {
-  "desde": "29/12 17:18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='polenovapartners.com', port=443): Max retries exceeded with url: /rent/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 13,
-  "nombre": "Polenova & Partners SL",
-  "url": "https://polenovapartners.com/rent/"
  },
  "12889": {
   "desde": "27/11 13:24",
@@ -156,7 +128,7 @@
  "3168": {
   "desde": "29/12 11:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 23,
+  "fallos": 24,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -230,13 +202,6 @@
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
- "6716": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='barcelonapropertycompany.com', port=443): Max retries exceeded with url: /rentals/ (Caused by ConnectTimeoutError(<HTT",
-  "fallos": 15,
-  "nombre": "Barcelona Property Company",
-  "url": "https://barcelonapropertycompany.com/rentals/"
- },
  "7104": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='serviguest.com', port=443): Max retries exceeded with url: /alquiler-temporal-barcelona-2/ (Caused by ConnectTimeoutEr",
@@ -257,13 +222,6 @@
   "fallos": 8,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
- },
- "9475": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='fincascalvo.com', port=443): Max retries exceeded with url: /alquileres/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
-  "fallos": 10,
-  "nombre": "Fincas Calvo",
-  "url": "https://fincascalvo.com/alquileres/"
  },
  "9498": {
   "desde": "26/11 14:29",
