@@ -37,21 +37,14 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 283,
+  "fallos": 284,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
- },
- "3840": {
-  "desde": "29/12 10:54",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.on-bcn.com/alquilar",
-  "fallos": 6,
-  "nombre": "Estudi Immobiliari On",
-  "url": "https://www.on-bcn.com/alquilar"
  },
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
