@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://www.xtrafondos.com/",
-   "https://www.pexels.com/es-es/buscar/fondo%20de%20pantalla%20gratis/",
-   "https://es.pinterest.com/ideas/fotos-de-pantalla/926697651703/",
-   "https://unsplash.com/es/s/fotos/fondo-de-pantalla",
-   "https://pixabay.com/es/images/search/fondos%20de%20pantalla%20hd/"
+   "https://www.reddit.com/r/Bovada/wiki/index/",
+   "https://www.reddit.com/r/sportsbook/comments/6wyaz8/i_lost_or_pushed_117_out_of_my_last_120_hands_on/",
+   "https://www.reddit.com/r/poker/comments/13p5p1x/is_bovada_a_scam_anyone_grinded_over_200k_hands/",
+   "https://www.reddit.com/r/Bovada/comments/ouc78y/bonus_fund_usage_and_locked_funds/",
+   "https://www.reddit.com/r/Bovada/comments/l8tcuy/has_anyone_ever_won_a_jackpot/"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -539,11 +539,11 @@
  },
  "antonio rojas aleix": {
   "candidatas": [
-   "https://www.makeuseof.com/set-live-animated-wallpapers-on-linux/",
-   "https://linuxvox.com/blog/linux-animated-wallpaper/",
-   "https://antwny.github.io/aura/",
-   "https://github.com/AzPepoze/linux-wallpaperengine",
-   "https://extensions.gnome.org/extension/9558/gnome-wallpaper-engine/"
+   "https://www.marca.com/motor/rallies/2026/10/23/renault-lanzara-2027-nuevo-clio-rally5.html",
+   "https://periodismodelmotor.com/nuevo-renault-clio-rally5-debut-2027/427332/",
+   "https://prensa.renault.es/el-nuevo-renault-clio-rally5-calienta-motores-debutara-en-2027/?lang=spa",
+   "https://www.autonocion.com/renault-clio-rally5-2027/",
+   "https://pruebascoches.com/renault-clio-rally5-2027/"
   ],
   "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -2426,8 +2426,17 @@
   "web_dada": "https://www.durancarasso.com"
  },
  "durlet mar poblenou": {
+  "candidatas": [
+   "https://www.san.gva.es/es/web/portal-del-paciente/historia-salut-electronica",
+   "https://www.gva.es/es/inicio/procedimientos?id_proc=17026",
+   "https://www.san.gva.es/ca/web/portal-del-paciente/historia-salut-electronica",
+   "https://sede.gva.es/va/detall-tramit?id_proc=G17026",
+   "https://www.gva.es/en/inicio/procedimientos?id_proc=17026&id_page=3392621&id_site=368"
+  ],
+  "consulta": "\"Durlet Mar Poblenou\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Durlet Mar Poblenou",
+  "puntos": 0.0,
   "web": "https://www.durletapartaments.com",
   "web_dada": "https://www.durletapartaments.com"
  },
@@ -4372,11 +4381,11 @@
  },
  "imoom": {
   "candidatas": [
-   "https://www.mutua.es/contacto",
-   "https://selectra.es/seguros/aseguradoras/mutua-madrilena/contacto-mutua",
-   "https://www.mutua.es/oficinas/",
-   "https://segurexplora.es/companias/mutua-madrilena",
-   "https://www.rastreator.com/seguros/aseguradoras/mutua-madrilena/contacto"
+   "https://support.google.com/chrome/answer/95346?hl=es&co=GENIE.Platform%3DDesktop",
+   "https://support.google.com/chrome/answer/6315198?hl=es-419",
+   "https://support.google.com/chrome/answer/95346?hl=es-419&co=GENIE.Platform%3DAndroid",
+   "https://support.google.com/chrome/answer/95346?hl=ca&co=GENIE.Platform%3DDesktop",
+   "https://support.google.com/chrome/answer/10668644?hl=es"
   ],
   "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -5165,8 +5174,17 @@
   "marca": "Lex Gestió Poblenou SLP"
  },
  "lisa": {
+  "candidatas": [
+   "https://www.solitar.io/solitario-spider1",
+   "https://onlinesolitario.com/spider-1-palo/",
+   "https://www.solitar.io/solitario-spider",
+   "https://solitarios-online.com/spider/",
+   "https://solitariospider.es/"
+  ],
+  "consulta": "\"Finques Lisa\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Finques Lisa",
+  "puntos": 0.0,
   "web": "https://www.finqueslisa.com/",
   "web_dada": "https://www.finqueslisa.com/"
  },
@@ -7417,8 +7435,17 @@
   "marca": "Romagosa & Partners"
  },
  "romeo": {
+  "candidatas": [
+   "https://distritopostal.es/zaragoza/utebo",
+   "https://www.codigopostalde.es/codigo-postal-de-utebo-en-zaragoza",
+   "https://www.codigospostales.com/50180",
+   "https://consultarcodigopostal.com/espana/zaragoza/utebo",
+   "https://www.codigospostalesdelmundo.com/espana/provincia/zaragoza/utebo"
+  ],
+  "consulta": "\"Finques Romeo\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Finques Romeo",
+  "puntos": 0.0,
   "web": "https://www.finques-romeo.com",
   "web_dada": "https://www.finques-romeo.com"
  },
