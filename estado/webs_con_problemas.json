@@ -27,19 +27,19 @@
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
- "1223": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /propiedades-alquiler/ (Caused by ConnectTimeoutError(<HTTPSCo",
-  "fallos": 10,
-  "nombre": "Don Casa",
-  "url": "https://doncasa.com/propiedades-alquiler/"
- },
  "12889": {
   "desde": "27/11 13:24",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.inmoredes.es', port=443): Read timed out. (read timeout=20)",
   "fallos": 578,
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
+ },
+ "1371": {
+  "desde": "30/12 04:25",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Gonzalez&Martinez",
+  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13930": {
   "desde": "20/12 17:27",
@@ -72,7 +72,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 28,
+  "fallos": 29,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
