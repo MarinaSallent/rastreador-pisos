@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://www.mapfre.es/particulares/",
-   "https://www.mapfre.es/particulares/seguros-de-decesos/",
-   "https://www.mapfre.es/autonomos/seguros-salud-autonomos/indemnizacion-esencial/",
-   "https://www.mapfre.es/ahorro-inversion/ahorro/",
-   "https://www.mapfre.es/ahorro-inversion/ahorro/seguros-de-rentas/futuro-vitalicio/"
+   "https://www.ospedyc.org.ar/onexa/onhealth/auth/login",
+   "https://www.ospedyc.org.ar/centromedicodorrego/index.html",
+   "https://www.ospedyc.org.ar/onexa/onhealth/afiliado/ingreso",
+   "https://www.ospedyc.org.ar/beneficiarios/cartillamedica.aspx",
+   "https://www.ospedyc.org.ar/SitioAutorizaciones2010/consultacartillaC.aspx"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -539,11 +539,11 @@
  },
  "antonio rojas aleix": {
   "candidatas": [
-   "https://www.funerariavirgendelvillar.com/esquelas/",
-   "https://www.funerariavirgendelvillar.com/esquelas/page/2/",
-   "https://tanatorio.pro/esquelas/tanatorio-virgen-del-villar-de-benavides-de-%c3%b3rbigo/",
-   "https://guiatanatorios.es/tanatorios/leon/tanatorio-virgen-del-villar-benavides/",
-   "http://tanatoriovirgendelvalle.com/esquelas/"
+   "https://backstreetboys.com/",
+   "https://es.wikipedia.org/wiki/Backstreet_Boys",
+   "https://en.wikipedia.org/wiki/Backstreet_Boys",
+   "https://www.youtube.com/channel/UC1OR2YNQLZJYFdQjFrPWvVw",
+   "https://www.youtube.com/playlist?list=PLacKuU9maZzrI9i9D9tQwhEaP7hiN43K1"
   ],
   "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -2426,17 +2426,15 @@
   "web_dada": "https://www.durancarasso.com"
  },
  "durlet mar poblenou": {
-  "candidatas": [
-   "https://rnbespana.com/candidata/miss-rnb-espana-2026/miss-rnb-alicante-2026/",
-   "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/benissera-gabriela-marques-corona-miss-rnb-espana-supranacional-2027-20260412_3343601.html",
-   "https://www.20minutos.es/gente/alicantina-gabriela-marques-miss-espana-2026-no-tienes-que-ser-perfecta-sino-autentica_6957126_0.html",
-   "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/gabriela-marques-benissera-aspira-miss-rnb-alicante-voz-valores-raices-firmes-20250915_3213847.html",
-   "https://lamarinaalta.com/gabriela-marques-miss-benissa-y-alicante-se-proclama-ahora-miss-rnb-espana-supranacional-2027/"
-  ],
-  "consulta": "\"Durlet Mar Poblenou\" inmobiliaria Barcelona",
-  "estado": "web_dudosa",
+  "estado": "web_ok",
   "marca": "Durlet Mar Poblenou",
-  "puntos": 1.0,
+  "metodo": "dominio",
+  "portal_revisado": true,
+  "rechazadas": {
+   "https://ca.lamarinaalta.com/": "es la portada"
+  },
+  "revisado_js": true,
+  "version": 3,
   "web": "https://lamarinaalta.com/",
   "web_dada": "https://www.durletapartaments.com"
  },
@@ -4381,11 +4379,11 @@
  },
  "imoom": {
   "candidatas": [
-   "https://es.wikipedia.org/wiki/Circe",
-   "https://portalmitologia.com/la-hechicera-circe-la-maga-que-embrujo-los-hombres-de-odiseo",
-   "https://www.worldhistory.org/trans/es/1-15021/circe/",
-   "https://en.wikipedia.org/wiki/Circe",
-   "https://www.greekmythology.com/es/Other_Gods/Circe/circe.html"
+   "https://es.wikipedia.org/wiki/Puritanismo",
+   "https://dle.rae.es/puritano",
+   "https://www.gotquestions.org/Espanol/Puritanos-Puritanismo.html",
+   "https://definicion.de/puritana/",
+   "https://diccionariobiblico.org/puritanismo"
   ],
   "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
