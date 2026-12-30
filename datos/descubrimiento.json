@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://www.zhihu.com/question/267630464",
-   "https://zhidao.baidu.com/question/390580985566214565.html",
-   "https://www.zhihu.com/question/306277104",
-   "https://zhidao.baidu.com/question/877864953766695692.html",
-   "https://www.zhihu.com/question/291329735"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
