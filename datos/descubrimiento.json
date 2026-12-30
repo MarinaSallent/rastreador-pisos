@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://support.google.com/mail/answer/56256?hl=es",
-   "https://support.google.com/accounts/thread/263566917/crear-una-cuenta-en-gmail-sin-n%C3%BAmero-de-tel%C3%A9fono?hl=es",
-   "https://support.google.com/accounts/answer/27441?hl=es-LA&co=GENIE.Platform%3DDesktop",
-   "https://support.google.com/accounts/thread/338451857/crear-cuenta-de-gmail-con-mismo-n%C3%BAmero?hl=es",
-   "https://support.google.com/mail/thread/8799614/no-me-deja-crear-cuenta-en-gmail?hl=es"
+   "https://www.mapfre.es/particulares/",
+   "https://www.mapfre.es/particulares/seguros-de-decesos/",
+   "https://www.mapfre.es/autonomos/seguros-salud-autonomos/indemnizacion-esencial/",
+   "https://www.mapfre.es/ahorro-inversion/ahorro/",
+   "https://www.mapfre.es/ahorro-inversion/ahorro/seguros-de-rentas/futuro-vitalicio/"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -538,8 +538,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://www.funerariavirgendelvillar.com/esquelas/",
+   "https://www.funerariavirgendelvillar.com/esquelas/page/2/",
+   "https://tanatorio.pro/esquelas/tanatorio-virgen-del-villar-de-benavides-de-%c3%b3rbigo/",
+   "https://guiatanatorios.es/tanatorios/leon/tanatorio-virgen-del-villar-benavides/",
+   "http://tanatoriovirgendelvalle.com/esquelas/"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -2417,9 +2426,18 @@
   "web_dada": "https://www.durancarasso.com"
  },
  "durlet mar poblenou": {
-  "estado": "web_ok",
+  "candidatas": [
+   "https://rnbespana.com/candidata/miss-rnb-espana-2026/miss-rnb-alicante-2026/",
+   "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/benissera-gabriela-marques-corona-miss-rnb-espana-supranacional-2027-20260412_3343601.html",
+   "https://www.20minutos.es/gente/alicantina-gabriela-marques-miss-espana-2026-no-tienes-que-ser-perfecta-sino-autentica_6957126_0.html",
+   "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/gabriela-marques-benissera-aspira-miss-rnb-alicante-voz-valores-raices-firmes-20250915_3213847.html",
+   "https://lamarinaalta.com/gabriela-marques-miss-benissa-y-alicante-se-proclama-ahora-miss-rnb-espana-supranacional-2027/"
+  ],
+  "consulta": "\"Durlet Mar Poblenou\" inmobiliaria Barcelona",
+  "estado": "web_dudosa",
   "marca": "Durlet Mar Poblenou",
-  "web": "https://www.durletapartaments.com",
+  "puntos": 1.0,
+  "web": "https://lamarinaalta.com/",
   "web_dada": "https://www.durletapartaments.com"
  },
  "duser 2001": {
@@ -4362,8 +4380,17 @@
   "marca": "Immovial.com"
  },
  "imoom": {
+  "candidatas": [
+   "https://es.wikipedia.org/wiki/Circe",
+   "https://portalmitologia.com/la-hechicera-circe-la-maga-que-embrujo-los-hombres-de-odiseo",
+   "https://www.worldhistory.org/trans/es/1-15021/circe/",
+   "https://en.wikipedia.org/wiki/Circe",
+   "https://www.greekmythology.com/es/Other_Gods/Circe/circe.html"
+  ],
+  "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "imOOm",
+  "puntos": 0.0,
   "web": "https://www.immoom.com",
   "web_dada": "https://www.immoom.com"
  },
