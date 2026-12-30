@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://support.google.com/mail/answer/56256?hl=es",
+   "https://support.google.com/accounts/thread/263566917/crear-una-cuenta-en-gmail-sin-n%C3%BAmero-de-tel%C3%A9fono?hl=es",
+   "https://support.google.com/accounts/answer/27441?hl=es-LA&co=GENIE.Platform%3DDesktop",
+   "https://support.google.com/accounts/thread/338451857/crear-cuenta-de-gmail-con-mismo-n%C3%BAmero?hl=es",
+   "https://support.google.com/mail/thread/8799614/no-me-deja-crear-cuenta-en-gmail?hl=es"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
