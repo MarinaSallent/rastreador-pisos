@@ -92,8 +92,17 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://www.aemet.es/es/portada",
+   "https://en.wikipedia.org/wiki/Armet",
+   "https://www.metmuseum.org/art/collection/search/24810",
+   "https://agenciasairmet.com/",
+   "https://napoleon-armengol.com/producto/tubo-rigido-eg-armet/"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -529,8 +538,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://www.zhihu.com/question/1981413495485518162",
+   "https://www.zhihu.com/question/2053883848694539992",
+   "https://www.neogaf.com/threads/question-about-playing-modded-games-on-the-steam-machine.1690273/",
+   "https://www.neogaf.com/threads/steam-machine-is-a-1080p-60-fps-pc-not-4k-60-as-valve-claimed.1698358/",
+   "https://www.zhihu.com/question/463815281"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -2408,9 +2426,19 @@
   "web_dada": "https://www.durancarasso.com"
  },
  "durlet mar poblenou": {
-  "estado": "web_ok",
+  "candidatas": [
+   "https://www.vivo.com/es/products",
+   "https://www.vivo.com/es/",
+   "https://vivo.com.br/para-voce/ajuda/mais-ajuda/telefones-de-atendimento",
+   "https://www.amazon.es/tel%C3%A9fono-vivo/s?k=tel%C3%A9fono+vivo",
+   "https://vivoonlinestore.com/collections/smartphones"
+  ],
+  "consulta": "\"Durlet Mar Poblenou\" inmobiliaria Barcelona",
+  "error": "403 Client Error: Forbidden for url: https://www.mediamarkt.es/",
+  "estado": "web_no_responde",
   "marca": "Durlet Mar Poblenou",
-  "web": "https://www.durletapartaments.com",
+  "puntos": 1.0,
+  "web": "https://www.mediamarkt.es/",
   "web_dada": "https://www.durletapartaments.com"
  },
  "duser 2001": {
@@ -4353,8 +4381,17 @@
   "marca": "Immovial.com"
  },
  "imoom": {
+  "candidatas": [
+   "https://www.infobae.com/mexico/2024/11/11/que-es-la-teoria-de-la-lampara-y-cual-es-el-origen-de-la-frase-viral-en-tiktok/",
+   "https://www.youtube.com/watch?v=f_X5xXy-lqg",
+   "https://www.aztecalaguna.com/viral-y/notas/la-lampara-se-ve-rara-que-significa-el-trend-tiktok/",
+   "https://music.youtube.com/watch?v=f_X5xXy-lqg",
+   "https://culturacolectiva.com/estilo-de-vida/que-significa-la-lampara-se-ve-rara/"
+  ],
+  "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "imOOm",
+  "puntos": 0.0,
   "web": "https://www.immoom.com",
   "web_dada": "https://www.immoom.com"
  },
@@ -7390,8 +7427,17 @@
   "marca": "Romagosa & Partners"
  },
  "romeo": {
+  "candidatas": [
+   "https://www.praktischarzt.de/untersuchungen/endoskopie/",
+   "https://www.barmer.de/gesundheit-verstehen/medizin/arztbesuch-behandlung/endoskopie-1071054",
+   "https://www.netdoktor.de/diagnostik/endoskopie/",
+   "https://gesundpedia.de/Endoskopie",
+   "https://de.wikipedia.org/wiki/Endoskop"
+  ],
+  "consulta": "\"Finques Romeo\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Finques Romeo",
+  "puntos": 0.0,
   "web": "https://www.finques-romeo.com",
   "web_dada": "https://www.finques-romeo.com"
  },
