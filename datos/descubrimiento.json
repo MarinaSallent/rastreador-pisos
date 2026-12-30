@@ -40,10 +40,6 @@
   "version": 3,
   "web": "https://34realestate.com/"
  },
- "360": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bcn 360 Estate Agency"
- },
  "92": {
   "estado": "busqueda_pendiente",
   "marca": "Invest 92"
@@ -77,14 +73,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Abel Casado Estadella"
  },
- "abel fernandez amaya": {
-  "estado": "busqueda_pendiente",
-  "marca": "Abel Fernández Amaya"
- },
- "abenami": {
-  "estado": "busqueda_pendiente",
-  "marca": "Abenami SL"
- },
  "absis 2004": {
   "estado": "busqueda_pendiente",
   "marca": "Absis 2004 inmobiliaria SL"
@@ -104,14 +92,19 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
+  "candidatas": [
+   "https://genius.com/Michael-jackson-heal-the-world-lyrics",
+   "https://lyrics.lyricfind.com/lyrics/michael-jackson-heal-the-world-1",
+   "https://www.youtube.com/watch?v=GBATSkfpOTc",
+   "https://www.azlyrics.com/lyrics/michaeljackson/healtheworld.html",
+   "https://www.letras.com/michael-jackson/64241/"
+  ],
+  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
+  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
- },
- "activos inmobiliarios bancarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestión Activos Inmobiliarios Bancarios SL"
  },
  "acv": {
   "estado": "busqueda_pendiente",
@@ -138,10 +131,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Adelaida Acosta Alonso"
  },
- "ademar pereira silva": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ademar Pereira Silva"
- },
  "ademonte": {
   "estado": "busqueda_pendiente",
   "marca": "Ademonte fincas y asesores SL"
@@ -160,31 +149,11 @@
   "estado": "busqueda_pendiente",
   "marca": "Adler Conseil 3l"
  },
- "adler inmo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Adler Inmo SL"
- },
- "administracio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestió i Administració de Finques"
- },
- "administracio abp": {
-  "estado": "busqueda_pendiente",
-  "marca": "Administració Finques ABP SL"
- },
- "administracio pisos equipats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Administració De Pisos Equipats"
- },
  "administracio sole riera": {
   "estado": "web_ok",
   "marca": "Administració de Finques Sole Riera",
   "web": "https://www.soleriera.com",
   "web_dada": "https://www.soleriera.com"
- },
- "administracion hermanos asensio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Administración Hermanos Asensio SL"
  },
  "administracion monica": {
   "anuncios": 0,
@@ -195,10 +164,6 @@
   "url_alquiler": "https://administracionmonica.com/alquiler/",
   "version": 3,
   "web": "https://administracionmonica.com/"
- },
- "administracion trave": {
-  "estado": "busqueda_pendiente",
-  "marca": "Administración de Fincas Travé SL"
  },
  "administrador": {
   "estado": "web_ok",
@@ -211,22 +176,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.lacasadeladministrador.com/"
- },
- "administratius simon": {
-  "estado": "busqueda_pendiente",
-  "marca": "Serveis Administratius Simón"
- },
- "adolfo torre melero": {
-  "estado": "busqueda_pendiente",
-  "marca": "Adolfo De La Torre Melero"
- },
- "adrian ubieto gonzalez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Adrian Ubieto Gonzalez"
- },
- "adriana llorenc castanon": {
-  "estado": "busqueda_pendiente",
-  "marca": "Adriana Llorenç Castañon"
  },
  "advisors": {
   "anuncios": 1,
@@ -247,10 +196,6 @@
   "version": 3,
   "web": "https://www.afserviciosinmobiliarios.com/"
  },
- "afamof": {
-  "estado": "busqueda_pendiente",
-  "marca": "Afamof"
- },
  "affinity immobiliaris": {
   "estado": "web_ok",
   "marca": "Affinity Group Serveis Immobiliaris",
@@ -261,49 +206,13 @@
   "version": 3,
   "web": "https://www.affinitygroup.cat/"
  },
- "afincat 2010": {
-  "estado": "busqueda_pendiente",
-  "marca": "Afincat 2010 SL"
- },
- "afrikasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Afrikasa"
- },
- "ag14": {
-  "estado": "busqueda_pendiente",
-  "marca": "AG14 Consulting"
- },
- "agaf administradors": {
-  "estado": "busqueda_pendiente",
-  "marca": "AGAF Administradors SL"
- },
- "agent 2009": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agent 2009"
- },
  "agent 2017": {
   "estado": "busqueda_pendiente",
   "marca": "Agent 2017"
  },
- "agent 2025": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agent 2025"
- },
  "agent 2059": {
   "estado": "busqueda_pendiente",
   "marca": "Agent 2059"
- },
- "agent 2062": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agent 2062"
- },
- "agent 2078": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agent 2078"
- },
- "agent 2088": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agent 2088"
  },
  "agil": {
   "estado": "busqueda_pendiente",
@@ -321,10 +230,6 @@
   "version": 3,
   "web": "https://agipasesoria.com/"
  },
- "aguirre newman": {
-  "estado": "busqueda_pendiente",
-  "marca": "Aguirre Newman Barcelona SAU"
- },
  "agusti": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -333,18 +238,6 @@
   "url_alquiler": "https://www.finquesagusti.com/estudios-en-alquiler-4-2.html",
   "version": 3,
   "web": "https://www.finquesagusti.com/"
- },
- "agusti soler mundet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agustí Soler Mundet"
- },
- "agustin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Agustin"
- },
- "agustin guilamany parellada": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agustín Guilamany Parellada"
  },
  "aincasa": {
   "anuncios": 0,
@@ -355,18 +248,6 @@
   "version": 3,
   "web": "https://aincasa.com/"
  },
- "aitor aramendia robledo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Aitor Aramendia Robledo"
- },
- "aitor mayoz recondo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Aitor Mayoz Recondo"
- },
- "akropolys projectes immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Akropolys Projectes Immobiliaris"
- },
  "alana": {
   "estado": "publica_en_portal",
   "marca": "Alana Consulting",
@@ -376,41 +257,13 @@
   "version": 3,
   "web": "https://alanaconsulting.com/"
  },
- "alansa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alansa Real Estate SL"
- },
- "albatros luxury": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albatros Luxury Real Estate"
- },
- "albedo state": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albedo Real State"
- },
- "albert": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Albert"
- },
  "albert arino schierloh": {
   "estado": "busqueda_pendiente",
   "marca": "Albert Ariño Schierloh"
  },
- "albert marimon carol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albert Marimon Carol"
- },
- "albert morros balcells": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albert Morros Balcells"
- },
  "albert vidal vidal": {
   "estado": "busqueda_pendiente",
   "marca": "Albert Vidal Vidal"
- },
- "alberto dasca bonavia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alberto Dasca Bonavia"
  },
  "alberto gaseni torre": {
   "estado": "web_ok",
@@ -422,70 +275,6 @@
   "version": 3,
   "web": "https://coopespais.com/",
   "web_dada": "https://www.coopespais.com"
- },
- "alberto marcus oliva": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alberto Marcús Oliva"
- },
- "alberto vilaplana duran": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alberto Vilaplana Durán"
- },
- "albiol escute": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albiol Escute Gestio Immobiliaria"
- },
- "albium": {
-  "estado": "busqueda_pendiente",
-  "marca": "Albium Gestió sl"
- },
- "alejandro bonet macias": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Bonet Macias"
- },
- "alejandro bornay juana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Bornay De Juana"
- },
- "alejandro fabrega penina": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Fàbrega Penina"
- },
- "alejandro juan frias clave": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Juan Frias Clave"
- },
- "alejandro obradors hernansaez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Obradors Hernansaez"
- },
- "alejandro piqueras marti": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Piqueras Martí"
- },
- "alejandro sala lanz": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Sala Lanz"
- },
- "alejandro soler relluli": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejandro Soler Rellulí"
- },
- "alejo aguila sandoval": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejo Aguilá De Sandoval"
- },
- "alejo lopez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alejo López Real"
- },
- "alexandros tzanos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alexandros Tzanos"
- },
- "alexis llobet garcia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alexis Llobet García"
  },
  "alfa": {
   "estado": "web_ok",
@@ -517,37 +306,13 @@
   "version": 3,
   "web": "https://www.alfainmo.com/"
  },
- "alfa calvet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alfa Calvet SL"
- },
- "alfi legals": {
-  "estado": "busqueda_pendiente",
-  "marca": "ALFI - Assessors Legals de Finques"
- },
- "alfonso dorado olano": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alfonso De Dorado De Olano"
- },
- "alfonso feijoo martinez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alfonso Feijoo Martínez"
- },
  "alfonso moncosi borbon": {
   "estado": "busqueda_pendiente",
   "marca": "Alfonso Moncosi De Borbón"
  },
- "alfred garcia ricart": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alfred Garcia Ricart"
- },
  "alfredo balcells garcia": {
   "estado": "busqueda_pendiente",
   "marca": "Alfredo Balcells Garcia"
- },
- "alg": {
-  "estado": "busqueda_pendiente",
-  "marca": "ALG Finques"
  },
  "alicia cercos vega": {
   "estado": "busqueda_pendiente",
@@ -556,10 +321,6 @@
  "alicia engel rocamora": {
   "estado": "busqueda_pendiente",
   "marca": "Alícia Engel Rocamora"
- },
- "alicia marieges trapero": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alicia Marieges Trapero"
  },
  "alicia thomas buqueras": {
   "estado": "busqueda_pendiente",
@@ -598,10 +359,6 @@
   "version": 3,
   "web": "https://www.allhousesbcn.com/"
  },
- "almegest": {
-  "estado": "busqueda_pendiente",
-  "marca": "Almegest"
- },
  "almendros immobles": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -623,10 +380,6 @@
   "version": 3,
   "web": "https://www.almihabitatges.com/"
  },
- "aloisio hijas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Aloisio y Hijas"
- },
  "alpi": {
   "estado": "busqueda_pendiente",
   "marca": "Alpi Gestión, S.l"
@@ -641,25 +394,9 @@
   "version": 3,
   "web": "https://www.alquilerseguro.es/"
  },
- "alquilloga": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alquilloga"
- },
- "alquipadi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Alquipadi"
- },
  "alta rentabilidad": {
   "estado": "busqueda_pendiente",
   "marca": "Alta Rentabilidad SL"
- },
- "alter": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alter House Barcelona"
- },
- "alting alta inmo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alting-Alta Gestion Inmo."
  },
  "alto altai": {
   "estado": "busqueda_pendiente",
@@ -680,18 +417,6 @@
   "version": 3,
   "web": "https://www.altostandingbcn.com/"
  },
- "alvaro diaz bano": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alvaro Diaz Baño"
- },
- "alvaro navarro mosca": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alvaro Navarro Mosca"
- },
- "alvestia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Alvestia Bcn SL"
- },
  "alzina": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -701,19 +426,11 @@
   "version": 3,
   "web": "https://www.finquesalzina.com/"
  },
- "am": {
-  "estado": "busqueda_pendiente",
-  "marca": "AM Grupo M SL"
- },
  "amadeu ferre gaig": {
   "estado": "web_ok",
   "marca": "Amadeu Ferre Gaig",
   "web": "https://www.finquesabarca.com",
   "web_dada": "https://www.finquesabarca.com"
- },
- "amat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Amat Finques SL"
  },
  "amat immobiliaris": {
   "anuncios": 1,
@@ -723,10 +440,6 @@
   "url_alquiler": "https://www.amatimmobiliaris.com/es/inmuebles-en-alquiler",
   "version": 3,
   "web": "https://www.amatimmobiliaris.com/es"
- },
- "amirmahdi basiri": {
-  "estado": "busqueda_pendiente",
-  "marca": "Amirmahdi Basiri"
  },
  "ana": {
   "estado": "web_ok",
@@ -738,10 +451,6 @@
   "version": 3,
   "web": "https://www.anainmobiliaria.com/"
  },
- "ana gelonch martinez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ana Gelonch Martínez"
- },
  "ana gonzalez riesco": {
   "estado": "busqueda_pendiente",
   "marca": "Ana M González Riesco"
@@ -749,10 +458,6 @@
  "ana guerin figueras": {
   "estado": "busqueda_pendiente",
   "marca": "Ana Guerin Figueras"
- },
- "ana maria fernandez rigalos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ana Maria Fernández Rigalós"
  },
  "andor": {
   "anuncios": 0,
@@ -762,10 +467,6 @@
   "url_alquiler": "https://www.andorhome.com/rent-realestate",
   "version": 3,
   "web": "https://www.andorhome.com/"
- },
- "andres pedreno garcia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Andrés Pedreño García"
  },
  "andrine samantha dona pignaud": {
   "estado": "web_ok",
@@ -794,10 +495,6 @@
   "version": 3,
   "web": "https://anforproperties.com/"
  },
- "angel canada ruiz": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ángel Cañada Ruiz"
- },
  "angela ferris gil": {
   "estado": "busqueda_pendiente",
   "marca": "Àngela Ferris Gil"
@@ -824,14 +521,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Anna Turné Barcelona Propietats"
  },
- "antares": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antares Barcelona"
- },
- "anthony xavier martin sorgani": {
-  "estado": "busqueda_pendiente",
-  "marca": "Anthony Xavier Martín Sorgani"
- },
  "antoni castells solanes": {
   "estado": "busqueda_pendiente",
   "marca": "Antoni Castells I Solanes"
@@ -840,55 +529,28 @@
   "estado": "busqueda_pendiente",
   "marca": "Antoni Faus Catasús"
  },
- "antoni mari molinas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antoni Mari Molinas"
- },
- "antonia garcia chana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonia Garcia Chana"
- },
- "antonio alameda maldonado": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Alameda Maldonado"
- },
- "antonio bacarisas hernandez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Bacarisas Hernandez"
- },
  "antonio contijoch berenguer": {
   "estado": "busqueda_pendiente",
   "marca": "Antonio Contijoch Berenguer"
- },
- "antonio cuadrado boiza": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Cuadrado Boiza"
- },
- "antonio gamez barranquero": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Gámez Barranquero"
  },
  "antonio garcia lopez": {
   "estado": "busqueda_pendiente",
   "marca": "Antonio García López"
  },
- "antonio garcia mallol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Garcia Mallol"
- },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://guidetoiceland.is/es/las-auroras-boreales/auroras-boreales-en-islandia-cuando-donde-ver-aurora",
+   "https://guidetoiceland.is/es/las-auroras-boreales/the-northern-lights-aurora-borealis-in-iceland",
+   "https://queverenislandia.es/auroras-boreales-islandia/",
+   "https://www.islandia.com/aurora-boreal",
+   "https://islandia.es/auroras-boreales-islandia/"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
- },
- "antonio villoro murciano": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonio Villoro Murciano"
- },
- "antonya angelieva": {
-  "estado": "busqueda_pendiente",
-  "marca": "Antonya Angelieva"
  },
  "anzio": {
   "estado": "busqueda_pendiente",
@@ -907,18 +569,6 @@
   "url_alquiler": "https://www.finquesaparici.cat/venta-y-alquiler-de-inmuebles-en-barcelona",
   "version": 3,
   "web": "https://www.finquesaparici.cat/"
- },
- "apartment": {
-  "estado": "busqueda_pendiente",
-  "marca": "Apartment Barcelona"
- },
- "apartment rentals": {
-  "estado": "busqueda_pendiente",
-  "marca": "BCN Apartment Rentals"
- },
- "apartments rent sun more": {
-  "estado": "busqueda_pendiente",
-  "marca": "Apartments Rent The Sun And More"
  },
  "api autonoma": {
   "estado": "busqueda_pendiente",
@@ -952,22 +602,6 @@
  "araceli cid estorach": {
   "estado": "busqueda_pendiente",
   "marca": "Araceli Cid Estorach"
- },
- "arantzazu santin serrano": {
-  "estado": "busqueda_pendiente",
-  "marca": "Arantzazu Santin Serrano"
- },
- "arcat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Arcat SL"
- },
- "arcs": {
-  "estado": "busqueda_pendiente",
-  "marca": "Arcs - Real Estate"
- },
- "area": {
-  "estado": "busqueda_pendiente",
-  "marca": "Area Fincas"
  },
  "area domus": {
   "anuncios": 0,
@@ -1014,18 +648,6 @@
   "version": 3,
   "web": "https://www.ariinversions.com/"
  },
- "ariana feriche neddermann": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ariana Feriche Neddermann"
- },
- "armadans sancho": {
-  "estado": "busqueda_pendiente",
-  "marca": "Armadans Sancho SL"
- },
- "armino immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Armiño Serveis Immobiliaris SCP"
- },
  "arnal inmobiliarios": {
   "estado": "busqueda_pendiente",
   "marca": "Arnal Servicios Inmobiliarios"
@@ -1042,18 +664,6 @@
   "url_alquiler": "https://arrel.com/alquilar-barcelona/",
   "version": 3,
   "web": "https://arrel.com/"
- },
- "arrels gestions immobiliaries": {
-  "estado": "busqueda_pendiente",
-  "marca": "Arrels R.M. Gestions Immobiliàries"
- },
- "arrelsbcn patrimonial": {
-  "estado": "busqueda_pendiente",
-  "marca": "Arrelsbcn Gestio Patrimonial SL"
- },
- "art realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Art Realty Barcelona SL"
  },
  "art3bcn": {
   "estado": "web_ok",
@@ -1081,10 +691,6 @@
  "artecasa": {
   "estado": "busqueda_pendiente",
   "marca": "Artecasa Bcn SL"
- },
- "as": {
-  "estado": "busqueda_pendiente",
-  "marca": "As Inmobiliaria"
  },
  "asa habitatges": {
   "estado": "web_ok",
@@ -1116,10 +722,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Ascensión Rivero Sánchez"
  },
- "aseger advocats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Aseger advocats SL"
- },
  "asesoria acor": {
   "estado": "web_ok",
   "marca": "Asesoria Acor",
@@ -1132,19 +734,11 @@
   "version": 3,
   "web": "https://www.asesoria-acor.com/"
  },
- "asesoria fiscal vinaroz": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asesoria Fiscal Vinaroz SL"
- },
  "asesoria garcia linares": {
   "estado": "web_ok",
   "marca": "Asesoría García Linares",
   "web": "https://www.asesoriagarcialinares.com",
   "web_dada": "https://www.asesoriagarcialinares.com"
- },
- "asesoria gornal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asesoria Gornal"
  },
  "asesoria picon": {
   "estado": "web_ok",
@@ -1155,18 +749,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.asesoriapicon.es/"
- },
- "asesoria sanfeliu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asesoría Sanfeliu"
- },
- "asesoria sant joan": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asesoria-Fincas Sant Joan"
- },
- "asifran": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asifran Consulting Immobiliari"
  },
  "aspasios": {
   "estado": "web_ok",
@@ -1218,31 +800,11 @@
   "web": "https://adonaire.com/",
   "web_dada": "https://www.adonaire.com"
  },
- "assessoria esplugues": {
-  "estado": "busqueda_pendiente",
-  "marca": "Assessoria Esplugues"
- },
- "assessoria oriberbexa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Assessoria Oriberbexa SLP"
- },
- "assessoria poligest": {
-  "estado": "busqueda_pendiente",
-  "marca": "Assessoria Poligest SL"
- },
  "assessoria rangel": {
   "estado": "web_ok",
   "marca": "Assessoria Rangel",
   "web": "https://www.asesoriarangel.com",
   "web_dada": "https://www.asesoriarangel.com"
- },
- "assessoria samitier": {
-  "estado": "busqueda_pendiente",
-  "marca": "Assessoria J Samitier"
- },
- "assessoria sanchez mesa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Assessoria Sánchez Mesa"
  },
  "assessoria via julia": {
   "estado": "web_ok",
@@ -1260,10 +822,6 @@
   "version": 3,
   "web": "https://assessoriavillanova.com/"
  },
- "associats juridic administratiu dc": {
-  "estado": "busqueda_pendiente",
-  "marca": "Associats Jurídic Administratiu DC"
- },
  "at es": {
   "anuncios": 1,
   "estado": "vigilable",
@@ -1276,14 +834,6 @@
  "ata": {
   "estado": "busqueda_pendiente",
   "marca": "Ata"
- },
- "atai zhorobekov": {
-  "estado": "busqueda_pendiente",
-  "marca": "Atai Zhorobekov"
- },
- "athimac negocios inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Athimac Negocios Inmobiliarios sl"
  },
  "atico": {
   "anuncios": 1,
@@ -1303,18 +853,6 @@
   "version": 3,
   "web": "https://atipika.com/es/"
  },
- "atirova": {
-  "estado": "busqueda_pendiente",
-  "marca": "Atirova SL"
- },
- "atlanta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Atlanta Home"
- },
- "atlantida": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmobiliaria Atlántida SL"
- },
  "atticus sant cugat": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -1324,10 +862,6 @@
   "version": 3,
   "web": "https://atticussantcugat.com/"
  },
- "audrey clemenceau": {
-  "estado": "busqueda_pendiente",
-  "marca": "Audrey Clemenceau"
- },
  "auger 1909 administracio": {
   "estado": "busqueda_pendiente",
   "marca": "Auger 1909, Administració de Finques SL"
@@ -1335,10 +869,6 @@
  "auguet sangra": {
   "estado": "busqueda_pendiente",
   "marca": "Auguet Sangrà SLP"
- },
- "autana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Autana SCP"
  },
  "avecla realty": {
   "estado": "web_ok",
@@ -1354,14 +884,6 @@
   "version": 3,
   "web": "https://www.aveclarealty.com/"
  },
- "avellanet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Avellanet SLU"
- },
- "avenida": {
-  "estado": "busqueda_pendiente",
-  "marca": "Avenida Invest"
- },
  "avenir": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -1371,10 +893,6 @@
   "version": 3,
   "web": "https://avenir-bcn.com/"
  },
- "axe inversores gestores": {
-  "estado": "busqueda_pendiente",
-  "marca": "Axe inversores y gestores SL"
- },
  "axioma habitat": {
   "estado": "busqueda_pendiente",
   "marca": "Axioma Habitat"
@@ -1382,10 +900,6 @@
  "axioma trading": {
   "estado": "busqueda_pendiente",
   "marca": "Axioma Trading SL"
- },
- "axsed": {
-  "estado": "busqueda_pendiente",
-  "marca": "Axsed Properties SL"
  },
  "bachs": {
   "anuncios": 0,
@@ -1404,10 +918,6 @@
   "url_alquiler": "https://badacasa.com/listing-category/alquiler/",
   "version": 3,
   "web": "https://badacasa.com/"
- },
- "badahouse": {
-  "estado": "busqueda_pendiente",
-  "marca": "Badahouse Fincas"
  },
  "balsells": {
   "anuncios": 0,
@@ -1430,14 +940,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Bamavi"
  },
- "bamberry prop": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bamberry Prop SL"
- },
- "barcelo immobiliaris vitaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barceló Serveis Immobiliaris - Vitaris Finques"
- },
  "barcelona home": {
   "estado": "web_ok",
   "marca": "Barcelona Home SCP",
@@ -1452,10 +954,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://barcelonahome.es/"
- },
- "barcelona house": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona House"
  },
  "barceloneta premium": {
   "anuncios": 0,
@@ -1481,10 +979,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.finquesbarfri.com/"
- },
- "barlovento trade": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barlovento Trade SL"
  },
  "barna": {
   "estado": "web_ok",
@@ -1516,10 +1010,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Barna Welcome"
  },
- "barnafinc fabra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barnafinc Fabra SL"
- },
  "barnaflat": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -1533,18 +1023,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Barnaquatre Gestió de finques SL"
  },
- "barraca": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Barraca Inmobiliaria"
- },
- "barros": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Barros"
- },
- "bartosz henryk wach": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bartosz Henryk Wach"
- },
  "basmi": {
   "anuncios": 12,
   "estado": "vigilable",
@@ -1553,10 +1031,6 @@
   "url_alquiler": "https://www.basmifinques.com/inmuebles/alquiler",
   "version": 3,
   "web": "https://www.basmifinques.com/"
- },
- "bastiments": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bastiments"
  },
  "batllori": {
   "estado": "web_ok",
@@ -1574,10 +1048,6 @@
  "bayne schon furlinger": {
   "estado": "busqueda_pendiente",
   "marca": "Bayne Schon Furlinger SL"
- },
- "bbi": {
-  "estado": "busqueda_pendiente",
-  "marca": "BBI"
  },
  "bc 91": {
   "estado": "web_ok",
@@ -1621,10 +1091,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Bcn Real Estate"
  },
- "bcner": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bcner Real Estate"
- },
  "bcnimmobiliaris": {
   "estado": "busqueda_pendiente",
   "marca": "Bcnimmobiliaris"
@@ -1632,10 +1098,6 @@
  "bcs": {
   "estado": "busqueda_pendiente",
   "marca": "Bcs"
- },
- "bdi": {
-  "estado": "busqueda_pendiente",
-  "marca": "BDI Barcelona"
  },
  "bdn credit": {
   "estado": "busqueda_pendiente",
@@ -1651,25 +1113,13 @@
   "version": 3,
   "web": "https://www.bdn-immobles.com/"
  },
- "beatriz anton": {
-  "estado": "busqueda_pendiente",
-  "marca": "Beatriz Anton"
- },
  "beatriz ravell lusquin": {
   "estado": "busqueda_pendiente",
   "marca": "Beatriz Ravell Lusquin"
  },
- "begona vidal olmo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Begoña Vidal Olmo"
- },
  "bel lar": {
   "estado": "busqueda_pendiente",
   "marca": "Bel-lar"
- },
- "bela": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bela"
  },
  "belhome": {
   "estado": "busqueda_pendiente",
@@ -1699,14 +1149,6 @@
   "version": 3,
   "web": "https://www.finquesbellavista.com/"
  },
- "belmonteq": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Belmonteq"
- },
- "belt": {
-  "estado": "busqueda_pendiente",
-  "marca": "Belt Real Estate SL"
- },
  "beltener": {
   "estado": "busqueda_pendiente",
   "marca": "Beltener Consulting"
@@ -1726,10 +1168,6 @@
   "web": "https://www.belvisgrupo.com/",
   "web_dada": "https://www.belvisgrupo.com"
  },
- "beres": {
-  "estado": "busqueda_pendiente",
-  "marca": "BERES"
- },
  "bergua immobles": {
   "estado": "web_ok",
   "marca": "Bergua Gestió D'immobles",
@@ -1744,14 +1182,6 @@
   "url_alquiler": "https://www.fincasbernal.com/resultados-de-la-busqueda/?es_category%5B0%5D=14",
   "version": 3,
   "web": "https://www.fincasbernal.com/"
- },
- "bernardo sandoval munoz": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bernardo Sandoval Muñoz"
- },
- "bertran": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bertran Fincas"
  },
  "best": {
   "estado": "web_ok",
@@ -1774,14 +1204,6 @@
   "url_alquiler": "https://www.bestcollection.es/es/alquiler",
   "version": 3,
   "web": "https://www.bestcollection.es/"
- },
- "best friend": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona Best Friend Real Estate SL"
- },
- "bgp key": {
-  "estado": "busqueda_pendiente",
-  "marca": "BGP KEY"
  },
  "bimargrup": {
   "estado": "web_ok",
@@ -1806,10 +1228,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.bizflats.com/"
- },
- "blanca cutanda arques": {
-  "estado": "busqueda_pendiente",
-  "marca": "Blanca Cutanda Arqués"
  },
  "blanch roig": {
   "anuncios": 0,
@@ -1903,10 +1321,6 @@
   "version": 3,
   "web": "https://www.bonhogar85.com/"
  },
- "borgonovo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Borgonovo"
- },
  "bou": {
   "anuncios": 3,
   "estado": "vigilable",
@@ -1936,10 +1350,6 @@
   "web": "https://www.bourgeoisfincas.com/",
   "web_dada": "https://www.ebourgeois.com"
  },
- "br": {
-  "estado": "busqueda_pendiente",
-  "marca": "BR Grup Immobiliari"
- },
  "br ideal": {
   "estado": "web_ok",
   "marca": "BR Casa Ideal SL",
@@ -1949,14 +1359,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.brcasaideal.es/es"
- },
- "bravo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grup Bravo"
- },
- "bresson realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bresson Realty Barcelona SL"
  },
  "brickbro global investment": {
   "anuncios": 0,
@@ -1969,10 +1371,6 @@
   "web": "https://www.brickbro.com/",
   "web_dada": "https://www.brickbro.es"
  },
- "brillante union": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestión Brillante - La Unión"
- },
  "bruc": {
   "estado": "web_ok",
   "marca": "Finques Bruc SL",
@@ -1984,22 +1382,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.finquesbruc.com/es/"
- },
- "bruno ricardo morales darchuk": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bruno Ricardo Morales Darchuk"
- },
- "buenestar pisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Buenestar Pisos SL"
- },
- "bufala": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Búfala"
- },
- "bufete perez pozo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bufete Pérez-pozo"
  },
  "buscomasia": {
   "estado": "web_ok",
@@ -2042,10 +1424,6 @@
  "c211 apartments": {
   "estado": "busqueda_pendiente",
   "marca": "C211 Apartments SCP"
- },
- "cad": {
-  "estado": "busqueda_pendiente",
-  "marca": "Cad Real Estate"
  },
  "cafinser": {
   "estado": "web_ok",
@@ -2168,26 +1546,6 @@
   "version": 3,
   "web": "https://campshabitat.com/"
  },
- "can bepo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Can Bepo SL"
- },
- "can vai": {
-  "estado": "busqueda_pendiente",
-  "marca": "Can Vai"
- },
- "can vidalet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Can Vidalet"
- },
- "candelaflat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Candelaflat"
- },
- "canigo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Canigo"
- },
  "cano pujol": {
   "anuncios": 15,
   "estado": "vigilable",
@@ -2225,21 +1583,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Carles Bernadell Izquierdo"
  },
- "carles gervilla badia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Carles Gervilla Badia"
- },
- "carlota roller": {
-  "estado": "busqueda_pendiente",
-  "marca": "Carlota Roller SCP"
- },
  "carlton": {
   "estado": "busqueda_pendiente",
   "marca": "Carlton Properties SL"
- },
- "carmitre": {
-  "estado": "busqueda_pendiente",
-  "marca": "Carmitre"
  },
  "carolina marti algara": {
   "anuncios": 3,
@@ -2299,10 +1645,6 @@
   "marca": "La Casa Agency",
   "puntos": 0.0
  },
- "casa grup immobiliari": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Casa Grup Immobiliari"
- },
  "casablau": {
   "anuncios": 1,
   "estado": "vigilable",
@@ -2311,18 +1653,6 @@
   "url_alquiler": "https://casablau.net/alquiler/pisos-en-alquiler",
   "version": 3,
   "web": "https://casablau.net/"
- },
- "casabona": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casabona Finques"
- },
- "casamona internacional": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casamona Internacional SL"
- },
- "casas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casas"
  },
  "casasc": {
   "estado": "web_ok",
@@ -2335,10 +1665,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.casasc.es/"
- },
- "casavo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casavo"
  },
  "casc antic": {
   "anuncios": 0,
@@ -2365,10 +1691,6 @@
   "version": 3,
   "web": "https://www.fincascascales.com/"
  },
- "caseuro": {
-  "estado": "busqueda_pendiente",
-  "marca": "Caseuro"
- },
  "casfer": {
   "estado": "busqueda_pendiente",
   "marca": "Casfer Finques"
@@ -2383,14 +1705,6 @@
   "version": 3,
   "web": "https://fincascastell.com/"
  },
- "castella gabinet assessorament": {
-  "estado": "busqueda_pendiente",
-  "marca": "Castella Gabinet D'Assessorament"
- },
- "castellvi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Castellví"
- },
  "casual": {
   "estado": "web_ok",
   "marca": "Casual Home",
@@ -2401,10 +1715,6 @@
   "version": 3,
   "web": "https://casualhome.es/"
  },
- "casual advocats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casual Advocats"
- },
  "cat": {
   "anuncios": 34,
   "estado": "vigilable",
@@ -2413,26 +1723,6 @@
   "url_alquiler": "https://www.catrealestate.com/es/viviendas-lujo-barcelona/alquiler",
   "version": 3,
   "web": "https://www.catrealestate.com/es"
- },
- "catala": {
-  "estado": "busqueda_pendiente",
-  "marca": "J Catala"
- },
- "catalan faro margarita cia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Catalan Faro Margarita & Cia C.B"
- },
- "catalana generales": {
-  "estado": "busqueda_pendiente",
-  "marca": "Catalana De Gestión Y Servicios Generales"
- },
- "catalana habitatge": {
-  "estado": "busqueda_pendiente",
-  "marca": "Catalana De Habitatge"
- },
- "catalana immobles": {
-  "estado": "busqueda_pendiente",
-  "marca": "Catalana Immobles"
  },
  "catalonia": {
   "anuncios": 1,
@@ -2446,10 +1736,6 @@
  "catpisos": {
   "estado": "busqueda_pendiente",
   "marca": "Catpisos"
- },
- "ceaif 2000": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ceaif 2000"
  },
  "cefersa": {
   "anuncios": 1,
@@ -2473,17 +1759,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Ceigrup Inmobiliaria La Clave"
  },
- "centellas not associats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Centellas-Not Associats"
- },
  "center mc pisos": {
   "estado": "busqueda_pendiente",
   "marca": "Bcn Center (MC Pisos Barcelona)"
- },
- "centre ciutat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grup Centre Ciutat"
  },
  "centric immobiliaris": {
   "anuncios": 3,
@@ -2493,10 +1771,6 @@
   "url_alquiler": "https://www.centricbcn.com/immobles/?search_status=rent",
   "version": 3,
   "web": "https://www.centricbcn.com/"
- },
- "centro administracion urbanas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Centro de Administración de Fincas Urbanas"
  },
  "century 21": {
   "estado": "busqueda_pendiente",
@@ -2513,10 +1787,6 @@
   "web": "https://century21.es/",
   "web_dada": "https://www.century21.es"
  },
- "cev administracion": {
-  "estado": "busqueda_pendiente",
-  "marca": "CEV Administración de Fincas"
- },
  "ch": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -2527,10 +1797,6 @@
   "version": 3,
   "web": "https://www.finquesch.com/",
   "web_dada": "https://www.finquesch.com"
- },
- "charlie": {
-  "estado": "busqueda_pendiente",
-  "marca": "Charlie's Properties SL"
  },
  "charlotte coast property finder": {
   "estado": "busqueda_pendiente",
@@ -2545,10 +1811,6 @@
   "version": 3,
   "web": "https://www.fincaschicote.es/"
  },
- "chk assessorament": {
-  "estado": "busqueda_pendiente",
-  "marca": "CHK Assessorament Immobiliari"
- },
  "chrysol value": {
   "estado": "busqueda_pendiente",
   "marca": "Chrysol Value"
@@ -2561,18 +1823,6 @@
   "url_alquiler": "https://barcelonacityhome.com/alquiler/",
   "version": 3,
   "web": "https://barcelonacityhome.com/"
- },
- "city link": {
-  "estado": "busqueda_pendiente",
-  "marca": "City Home Link SL"
- },
- "city pisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "City & Pisos"
- },
- "claret": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Claret"
  },
  "claris ipc": {
   "anuncios": 14,
@@ -2592,14 +1842,6 @@
   "version": 3,
   "web": "https://www.laclaudesarria.com/"
  },
- "claudalia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Claudalia"
- },
- "claudio alejandro allegroni davicco": {
-  "estado": "busqueda_pendiente",
-  "marca": "Claudio Alejandro Allegroni Davicco"
- },
  "clavem": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -2614,14 +1856,6 @@
   "marca": "Cleries Administració Finques SL",
   "web": "https://www.cleries.cat",
   "web_dada": "https://www.cleries.cat"
- },
- "clic": {
-  "estado": "busqueda_pendiente",
-  "marca": "Clic House"
- },
- "click flat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Click & Flat"
  },
  "clikalia": {
   "anuncios": 0,
@@ -2641,22 +1875,6 @@
   "url_alquiler": "https://clobelan.com/alquiler",
   "version": 3,
   "web": "https://clobelan.com"
- },
- "cmi": {
-  "estado": "busqueda_pendiente",
-  "marca": "CMI"
- },
- "co": {
-  "estado": "busqueda_pendiente",
-  "marca": "CO-Real Estate SL"
- },
- "cocoon": {
-  "estado": "busqueda_pendiente",
-  "marca": "Cocoon Barcelona"
- },
- "cold": {
-  "estado": "busqueda_pendiente",
-  "marca": "Cold-inversiones"
  },
  "coldwell banker": {
   "estado": "web_ok",
@@ -2742,10 +1960,6 @@
   "version": 3,
   "web": "https://www.coldwellbanker.es/"
  },
- "compagnie fonciere iberique": {
-  "estado": "busqueda_pendiente",
-  "marca": "Compagnie Fonciere Iberique SA"
- },
  "compra vivienda": {
   "estado": "web_ok",
   "marca": "Compra Vivienda",
@@ -2767,10 +1981,6 @@
   "web": "https://www.gandhouse.com/",
   "web_dada": "https://www.gandhouse.com"
  },
- "comprarcasa sepfinques": {
-  "estado": "busqueda_pendiente",
-  "marca": "Comprarcasa Sepfinques"
- },
  "compropiso": {
   "estado": "busqueda_pendiente",
   "marca": "Compropiso"
@@ -2779,23 +1989,11 @@
   "estado": "busqueda_pendiente",
   "marca": "Barcelona Real Estate Grup Comtal SL"
  },
- "concasa inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Concasa Servicios Inmobiliarios"
- },
  "condalreal": {
   "estado": "web_ok",
   "marca": "Condalreal",
   "web": "https://www.condalreal.com/",
   "web_dada": "https://www.condalreal.com/"
- },
- "consulta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Consulta SCP"
- },
- "consultants": {
-  "estado": "busqueda_pendiente",
-  "marca": "Real Estate Consultants BCN"
  },
  "contractia": {
   "estado": "web_ok",
@@ -2820,14 +2018,6 @@
   "web": "https://www.fincascos.com/",
   "web_dada": "https://www.fincascos.com"
  },
- "cota valverde": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupo Cota y Valverde"
- },
- "coysa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Coysa Fincas"
- },
  "creditservices": {
   "estado": "busqueda_pendiente",
   "marca": "Creditservices SA"
@@ -2842,21 +2032,9 @@
   "version": 3,
   "web": "https://www.cuartaplanta.com/"
  },
- "cuatro vientos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Cuatro Vientos"
- },
  "cubic": {
   "estado": "busqueda_pendiente",
   "marca": "Cubic"
- },
- "culebras": {
-  "estado": "busqueda_pendiente",
-  "marca": "Culebras Assessors SL"
- },
- "culmia masia can bellet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Culmia Masia Can Bellet"
  },
  "cumbre": {
   "estado": "web_ok",
@@ -2867,10 +2045,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.fincascumbre.com/"
- },
- "cyn matched llicasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "CYN Matched - Llicasa"
  },
  "dama": {
   "estado": "web_ok",
@@ -2897,18 +2071,6 @@
   "version": 3,
   "web": "https://www.davidrealestate.es/es"
  },
- "david alonso garcia": {
-  "estado": "busqueda_pendiente",
-  "marca": "David Alonso Garcia"
- },
- "david sanchez atienza": {
-  "estado": "busqueda_pendiente",
-  "marca": "David Sánchez Atienza"
- },
- "dawn": {
-  "estado": "busqueda_pendiente",
-  "marca": "Dawn Finques"
- },
  "dc": {
   "estado": "web_ok",
   "marca": "Serveis DC Barcelona",
@@ -2922,10 +2084,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.serveisdcbarcelona.es/"
- },
- "dcano investment": {
-  "estado": "busqueda_pendiente",
-  "marca": "DCANO Real Estate Investment SL"
  },
  "deivit plus": {
   "estado": "busqueda_pendiente",
@@ -3029,10 +2187,6 @@
   "version": 3,
   "web": "https://www.dianafinques.com/"
  },
- "diego alonso gonzalez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Diego Alonso Gonzalez"
- },
  "dinmo": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -3055,10 +2209,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Districte 08020 Immobiliari"
  },
- "dizanguer africa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Dizanguer África SL"
- },
  "dlg collblanc": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -3077,14 +2227,6 @@
   "marca": "Dolça Llar",
   "puntos": 0.0
  },
- "dolmen": {
-  "estado": "busqueda_pendiente",
-  "marca": "Dolmen"
- },
- "dolors aranda gutierrez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Dolors Aranda Gutiérrez"
- },
  "domenys 90": {
   "estado": "web_ok",
   "marca": "Domenys 90 SL",
@@ -3100,10 +2242,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.domenys90.com/"
- },
- "domingo pi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Domingo Pi"
  },
  "dominguez": {
   "estado": "busqueda_pendiente",
@@ -3207,10 +2345,6 @@
   "version": 3,
   "web": "https://www.donpiso.com/"
  },
- "don worry be happy inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Don't Worry Be Happy - Servicios Inmobiliarios"
- },
  "dp": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -3256,10 +2390,6 @@
  "dso state": {
   "estado": "busqueda_pendiente",
   "marca": "Dso Real State & Consulting"
- },
- "dt habitat espai": {
-  "estado": "busqueda_pendiente",
-  "marca": "DT Habitat Espai Immobiliari"
  },
  "duenas 2000": {
   "anuncios": 5,
@@ -3356,14 +2486,6 @@
   "version": 3,
   "web": "https://educanon.net/"
  },
- "eduardo madruga andreu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eduardo Madruga Andreu"
- },
- "eduma vicar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eduma Vicar Serveis SL"
- },
  "eix habitat": {
   "estado": "web_ok",
   "marca": "Eix Habitat Bcn",
@@ -3381,37 +2503,13 @@
   "estado": "busqueda_pendiente",
   "marca": "Ej Inversions"
  },
- "ekele 2017": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ekele 2017 SLU"
- },
  "elena alentorn miro": {
   "estado": "busqueda_pendiente",
   "marca": "M. Elena Alentorn Miro"
  },
- "elena puncernau adler": {
-  "estado": "busqueda_pendiente",
-  "marca": "Elena Puncernau Adler"
- },
- "elevare realty century 21": {
-  "estado": "busqueda_pendiente",
-  "marca": "Elevare Realty / Century 21"
- },
- "eleven keys investment": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eleven Keys Investment Group"
- },
- "elix inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Elix Servicios inmobiliarios SL"
- },
  "ella agent": {
   "estado": "busqueda_pendiente",
   "marca": "CASA D'ELLA BCN, agent immobiliària"
- },
- "elle": {
-  "estado": "busqueda_pendiente",
-  "marca": "Elle Homes BCN SL"
  },
  "ema": {
   "estado": "web_ok",
@@ -3448,33 +2546,9 @@
   "version": 3,
   "web": "https://www.finquesenric.com/"
  },
- "entenca 22": {
-  "estado": "busqueda_pendiente",
-  "marca": "Entença 22 Finques"
- },
- "entis immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Entis Assessors Immobiliaris"
- },
- "erhomeadvising": {
-  "estado": "busqueda_pendiente",
-  "marca": "Erhomeadvising"
- },
- "eritage solutions": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eritage Solutions SL"
- },
  "erundina batlle vazquez": {
   "estado": "busqueda_pendiente",
   "marca": "Erundina Batlle Vazquez"
- },
- "esar": {
-  "estado": "busqueda_pendiente",
-  "marca": "ESAR Real Estate"
- },
- "espai arquitectura": {
-  "estado": "busqueda_pendiente",
-  "marca": "Espai Immobiliària & Arquitectura"
  },
  "espai flats": {
   "anuncios": 5,
@@ -3489,10 +2563,6 @@
  "espai meridional": {
   "estado": "busqueda_pendiente",
   "marca": "Espai Meridional SL"
- },
- "esplugues centre immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Esplugues Centre Serveis Immobiliaris"
  },
  "espona": {
   "estado": "publica_en_portal",
@@ -3536,14 +2606,6 @@
   "version": 3,
   "web": "https://estradapartners.com/"
  },
- "estudi bdn pompeu fabra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi BDN Pompeu Fabra SL"
- },
- "estudi clot arago": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Clot d'Aragó SLU"
- },
  "estudi diagonal mar": {
   "estado": "busqueda_pendiente",
   "marca": "Estudi Diagonal Mar SL"
@@ -3556,10 +2618,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Estudi Felip Segon Sl"
  },
- "estudi gotic sud": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Gotic Sud SL"
- },
  "estudi gran via 2005": {
   "estado": "busqueda_pendiente",
   "marca": "Estudi Gran Via 2005, S.l.u"
@@ -3567,14 +2625,6 @@
  "estudi immogest": {
   "estado": "busqueda_pendiente",
   "marca": "Estudi Immogest SLU"
- },
- "estudi merca barceloneta mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Merca Barceloneta Mar SL"
- },
- "estudi montjuic mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Montjuic Mar SL"
  },
  "estudi on": {
   "anuncios": 0,
@@ -3586,26 +2636,6 @@
   "version": 3,
   "web": "https://www.on-bcn.com/",
   "web_dada": "https://www.on-bcn.com"
- },
- "estudi placa maragall": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Plaça Maragall SL"
- },
- "estudi poble sec mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Poble Sec Mar SL"
- },
- "estudi raval mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Raval Mar SL"
- },
- "estudi st adria 2006": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi St. Adria 2006 SL"
- },
- "estudi verdum": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudi Verdum SL"
  },
  "estudi viladecans": {
   "estado": "busqueda_pendiente",
@@ -3624,10 +2654,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Estudio Ca N'oliva  SL"
  },
- "estudio camp arpa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudio Camp De L'arpa SL"
- },
  "estudio castillejos": {
   "estado": "busqueda_pendiente",
   "marca": "Estudio Castillejos SL"
@@ -3636,10 +2662,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Estudio Fondo Sl"
  },
- "estudio proyecto maragall 2004": {
-  "estado": "busqueda_pendiente",
-  "marca": "Estudio Proyecto Maragall 2004 SLU"
- },
  "estudio proyecto naranja": {
   "estado": "busqueda_pendiente",
   "marca": "Estudio Proyecto Naranja SL"
@@ -3647,10 +2669,6 @@
  "estudios nuevas glorias": {
   "estado": "busqueda_pendiente",
   "marca": "Estudios Nuevas Glorias"
- },
- "esypa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Esypa casa"
  },
  "ethic": {
   "estado": "publica_en_portal",
@@ -3683,10 +2701,6 @@
   "version": 3,
   "web": "https://www.etrimfinques.com/"
  },
- "eugenia constanza allegroni": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eugenia Constanza Allegroni"
- },
  "eumados": {
   "estado": "busqueda_pendiente",
   "marca": "Eumados S.l"
@@ -3700,10 +2714,6 @@
   "version": 3,
   "web": "https://eurekaimmobles.com/"
  },
- "euro urbanisticos inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Euro Servicios Urbanísticos e Inmobiliarios SL"
- },
  "eurofincas": {
   "estado": "web_ok",
   "marca": "Eurofincas",
@@ -3715,10 +2725,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.eurofincas.es/"
- },
- "eurohouse": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eurohouse"
  },
  "europa": {
   "anuncios": 0,
@@ -3738,14 +2744,6 @@
   "version": 3,
   "web": "https://www.fincaseva.com/"
  },
- "eva artigot lluellas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Eva Artigot Lluellas"
- },
- "evinta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Evinta Grup Immobiliari"
- },
  "excens capital": {
   "anuncios": 36,
   "estado": "vigilable",
@@ -3757,21 +2755,9 @@
   "web": "https://excensrealestate.com/",
   "web_dada": "https://www.excensrealestate.com"
  },
- "exclurban": {
-  "estado": "busqueda_pendiente",
-  "marca": "Exclurban SL"
- },
  "exclusivas": {
   "estado": "busqueda_pendiente",
   "marca": "Fincas Exclusivas SL"
- },
- "exes expofinques": {
-  "estado": "busqueda_pendiente",
-  "marca": "Exes Grupo Expofinques"
- },
- "exessantjoandespi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Exessantjoandespi"
  },
  "exp realty espana": {
   "estado": "busqueda_pendiente",
@@ -3794,10 +2780,6 @@
   "version": 3,
   "web": "https://expertus.es/"
  },
- "expo riba": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Expo - Riba"
- },
  "expoca cat": {
   "estado": "busqueda_pendiente",
   "marca": "Expoca.cat"
@@ -3815,10 +2797,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.fagrup.es/"
- },
- "facil rent": {
-  "estado": "busqueda_pendiente",
-  "marca": "Facil Rent Casa"
  },
  "factor habitat": {
   "estado": "web_ok",
@@ -3861,10 +2839,6 @@
   "version": 3,
   "web": "https://falconquest.es/"
  },
- "fananas alonso asociados": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fañanas Y Alonso Asociados"
- },
  "farre": {
   "estado": "busqueda_pendiente",
   "marca": "Farré Finques"
@@ -3873,29 +2847,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Farre Nicolau Associats SL"
  },
- "fast solutions": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fast Solutions Inmobiliaria"
- },
  "fastighetsbyran": {
   "estado": "busqueda_pendiente",
   "marca": "Fastighetsbyran - Barcelona"
- },
- "fb": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Fb"
- },
- "fblanco administracion": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fblanco Administración SL"
- },
- "febrer": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Febrer SLP"
- },
- "fedemarc": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fedemarc SL"
  },
  "feixo tello": {
   "estado": "web_ok",
@@ -3922,18 +2876,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Fem Casa"
  },
- "femgestio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Femgestio"
- },
- "fencia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fencia"
- },
- "fermi borras": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fermi Borras"
- },
  "fernandez": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -3952,10 +2894,6 @@
   "version": 3,
   "web": "https://www.finquesfernandez.com/"
  },
- "fernando aguera ferreira": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fernando Aguera Ferreira"
- },
  "ferran": {
   "estado": "web_ok",
   "marca": "Ferran Finques",
@@ -3965,14 +2903,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.finquesferran.com/"
- },
- "ferran lleixa abril": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ferran Lleixa Abril"
- },
- "ferrarons": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ferrarons Fincas"
  },
  "ferrer": {
   "estado": "web_ok",
@@ -4027,10 +2957,6 @@
   "web": "https://www.ficasso.com/",
   "web_dada": "https://www.ficasso.com"
  },
- "figurama inmuebles": {
-  "estado": "busqueda_pendiente",
-  "marca": "Figurama Inmuebles"
- },
  "fin per": {
   "anuncios": 15,
   "estado": "vigilable",
@@ -4082,18 +3008,6 @@
   "version": 3,
   "web": "https://www.fincador.com/"
  },
- "fincagestio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincagestió Bcn SL"
- },
- "fincas": {
-  "estado": "busqueda_pendiente",
-  "marca": "A G N Fincas"
- },
- "fincasme": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincasme"
- },
  "fincoval": {
   "estado": "busqueda_pendiente",
   "marca": "Fincoval"
@@ -4108,14 +3022,6 @@
   "version": 3,
   "web": "https://finditpropertygroup.com/"
  },
- "find your key": {
-  "estado": "busqueda_pendiente",
-  "marca": "Find your Key"
- },
- "fine country": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fine & Country"
- },
  "finedo service": {
   "estado": "busqueda_pendiente",
   "marca": "Finedo Service SL"
@@ -4128,10 +3034,6 @@
   "portal_revisado": true,
   "version": 3,
   "web": "https://fincasfinestrelles.com/"
- },
- "finques": {
-  "estado": "busqueda_pendiente",
-  "marca": "O N A Finques"
  },
  "finquo asistente online": {
   "estado": "web_ok",
@@ -4161,10 +3063,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://firstlinehouses.com/"
- },
- "fite": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fite Assessors SL"
  },
  "flamat": {
   "candidatas": [
@@ -4204,22 +3102,6 @@
   "version": 3,
   "web": "https://www.bcnflats.es/"
  },
- "flipinmo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Flipinmo SL"
- },
- "floren": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Floren"
- },
- "flyflats services": {
-  "estado": "busqueda_pendiente",
-  "marca": "Flyflats properties and services SL"
- },
- "fm": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fm"
- },
  "focaris investment": {
   "estado": "web_ok",
   "marca": "Focaris Investment SL",
@@ -4231,18 +3113,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.focarisinvestment.com/"
- },
- "fontana building": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fontana Building"
- },
- "forcadell": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Forcadell"
- },
- "forcadell consultors immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Forcadell Consultors Immobiliaris"
  },
  "fornell consultors consultors": {
   "estado": "busqueda_pendiente",
@@ -4264,10 +3134,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Barcelona Forrent Apartments"
  },
- "fortes habitat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fortes Habitat"
- },
  "fortia": {
   "estado": "web_ok",
   "marca": "Fortia Real Estate",
@@ -4282,10 +3148,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Forum Gabinete Fiscal"
  },
- "forwex": {
-  "estado": "busqueda_pendiente",
-  "marca": "FORWEX HOMES IMMOBILIARIA"
- },
  "francesc roca argimon": {
   "anuncios": 150,
   "estado": "vigilable",
@@ -4296,14 +3158,6 @@
   "version": 3,
   "web": "https://www.capolra.com/",
   "web_dada": "https://www.capolra.com"
- },
- "francisco amoros vives": {
-  "estado": "busqueda_pendiente",
-  "marca": "Francisco Amorós Vives"
- },
- "francisco javier segovia arias": {
-  "estado": "busqueda_pendiente",
-  "marca": "Francisco Javier Segovia Arias"
  },
  "francisco jose rojas aleix": {
   "estado": "web_ok",
@@ -4326,17 +3180,9 @@
   "version": 3,
   "web": "https://www.franklin.cat/"
  },
- "franklin consultores inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Franklin Consultores Inmobiliarios"
- },
  "franquesa": {
   "estado": "busqueda_pendiente",
   "marca": "Franquesa Finques"
- },
- "franyol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Franyol Asesores"
  },
  "fullstone": {
   "estado": "busqueda_pendiente",
@@ -4357,10 +3203,6 @@
   "version": 3,
   "web": "https://www.habitat3.cat/",
   "web_dada": "https://www.habitat3.cat"
- },
- "fuster assessorament": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fuster Assessorament I Gestió"
  },
  "futur habitat 2010": {
   "estado": "busqueda_pendiente",
@@ -4395,17 +3237,9 @@
   "web": "https://g70i.com/",
   "web_dada": "https://www.g70i.com"
  },
- "gaasgroup": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gaasgroup"
- },
  "gabinet cabre": {
   "estado": "busqueda_pendiente",
   "marca": "Gabinet Cabré"
- },
- "gabinet gorriz arias": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gabinet Gorriz-Arias"
  },
  "gabinet pratenc": {
   "estado": "web_ok",
@@ -4430,10 +3264,6 @@
   "version": 3,
   "web": "https://www.gabinetejorvi.com/"
  },
- "gabinete lesseps": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gabinete Lesseps SL"
- },
  "gabinete mitre": {
   "estado": "busqueda_pendiente",
   "marca": "Gabinete Mitre"
@@ -4450,14 +3280,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.gabinetefincas.com/"
- },
- "gabriela gonzalez andrade": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gabriela González Andrade"
- },
- "gaby": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gaby Real Estate Barcelona SL"
  },
  "gala": {
   "estado": "publica_en_portal",
@@ -4487,14 +3309,6 @@
   "version": 3,
   "web": "https://www.fincasgallardo.com/"
  },
- "gallardo habitat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gallardo Habitat SL"
- },
- "gallart": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gallart Real Estate"
- },
  "gandia inmobiliarios": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -4504,14 +3318,6 @@
   "url_alquiler": "https://www.fincasgandia.com/ca/lloguer-i-venda/",
   "version": 3,
   "web": "https://www.fincasgandia.com/"
- },
- "garcia associats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Garcia Assessors & Associats"
- },
- "garcia portusach consultores": {
-  "estado": "busqueda_pendiente",
-  "marca": "Garcia-Portusach Consultores"
  },
  "garcia ramon esther": {
   "estado": "web_ok",
@@ -4547,10 +3353,6 @@
   "version": 3,
   "web": "https://finquesgascon.cat/"
  },
- "gassi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gassi Assessors"
- },
  "gaudi": {
   "anuncios": 6,
   "estado": "vigilable",
@@ -4575,10 +3377,6 @@
   "web": "https://www.gbsestudio.com/",
   "web_dada": "https://gbsestudio.com/"
  },
- "gd brokers inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "GD Brokers Inmobiliarios"
- },
  "gdibo": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -4596,14 +3394,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Gea Comunicació I Serveis"
  },
- "gecoinsa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gecoinsa"
- },
- "geimsu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Geimsu Fincas"
- },
  "gem": {
   "estado": "web_ok",
   "marca": "Gem Assessors",
@@ -4617,22 +3407,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://gemassessors.com/"
- },
- "geminis capital": {
-  "estado": "busqueda_pendiente",
-  "marca": "Géminis Capital SLU"
- },
- "gemma bombardos villar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gemma Bombardós Villar"
- },
- "gemma estruch": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gemma Estruch (B&L Properties)"
- },
- "gencia": {
-  "estado": "busqueda_pendiente",
-  "marca": "L'@gència Gestió Immobiliaria"
  },
  "genstate": {
   "estado": "web_ok",
@@ -4663,10 +3437,6 @@
   "version": 3,
   "web": "https://www.gesbau.com/"
  },
- "gesbin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gesbin"
- },
  "gescym": {
   "anuncios": 5,
   "estado": "vigilable",
@@ -4676,10 +3446,6 @@
   "url_alquiler": "https://www.gescym.com/alquileres/",
   "version": 3,
   "web": "https://www.gescym.com/"
- },
- "gese": {
-  "estado": "busqueda_pendiente",
-  "marca": "GESE"
  },
  "gesercat": {
   "anuncios": 54,
@@ -4692,10 +3458,6 @@
   "version": 3,
   "web": "https://www.gesercat.net/",
   "web_dada": "https://gesercat.net/"
- },
- "gesfinsert": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gesfinsert SCP"
  },
  "gesgrama": {
   "estado": "web_ok",
@@ -4725,21 +3487,9 @@
   "version": 3,
   "web": "https://www.gesmar2000.com/"
  },
- "gesnova inmuebles": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gesnova Inmuebles"
- },
- "gesper asesoria empresa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gesper Asesoria De Empresa"
- },
  "gessin": {
   "estado": "busqueda_pendiente",
   "marca": "Gessin"
- },
- "gestbarna": {
-  "estado": "busqueda_pendiente",
-  "marca": "GESTBARNA"
  },
  "gesticasa": {
   "anuncios": 0,
@@ -4750,10 +3500,6 @@
   "version": 3,
   "web": "https://gesticasa.es/"
  },
- "gestihome": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestihome"
- },
  "gestin": {
   "anuncios": 10,
   "estado": "vigilable",
@@ -4763,10 +3509,6 @@
   "version": 3,
   "web": "https://gestin3.com/"
  },
- "gesting": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Bcn Gesting SCP"
- },
  "gestio immobiliaria": {
   "estado": "busqueda_pendiente",
   "marca": "S B Gestió Immobiliària"
@@ -4775,29 +3517,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Inversiones y Gestiones Diagonal"
  },
- "gestions": {
-  "estado": "busqueda_pendiente",
-  "marca": "I C L Gestions"
- },
- "gestions immobiliaries rocamar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestions Immobiliaries Rocamar"
- },
  "gestocat": {
   "estado": "busqueda_pendiente",
   "marca": "Gestocat"
- },
- "gestoria": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestoría"
- },
- "gestoria albert garcia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestoria i Finques Albert García"
- },
- "gestoria amaya bravo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gestoria Amaya Bravo Fincas"
  },
  "gestors patrimoni": {
   "estado": "busqueda_pendiente",
@@ -4838,10 +3560,6 @@
   "web": "https://www.lucasfox.es",
   "web_dada": "https://www.lucasfox.es"
  },
- "gilma esplugues": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Gilma / Finques Esplugues"
- },
  "gilser": {
   "estado": "web_ok",
   "marca": "Fincas Gilser",
@@ -4855,18 +3573,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://fincasgilser.com/"
- },
- "gines": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ginés Fincas"
- },
- "ginkofincas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ginkofincas"
- },
- "ginxin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ginxin Real Home SL"
  },
  "gironella": {
   "anuncios": 0,
@@ -4913,10 +3619,6 @@
   "version": 3,
   "web": "https://www.globalinvestejd.com/"
  },
- "global habitat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Global Habitat"
- },
  "global rent": {
   "estado": "web_ok",
   "marca": "Global Rent",
@@ -4933,10 +3635,6 @@
  "gloria font": {
   "estado": "busqueda_pendiente",
   "marca": "Glòria Font"
- },
- "golden fenix": {
-  "estado": "busqueda_pendiente",
-  "marca": "Golden Fenix"
  },
  "golden gate": {
   "anuncios": 0,
@@ -4956,10 +3654,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.goldmark.es/"
- },
- "gomez 2911": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gómez y Real 2911"
  },
  "gomez ros": {
   "estado": "web_ok",
@@ -4985,10 +3679,6 @@
   "version": 3,
   "web": "https://www.goncegestio.es/"
  },
- "gonseni": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Gonseni SL"
- },
  "gonzalez": {
   "estado": "web_ok",
   "marca": "González Fincas",
@@ -5008,10 +3698,6 @@
   "version": 3,
   "web": "https://www.gonzalezmartinez.net/"
  },
- "gonzalo aguado tuduri": {
-  "estado": "busqueda_pendiente",
-  "marca": "Gonzalo Aguado Tuduri"
- },
  "gr advocats": {
   "estado": "web_ok",
   "marca": "GR Advocats",
@@ -5030,10 +3716,6 @@
   "url_alquiler": "https://finquesgracia.cat/alquiler/",
   "version": 3,
   "web": "https://finquesgracia.cat/"
- },
- "graells": {
-  "estado": "busqueda_pendiente",
-  "marca": "Graells Assessors"
  },
  "gralen": {
   "anuncios": 6,
@@ -5114,18 +3796,6 @@
   "version": 3,
   "web": "https://www.finquesgreen.com/"
  },
- "grocasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grocasa"
- },
- "grupassa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupassa"
- },
- "grupgb": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupgb"
- },
  "gruppiso": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -5138,26 +3808,6 @@
  "grups immobiliaris serra exclusives": {
   "estado": "busqueda_pendiente",
   "marca": "Grups Immobiliaris - Serra Exclusives"
- },
- "gti transacciones inmobiliarias": {
-  "estado": "busqueda_pendiente",
-  "marca": "GTI Gestión de Transacciones Inmobiliarias SL"
- },
- "guadix sector": {
-  "estado": "busqueda_pendiente",
-  "marca": "Guadix Sector Inmobiliario"
- },
- "guasch": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Guasch SL"
- },
- "guerin bulto": {
-  "estado": "busqueda_pendiente",
-  "marca": "Guerin Bulto SL"
- },
- "guillermo silva bernardo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Guillermo Silva Bernardo"
  },
  "guimar": {
   "estado": "web_ok",
@@ -5205,10 +3855,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Grup Habitacle"
  },
- "habitacle reformes integrals": {
-  "estado": "busqueda_pendiente",
-  "marca": "Habitacle immobiliària i reformes integrals SL"
- },
  "habitahogar": {
   "estado": "web_ok",
   "marca": "Habitahogar",
@@ -5251,10 +3897,6 @@
   "estado": "busqueda_pendiente",
   "marca": "J. Habitat MLS (Global Habitat)"
  },
- "habitat premium selection": {
-  "estado": "busqueda_pendiente",
-  "marca": "Habitat Premium Selection"
- },
  "habitat vital": {
   "estado": "web_ok",
   "marca": "Habitat Vital",
@@ -5291,10 +3933,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Hand & Seal"
  },
- "happycasa rooms flats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Happycasa Rooms & FLats SL"
- },
  "hauser": {
   "estado": "web_ok",
   "marca": "Hauser Invest",
@@ -5307,10 +3945,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.hauserinvest.com/"
- },
- "hector alcaniz andreu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hector Alcáñiz Andreu"
  },
  "hegava": {
   "estado": "web_ok",
@@ -5333,10 +3967,6 @@
   "version": 3,
   "web": "https://www.finqueshereu.com/"
  },
- "heritage": {
-  "estado": "busqueda_pendiente",
-  "marca": "Heritage Real Estate SL"
- },
  "hermes mathew": {
   "estado": "web_ok",
   "marca": "Hermes & Mathew",
@@ -5352,10 +3982,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.hermesmathew.com/"
- },
- "hersa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hersa Gestión SL"
  },
  "hest": {
   "anuncios": 1,
@@ -5375,10 +4001,6 @@
   "url_alquiler": "https://hillspropertiesbcn.com/alquilar/",
   "version": 3,
   "web": "https://hillspropertiesbcn.com/"
- },
- "hinojosa asociados inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hinojosa y Asociados Asesores Inmobiliarios SL"
  },
  "hiperfincas": {
   "estado": "web_ok",
@@ -5400,10 +4022,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Hipotecasolución SL"
  },
- "hogarea": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hogarea House BCN SL"
- },
  "hola": {
   "anuncios": 1,
   "estado": "vigilable",
@@ -5413,17 +4031,9 @@
   "version": 3,
   "web": "https://www.holacasa.net/"
  },
- "holbox": {
-  "estado": "busqueda_pendiente",
-  "marca": "Holbox Inversiones"
- },
  "holbox patrimonio": {
   "estado": "busqueda_pendiente",
   "marca": "Holbox, Inversiones & Patrimonio"
- },
- "hom": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hom Immobiliaria"
  },
  "home barcelona": {
   "estado": "web_ok",
@@ -5447,10 +4057,6 @@
   "version": 3,
   "web": "https://www.home4bcn.com/"
  },
- "homecity": {
-  "estado": "busqueda_pendiente",
-  "marca": "Homecity"
- },
  "homedes amat guifre": {
   "estado": "web_ok",
   "marca": "Homedes Amat , Guifre",
@@ -5468,10 +4074,6 @@
   "url_alquiler": "https://www.homim.es/inmuebles/alquiler/",
   "version": 3,
   "web": "https://www.homim.es/"
- },
- "homing": {
-  "estado": "busqueda_pendiente",
-  "marca": "Real Homing"
  },
  "homyou": {
   "estado": "web_ok",
@@ -5495,10 +4097,6 @@
   "web": "https://housecatinmo.es/",
   "web_dada": "https://www.housecatinmo.es"
  },
- "housenet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Housenet Real Estate"
- },
  "housfy": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -5521,10 +4119,6 @@
   "version": 3,
   "web": "https://www.housing-bcn.com/"
  },
- "housyspace consultores inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Housyspace Consultores Inmobiliarios SL"
- },
  "hs": {
   "estado": "web_ok",
   "marca": "HS Gestió Immobiliària",
@@ -5536,10 +4130,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://hsgestioimmobiliaria.com/"
- },
- "hugo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Hugo Barcelona"
  },
  "husky balcells": {
   "estado": "busqueda_pendiente",
@@ -5553,22 +4143,6 @@
   "url_alquiler": "https://www.iadespana.es/anuncios/alquiler",
   "version": 3,
   "web": "https://www.iadespana.es/"
- },
- "iag": {
-  "estado": "busqueda_pendiente",
-  "marca": "IAG"
- },
- "ib gestions immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ib Grup Serveis I Gestions Immobiliaris"
- },
- "ibercasa propietats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ibercasa Propietats SLU"
- },
- "ibercau": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ibercau"
  },
  "iberhogar": {
   "estado": "web_ok",
@@ -5613,22 +4187,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://idrimer.com/"
- },
- "igloobal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Igloobal"
- },
- "ignalia trading": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ignalia Trading"
- },
- "ignasi borrell roca": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ignasi Borrell Roca"
- },
- "igs inmo services": {
-  "estado": "busqueda_pendiente",
-  "marca": "IGS Inmo group Services"
  },
  "imisa immobiliaris 1975": {
   "anuncios": 6,
@@ -5733,10 +4291,6 @@
   "version": 3,
   "web": "https://www.immobiliarius.com/"
  },
- "immobles sace": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immobles Sace SL"
- },
  "immobufala": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -5758,10 +4312,6 @@
   "version": 3,
   "web": "https://immoclau.es/"
  },
- "immofacil": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immofacil"
- },
  "immogestio": {
   "estado": "busqueda_pendiente",
   "marca": "Bcn immogestió SCP"
@@ -5773,10 +4323,6 @@
  "immohae": {
   "estado": "busqueda_pendiente",
   "marca": "Immohae"
- },
- "immoig": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immoig"
  },
  "immollar": {
   "anuncios": 6,
@@ -5816,10 +4362,6 @@
   "version": 3,
   "web": "https://www.immopep.cat/"
  },
- "immoqualitas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immoqualitas Real Estate SLU"
- },
  "immospai": {
   "estado": "busqueda_pendiente",
   "marca": "Immospai"
@@ -5827,10 +4369,6 @@
  "immovial com": {
   "estado": "busqueda_pendiente",
   "marca": "Immovial.com"
- },
- "immoview": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immoview"
  },
  "imoom": {
   "estado": "web_ok",
@@ -5846,18 +4384,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Important House"
  },
- "ims": {
-  "estado": "busqueda_pendiente",
-  "marca": "IMS Real Estate"
- },
- "imsa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Imsa"
- },
- "inarco": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inarco"
- },
  "indurain": {
   "estado": "busqueda_pendiente",
   "marca": "Fincas Indurain"
@@ -5872,31 +4398,11 @@
   "version": 3,
   "web": "https://www.ingenii.es/"
  },
- "inglo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inglo"
- },
- "iniciativas guscar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Iniciativas Guscar SL"
- },
- "iniciativas segre": {
-  "estado": "busqueda_pendiente",
-  "marca": "Iniciativas Segre SL"
- },
  "iniciatives immobiliaries": {
   "estado": "web_ok",
   "marca": "Iniciatives Immobiliàries",
   "web": "https://www.grupiniciatives.com",
   "web_dada": "https://www.grupiniciatives.com"
- },
- "inin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inin"
- },
- "inmarba": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmarba"
  },
  "inmo": {
   "estado": "web_ok",
@@ -5911,10 +4417,6 @@
   "version": 3,
   "web": "https://www.inmogestion.cat/"
  },
- "inmo lepanto": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmo Lepanto SL"
- },
  "inmo olaya": {
   "anuncios": 16,
   "estado": "vigilable",
@@ -5924,10 +4426,6 @@
   "url_alquiler": "https://inmoolaya.com/propiedades-alquiler/",
   "version": 3,
   "web": "https://inmoolaya.com/"
- },
- "inmo timehouse": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmo Timehouse"
  },
  "inmobarna": {
   "anuncios": 2,
@@ -5975,25 +4473,9 @@
   "version": 3,
   "web": "https://www.jrinmobiliaria.es/"
  },
- "inmobiliarios gaudi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Servicios Inmobiliarios Gaudi"
- },
  "inmobiliarios invertix": {
   "estado": "busqueda_pendiente",
   "marca": "Asesores Inmobiliarios Invertix"
- },
- "inmoderna gsi": {
-  "estado": "busqueda_pendiente",
-  "marca": "InModerna GSI"
- },
- "inmodespi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmodespí"
- },
- "inmodreams": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmodreams"
  },
  "inmodux": {
   "estado": "busqueda_pendiente",
@@ -6033,22 +4515,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.inmogracia.com/"
- },
- "inmohabitatge": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmohabitatge Barcelona"
- },
- "inmolobby international realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmolobby (International Realty)"
- },
- "inmomar baix llobregat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmomar del Baix Llobregat SL"
- },
- "inmomarto": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmomarto Gestió Immobiliària"
  },
  "inmoplus": {
   "estado": "web_ok",
@@ -6102,10 +4568,6 @@
   "version": 3,
   "web": "https://www.inmosolutions.es/"
  },
- "inmostop": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmostop"
- },
  "inmotarget": {
   "estado": "web_ok",
   "marca": "Inmotarget, S.L",
@@ -6137,10 +4599,6 @@
  "inmuebles estructuras": {
   "estado": "busqueda_pendiente",
   "marca": "Inmuebles y Estructuras SL"
- },
- "inmuebles industriales en renta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmuebles Industriales En Renta"
  },
  "inmuebles interiorismo": {
   "anuncios": 21,
@@ -6200,10 +4658,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Intar SA"
  },
- "integral": {
-  "estado": "busqueda_pendiente",
-  "marca": "M-integral"
- },
  "integrales": {
   "estado": "busqueda_pendiente",
   "marca": "Gestión Inmobiliaria Y Servicios Integrales"
@@ -6240,22 +4694,6 @@
   "version": 3,
   "web": "https://www.interfinques.es/"
  },
- "interpiso ip": {
-  "estado": "busqueda_pendiente",
-  "marca": "Interpiso Ip"
- },
- "invercan": {
-  "estado": "busqueda_pendiente",
-  "marca": "Invercan"
- },
- "invermix invesment": {
-  "estado": "busqueda_pendiente",
-  "marca": "Invermix Real Estate Invesment"
- },
- "invermix investment": {
-  "estado": "busqueda_pendiente",
-  "marca": "Invermix Real Estate Investment"
- },
  "inverpisos com": {
   "estado": "busqueda_pendiente",
   "marca": "Inverpisos.com"
@@ -6263,10 +4701,6 @@
  "inverprime patrimonios": {
   "estado": "busqueda_pendiente",
   "marca": "Inverprime Gestion Patrimonios S L"
- },
- "inversiones bcn": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inversiones BCN"
  },
  "inversions gelber": {
   "estado": "web_ok",
@@ -6279,14 +4713,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://inversionsgelber.com/"
- },
- "inversions montig": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inversions Montig SL"
- },
- "invervi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Invervi Fincas"
  },
  "invest real estate": {
   "estado": "web_ok",
@@ -6310,22 +4736,6 @@
   "version": 3,
   "web": "https://investarealestate.es/"
  },
- "investment 2021": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bcn Investment 2021 SLU"
- },
- "investments": {
-  "estado": "busqueda_pendiente",
-  "marca": "Real Estate Investments Properties SLU"
- },
- "investpunt": {
-  "estado": "busqueda_pendiente",
-  "marca": "Investpunt"
- },
- "isabel onandia alsius": {
-  "estado": "busqueda_pendiente",
-  "marca": "Isabel Onandia Alsius"
- },
  "isferica": {
   "estado": "web_ok",
   "marca": "Isferica",
@@ -6336,49 +4746,13 @@
   "version": 3,
   "web": "https://isferica.com/"
  },
- "istamer": {
-  "estado": "busqueda_pendiente",
-  "marca": "Istamer"
- },
- "iter": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupo Iter"
- },
- "itu": {
-  "estado": "busqueda_pendiente",
-  "marca": "A.f Itú Inmobiliaria"
- },
  "ivan": {
   "estado": "busqueda_pendiente",
   "marca": "Ivan Finques"
  },
- "jaguer": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jaguer"
- },
  "jaime jose garcia borobia": {
   "estado": "busqueda_pendiente",
   "marca": "Jaime José García Borobia"
- },
- "jalamadu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jalamadu"
- },
- "jam business": {
-  "estado": "busqueda_pendiente",
-  "marca": "JAM Real Estate Business SL"
- },
- "jardin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Jardin SL"
- },
- "jaume baro queralt": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jaume Baró Queralt"
- },
- "javier ruiz arguisuelas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Javier Ruiz Arguisuelas"
  },
  "jilong": {
   "anuncios": 0,
@@ -6413,10 +4787,6 @@
   "web": "https://www.kecondal.com",
   "web_dada": "https://www.kecondal.com"
  },
- "joan marba barbeta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Joan Marbà Barbeta"
- },
  "joaquim coller algora": {
   "estado": "busqueda_pendiente",
   "marca": "Joaquim Coller Algora"
@@ -6424,18 +4794,6 @@
  "joaquim roses": {
   "estado": "busqueda_pendiente",
   "marca": "Joaquim M Roses"
- },
- "jones lang lasalle espana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jones Lang Lasalle España SL"
- },
- "jordi bernabe espasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jordi Bernabé Espasa"
- },
- "jordi bosch mallol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jordi Bosch Mallol"
  },
  "jordi castella aribau": {
   "estado": "busqueda_pendiente",
@@ -6474,10 +4832,6 @@
   "web": "https://goldensquare.es/",
   "web_dada": "https://goldensquare.es/"
  },
- "jose abadal bordas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jose De Abadal Bordas"
- },
  "jose ma aguila bonfill": {
   "estado": "web_ok",
   "marca": "José Mª Aguilà Bonfill",
@@ -6505,14 +4859,6 @@
  "jose maria brau riera": {
   "estado": "busqueda_pendiente",
   "marca": "José Maria Brau Riera"
- },
- "jose navarro bustos": {
-  "estado": "busqueda_pendiente",
-  "marca": "José Navarro Bustos"
- },
- "jose ramon gomez ballester": {
-  "estado": "busqueda_pendiente",
-  "marca": "Jose Ramon Gómez Ballester"
  },
  "jose toyos buigues": {
   "estado": "busqueda_pendiente",
@@ -6560,18 +4906,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://jualeuno.com/"
- },
- "juan aler vizcaino": {
-  "estado": "busqueda_pendiente",
-  "marca": "Juan Aler Vizcaino"
- },
- "juan manuel fuentes almodovar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Juan Manuel Fuentes Almodovar"
- },
- "juan maria cases bofill": {
-  "estado": "busqueda_pendiente",
-  "marca": "Juan Maria Cases Bofill"
  },
  "juansoler assessoria": {
   "estado": "busqueda_pendiente",
@@ -6637,22 +4971,6 @@
   "version": 3,
   "web": "https://www.kaimahome.com/es/"
  },
- "karim abdelmoneim gracia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Karim Abdelmoneim De Gracia"
- },
- "kc agent inmobiliari stat": {
-  "estado": "busqueda_pendiente",
-  "marca": "KC Agent Inmobiliari Real Stat"
- },
- "kifa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Kifa Real Estate SL"
- },
- "km2": {
-  "estado": "busqueda_pendiente",
-  "marca": "KM2"
- },
  "komelsat": {
   "estado": "busqueda_pendiente",
   "marca": "Komelsat"
@@ -6667,10 +4985,6 @@
   "version": 3,
   "web": "https://kronospsi.es/"
  },
- "krowmac": {
-  "estado": "busqueda_pendiente",
-  "marca": "Krowmac"
- },
  "laborde marcet": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -6679,10 +4993,6 @@
   "url_alquiler": "https://labordemarcet.com/invertir/",
   "version": 3,
   "web": "https://labordemarcet.com/"
- },
- "laciana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Laciana"
  },
  "lae": {
   "anuncios": 0,
@@ -6707,14 +5017,6 @@
   "version": 3,
   "web": "https://www.lago-assessors.com/",
   "web_dada": "https://www.lago-assessors.com"
- },
- "lagom": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lagom Group"
- },
- "lakay": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lakay"
  },
  "land realty services": {
   "estado": "busqueda_pendiente",
@@ -6807,10 +5109,6 @@
   "version": 3,
   "web": "https://finquesleant.com/"
  },
- "legal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Legal Grup"
- },
  "lemi": {
   "estado": "web_ok",
   "marca": "Finques Lemi",
@@ -6841,10 +5139,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Letsgocasa"
  },
- "levante": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Levante"
- },
  "lex 2000 divuit": {
   "estado": "web_ok",
   "marca": "Lex Group 2000 divuit SL",
@@ -6857,21 +5151,9 @@
   "version": 3,
   "web": "https://lexgroup.es/"
  },
- "lex 28": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lex 28"
- },
  "lex poblenou": {
   "estado": "busqueda_pendiente",
   "marca": "Lex Gestió Poblenou SLP"
- },
- "liberty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Liberty Group Barcelona SL"
- },
- "linden strauss nexa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Linden Strauss / Nexa Properties"
  },
  "lisa": {
   "estado": "web_ok",
@@ -6903,14 +5185,6 @@
   "web": "https://www.pisosbarcelonalallar.com",
   "web_dada": "https://www.pisosbarcelonalallar.com"
  },
- "llar immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Llar assessors immobiliaris"
- },
- "llar inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona Llar Asesores e Inmobiliarios SL"
- },
  "llar quatre": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -6928,10 +5202,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Llarblaz"
  },
- "llarexpert": {
-  "estado": "busqueda_pendiente",
-  "marca": "Llarexpert SL"
- },
  "llars": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -6940,18 +5210,6 @@
   "url_alquiler": "https://llarsbarcelona.es/ope/alquiler/",
   "version": 3,
   "web": "https://llarsbarcelona.es/"
- },
- "llars montgat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Llars Montgat"
- },
- "llave": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Llave de Barcelona"
- },
- "llave hogar": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Llave Del Hogar"
  },
  "llebrenc": {
   "estado": "busqueda_pendiente",
@@ -6987,10 +5245,6 @@
   "version": 3,
   "web": "https://www.alquilerseguro.es/ca-es/"
  },
- "llopart administracion 2020": {
-  "estado": "busqueda_pendiente",
-  "marca": "Llopart Administración 2020 SL"
- },
  "llopis": {
   "estado": "web_ok",
   "marca": "Fincas Llopis",
@@ -7011,10 +5265,6 @@
   "version": 0,
   "web": "http://www.unllocperviure.cat/",
   "web_dada": "http://www.unllocperviure.cat/"
- },
- "llull": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Llull"
  },
  "llull diagonal mar": {
   "estado": "busqueda_pendiente",
@@ -7038,10 +5288,6 @@
   "version": 3,
   "web": "https://www.fincaslluria.com/ca/inicio.cfm"
  },
- "lm laura martinez": {
-  "estado": "busqueda_pendiente",
-  "marca": "LM Laura Martinez"
- },
  "locabarcelona": {
   "anuncios": 18,
   "estado": "vigilable",
@@ -7051,29 +5297,13 @@
   "version": 3,
   "web": "https://www.locabarcelona.com/en/"
  },
- "lodginapartments": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lodginapartments"
- },
  "lodging apartments": {
   "estado": "busqueda_pendiente",
   "marca": "Lodging Apartments"
  },
- "lojo 2006": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lojo 2006"
- },
  "look find": {
   "estado": "busqueda_pendiente",
   "marca": "Look & Find"
- },
- "lopez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques López"
- },
- "loquare": {
-  "estado": "busqueda_pendiente",
-  "marca": "Loquare SL"
  },
  "lr advocats": {
   "estado": "web_ok",
@@ -7127,17 +5357,9 @@
   "version": 3,
   "web": "https://www.lugoproperty.com/"
  },
- "luis bosch enrich": {
-  "estado": "busqueda_pendiente",
-  "marca": "Luís Bosch Enrich"
- },
  "lum inmobiliarios": {
   "estado": "busqueda_pendiente",
   "marca": "Lum Servicios Inmobiliarios SL"
- },
- "lumagest actius immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Lumagest Actius Immobiliaris"
  },
  "luminosa investments business": {
   "estado": "busqueda_pendiente",
@@ -7154,10 +5376,6 @@
   "web": "https://www.luxline.es/",
   "web_dada": "https://www.luxline.es/"
  },
- "luxury": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bcn Luxury"
- },
  "luxury co": {
   "estado": "busqueda_pendiente",
   "marca": "Luxury & Co"
@@ -7172,10 +5390,6 @@
   "version": 3,
   "web": "https://www.fontrealestate.es/es/",
   "web_dada": "https://www.fontrealestate.com"
- },
- "lynx consultors": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona Lynx Consultors"
  },
  "maba": {
   "estado": "busqueda_pendiente",
@@ -7198,14 +5412,6 @@
  "maf inmuebles": {
   "estado": "busqueda_pendiente",
   "marca": "Maf Inmuebles"
- },
- "mafisa patrimonial": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mafisa Gestion Patrimonial"
- },
- "magarfinc": {
-  "estado": "busqueda_pendiente",
-  "marca": "Magarfinc"
  },
  "magna urbis": {
   "estado": "web_ok",
@@ -7234,29 +5440,9 @@
   "web": "https://www.micasa.com/",
   "web_dada": "https://www.micasa.com"
  },
- "mallola": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas La Mallola"
- },
- "mancini roig": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mancini Roig Properties"
- },
  "mandri56": {
   "estado": "busqueda_pendiente",
   "marca": "Inmobiliaria Mandri56 BCN"
- },
- "manel alonso": {
-  "estado": "busqueda_pendiente",
-  "marca": "Manel Alonso"
- },
- "manuel amaya bravo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Manuel Amaya Bravo"
- },
- "mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Bcn Mar SL"
  },
  "mar carisa": {
   "estado": "busqueda_pendiente",
@@ -7283,22 +5469,6 @@
  "marcelo fabian martinez barreto": {
   "estado": "busqueda_pendiente",
   "marca": "Marcelo Fabián Martínez Barreto"
- },
- "marcelo gabriel aguero": {
-  "estado": "busqueda_pendiente",
-  "marca": "Marcelo Gabriel Aguero"
- },
- "march etika global building san jose": {
-  "estado": "busqueda_pendiente",
-  "marca": "March- Etika Global Building San José SL"
- },
- "marcia ambrosini": {
-  "estado": "busqueda_pendiente",
-  "marca": "Marcia Ambrosini"
- },
- "marcos amias lamana": {
-  "estado": "busqueda_pendiente",
-  "marca": "Marcos Amias Lamana"
  },
  "marcos iglesias": {
   "estado": "busqueda_pendiente",
@@ -7368,14 +5538,6 @@
   "version": 3,
   "web": "https://www.fincasmarpa.com/"
  },
- "marta arandes salvador": {
-  "estado": "busqueda_pendiente",
-  "marca": "Marta Arandes Salvador"
- },
- "marta arranz peralejo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Marta Arranz Peralejo"
- },
  "martbel": {
   "anuncios": 33,
   "estado": "vigilable",
@@ -7410,10 +5572,6 @@
   "web": "https://www.serviciosemprendedores.es",
   "web_dada": "https://www.serviciosemprendedores.es"
  },
- "martinez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Martinez"
- },
  "martinez rodriguez maribel": {
   "estado": "web_ok",
   "marca": "Martínez Rodríguez, Maribel",
@@ -7422,10 +5580,6 @@
   "version": 0,
   "web": "https://maribelmartinez.es",
   "web_dada": "https://maribelmartinez.es"
- },
- "martinez torrecillas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Martinez Torrecillas"
  },
  "marvic": {
   "estado": "web_ok",
@@ -7436,10 +5590,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.marvic-house.com/"
- },
- "mas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mas"
  },
  "mas metros": {
   "estado": "busqueda_pendiente",
@@ -7469,10 +5619,6 @@
   "version": 3,
   "web": "https://www.masiesemporda.cat/"
  },
- "massague": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Massagué"
- },
  "master iberica 2025": {
   "estado": "publica_en_portal",
   "marca": "Master Ibérica Immobiliaria 2025 SLU",
@@ -7482,25 +5628,9 @@
   "version": 3,
   "web": "https://masteriberica.cat/"
  },
- "master inmo": {
-  "estado": "busqueda_pendiente",
-  "marca": "M.g.i. - Master Gestión Inmo."
- },
- "mata asociados": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mata y Asociados"
- },
  "matas amat fernandez inmuebles": {
   "estado": "busqueda_pendiente",
   "marca": "Matas Amat Fernandez Inmuebles"
- },
- "matchome": {
-  "estado": "busqueda_pendiente",
-  "marca": "MATCHOME"
- },
- "matilde arisa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Matilde Arisa SL"
  },
  "mauri": {
   "anuncios": 5,
@@ -7583,10 +5713,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Mayte Estrada"
  },
- "mconsultoria peritos 2023": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mconsultoria peritos 2023 SL"
- },
  "md promoven": {
   "estado": "web_ok",
   "marca": "Md Promoven",
@@ -7601,14 +5727,6 @@
   "version": 3,
   "web": "https://www.mdpromoven.com/"
  },
- "medilloguem": {
-  "estado": "busqueda_pendiente",
-  "marca": "Medilloguem"
- },
- "megafincas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupo Megafincas"
- },
  "megapolisgroup": {
   "anuncios": 10,
   "estado": "vigilable",
@@ -7618,18 +5736,6 @@
   "url_alquiler": "https://www.megapolisgroup.es/inmobiliaria",
   "version": 3,
   "web": "https://www.megapolisgroup.es/"
- },
- "meira administraciones inmobiliarias": {
-  "estado": "busqueda_pendiente",
-  "marca": "Meira Administraciones Inmobiliarias"
- },
- "meirva": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Meirva"
- },
- "melixor mer": {
-  "estado": "busqueda_pendiente",
-  "marca": "Melixor Mer SL"
  },
  "mercat inmobiliari catala": {
   "estado": "web_ok",
@@ -7641,10 +5747,6 @@
   "version": 3,
   "web": "https://www.mercatimmobiliari.com/",
   "web_dada": "https://www.mercatimmobiliari.com"
- },
- "mercedes bellido ojeda": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mercedes Bellido Ojeda"
  },
  "merono roca": {
   "estado": "web_ok",
@@ -7665,10 +5767,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Merysa Fincas"
  },
- "meta motor": {
-  "estado": "busqueda_pendiente",
-  "marca": "Meta Motor"
- },
  "metre quadrat immobles": {
   "anuncios": 1,
   "estado": "vigilable",
@@ -7686,18 +5784,6 @@
   "url_alquiler": "https://www.metresquadrats.com/ca/lloguer.html",
   "version": 3,
   "web": "https://www.metresquadrats.com/ca"
- },
- "metropolis suelo urbano": {
-  "estado": "busqueda_pendiente",
-  "marca": "Metrópolis suelo urbano SL"
- },
- "metros mediterraneos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Metros 2 Mediterraneos"
- },
- "meva llar": {
-  "estado": "busqueda_pendiente",
-  "marca": "La meva Llar"
  },
  "mg": {
   "anuncios": 1,
@@ -7741,14 +5827,6 @@
   "version": 3,
   "web": "https://www.micasa.es/"
  },
- "miguel bautista rabadan": {
-  "estado": "busqueda_pendiente",
-  "marca": "Miguel Bautista Rabadán"
- },
- "mila": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Milà"
- },
  "milans": {
   "estado": "busqueda_pendiente",
   "marca": "Milans"
@@ -7787,10 +5865,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.fincasmirafer.com/"
- },
- "miraflores": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Miraflores"
  },
  "miranda": {
   "estado": "web_ok",
@@ -7860,10 +5934,6 @@
   "web": "https://www.momentumasesoria.com/",
   "web_dada": "https://www.momentumasesoria.com"
  },
- "momentum realtor": {
-  "estado": "busqueda_pendiente",
-  "marca": "Momentum Realtor"
- },
  "monapart": {
   "anuncios": 33,
   "estado": "vigilable",
@@ -7875,10 +5945,6 @@
   "version": 3,
   "web": "https://www.monapart.com/",
   "web_dada": "https://www.monapart.com"
- },
- "moncasa futur": {
-  "estado": "busqueda_pendiente",
-  "marca": "Moncasa Futur SL"
  },
  "monika rusch": {
   "anuncios": 4,
@@ -7896,10 +5962,6 @@
  "montaber": {
   "estado": "busqueda_pendiente",
   "marca": "Montaber Bcn"
- },
- "montcada consultoria legal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Montcada Consultoria Legal"
  },
  "monterol": {
   "estado": "web_ok",
@@ -7924,10 +5986,6 @@
   "url_alquiler": "https://www.finquesmontserrat.com/ca/lloguer",
   "version": 3,
   "web": "https://www.finquesmontserrat.com/"
- },
- "montserrat barbera gregori": {
-  "estado": "busqueda_pendiente",
-  "marca": "Montserrat Barberà Gregori"
  },
  "monturiol immobiliaris": {
   "anuncios": 0,
@@ -7970,10 +6028,6 @@
   "web": "https://www.avenir-bcn.com",
   "web_dada": "https://www.avenir-bcn.com"
  },
- "morera": {
-  "estado": "busqueda_pendiente",
-  "marca": "Casa Morera SCP"
- },
  "mosella": {
   "estado": "busqueda_pendiente",
   "marca": "Mosella immobiliària"
@@ -7981,22 +6035,6 @@
  "mr assessoria": {
   "estado": "busqueda_pendiente",
   "marca": "MR Assessoria"
- },
- "mr immobles": {
-  "estado": "busqueda_pendiente",
-  "marca": "MR Immobles"
- },
- "mrd inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "MRD Servicios Inmobiliarios"
- },
- "mro investments": {
-  "estado": "busqueda_pendiente",
-  "marca": "MRO Properties & Investments"
- },
- "mudarra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Mudarra"
  },
  "multifinques": {
   "estado": "web_ok",
@@ -8035,10 +6073,6 @@
   "version": 3,
   "web": "https://www.finquesmur.com/"
  },
- "mure morada": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mure · Morada"
- },
  "my": {
   "estado": "busqueda_pendiente",
   "marca": "My House Barcelona"
@@ -8058,14 +6092,6 @@
   "version": 3,
   "web": "https://www.myspotbarcelona.es/es-es"
  },
- "mylife": {
-  "estado": "busqueda_pendiente",
-  "marca": "Mylife Real Estate"
- },
- "nacional hogar inmobiliarias": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nacional Hogar Inmobiliarias"
- },
  "nadal": {
   "estado": "web_ok",
   "marca": "Nadal",
@@ -8081,25 +6107,9 @@
   "web": "https://www.inmobaix.com/",
   "web_dada": "https://www.fincasnadal.com"
  },
- "nadal amoros ventosa administradors associats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nadal-Amoros-Ventosa, Administradors Associats"
- },
- "nagaki": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nagaki"
- },
  "nani lopez": {
   "estado": "busqueda_pendiente",
   "marca": "Nani López"
- },
- "napols": {
-  "estado": "busqueda_pendiente",
-  "marca": "Immobiliaria Napols"
- },
- "naranjo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Naranjo"
  },
  "nashira living": {
   "estado": "web_ok",
@@ -8111,10 +6121,6 @@
   "version": 3,
   "web": "https://nashiraliving.com/"
  },
- "natrin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Natrin"
- },
  "navarrete": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -8123,30 +6129,6 @@
   "url_alquiler": "https://www.finquesnavarrete.com/es/alquiler",
   "version": 3,
   "web": "https://www.finquesnavarrete.com/"
- },
- "navasturre": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Navasturre"
- },
- "navesland": {
-  "estado": "busqueda_pendiente",
-  "marca": "Navesland"
- },
- "navigo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grup Navigo"
- },
- "nci": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nci"
- },
- "nediam nori vargas arteaga": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nediam Nori Vargas Arteaga"
- },
- "nestseekers": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nestseekers"
  },
  "neus alberti bardera": {
   "estado": "busqueda_pendiente",
@@ -8163,10 +6145,6 @@
   "web": "https://neutralbrokers.com/",
   "web_dada": "https://www.neutralbrokers.com"
  },
- "new habitat vital": {
-  "estado": "busqueda_pendiente",
-  "marca": "New 3 Habitat Vital"
- },
  "new place": {
   "estado": "web_ok",
   "marca": "New Place Gestió Immobiliària",
@@ -8176,10 +6154,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.newplace.es/"
- },
- "nexitum personal shopper": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nexitum personal shopper inmobiliario"
  },
  "nib": {
   "estado": "web_ok",
@@ -8201,14 +6175,6 @@
   "version": 3,
   "web": "https://www.nicehousebyabagyan.com/"
  },
- "nieto gestoria": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nieto Gestoría Fincas"
- },
- "nieva": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Nieva SLP"
- },
  "nitia": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -8218,14 +6184,6 @@
   "url_alquiler": "https://nitia.es/alquiler/",
   "version": 3,
   "web": "https://nitia.es/"
- },
- "niu cat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Niu.Cat"
- },
- "nm solutions": {
-  "estado": "busqueda_pendiente",
-  "marca": "NM Real Estate Solutions SL"
  },
  "nobol": {
   "estado": "publica_en_portal",
@@ -8250,10 +6208,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Nou Estil Espai SL"
  },
- "nou vall": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nou Vall Finques"
- },
  "noucasa": {
   "estado": "web_ok",
   "marca": "Noucasa",
@@ -8263,10 +6217,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.noucasa.com/"
- },
- "nova": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Nova"
  },
  "nova habitat": {
   "anuncios": 0,
@@ -8288,18 +6238,6 @@
   "version": 3,
   "web": "https://www.nova-llar.es/"
  },
- "nova urbe immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nova Urbe serveis immobiliaris SL"
- },
- "novacasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Novacasa"
- },
- "novahaus": {
-  "estado": "busqueda_pendiente",
-  "marca": "NOVAHAUS"
- },
  "nuevacasa": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -8308,10 +6246,6 @@
   "url_alquiler": "https://nuevacasa.net/categoria-de-propiedad/alquiler/",
   "version": 3,
   "web": "https://nuevacasa.net/"
- },
- "nuevacasa bon pastor": {
-  "estado": "busqueda_pendiente",
-  "marca": "Nuevacasa Bon Pastor"
  },
  "nunez": {
   "estado": "web_ok",
@@ -8325,10 +6259,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.fincasnunez.com/"
- },
- "obis": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Obis"
  },
  "obn": {
   "estado": "web_ok",
@@ -8350,10 +6280,6 @@
   "version": 3,
   "web": "https://www.ocasioncasa.com/"
  },
- "ocean beauty studio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ocean Beauty Studio SL"
- },
  "ocresian partners": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -8364,10 +6290,6 @@
   "version": 3,
   "web": "https://serviotulio.com/",
   "web_dada": "https://www.serviotulio.com"
- },
- "oda": {
-  "estado": "busqueda_pendiente",
-  "marca": "Oda SLU"
  },
  "oficasa": {
   "estado": "web_ok",
@@ -8399,14 +6321,6 @@
   "url_alquiler": "https://www.oirealestate.net/alquiler/viviendas",
   "version": 3,
   "web": "https://www.oirealestate.net/"
- },
- "oi realtor": {
-  "estado": "busqueda_pendiente",
-  "marca": "Oi Realtor"
- },
- "old town apartment": {
-  "estado": "busqueda_pendiente",
-  "marca": "Old Town Apartment SL"
  },
  "olivia apartamentos": {
   "estado": "busqueda_pendiente",
@@ -8448,10 +6362,6 @@
   "version": 3,
   "web": "https://ollersenar.com/"
  },
- "olvacan": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmobiliaria Olvacan SL"
- },
  "on viure": {
   "estado": "publica_en_portal",
   "marca": "On viure",
@@ -8461,29 +6371,9 @@
   "version": 3,
   "web": "https://on-viure.com/"
  },
- "one": {
-  "estado": "busqueda_pendiente",
-  "marca": "One House"
- },
- "one maresme": {
-  "estado": "busqueda_pendiente",
-  "marca": "One Homes BCN & Maresme SL"
- },
- "one sant cugat": {
-  "estado": "busqueda_pendiente",
-  "marca": "One Sant Cugat"
- },
- "onlinefinques": {
-  "estado": "busqueda_pendiente",
-  "marca": "Onlinefinques"
- },
  "open": {
   "estado": "busqueda_pendiente",
   "marca": "Open House Barcelona"
- },
- "oportunidades bancos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Oportunidades de Bancos"
  },
  "optimum": {
   "anuncios": 29,
@@ -8509,10 +6399,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Orri"
  },
- "orsol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Orsol Finques"
- },
  "orteu": {
   "estado": "web_ok",
   "marca": "Fincas Orteu",
@@ -8522,10 +6408,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://fincasorteu.com/"
- },
- "orti associats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Orti Associats"
  },
  "ortuno": {
   "estado": "web_ok",
@@ -8540,10 +6422,6 @@
   "version": 3,
   "web": "https://www.asesoresortuno.net/"
  },
- "otesa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Otesa Gestión Inmobiliaria"
- },
  "palau": {
   "anuncios": 16,
   "estado": "vigilable",
@@ -8552,18 +6430,6 @@
   "url_alquiler": "https://www.finquespalau.com/pisos-en-alquiler-24-2.html",
   "version": 3,
   "web": "https://www.finquespalau.com/"
- },
- "palenra activos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Palenra Activos SL"
- },
- "palet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Palet Fincas"
- },
- "pallares administracio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pallarés administració de finques SLP"
  },
  "palleja": {
   "estado": "web_ok",
@@ -8605,21 +6471,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Park Inv Finques Elias"
  },
- "parkrose property advisors": {
-  "estado": "busqueda_pendiente",
-  "marca": "Parkrose Property Advisors SL"
- },
  "part alta": {
   "estado": "busqueda_pendiente",
   "marca": "Finques Part Alta"
- },
- "partal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Partal"
- },
- "particoolarea": {
-  "estado": "busqueda_pendiente",
-  "marca": "PARTICOOLAREA"
  },
  "patrimon": {
   "estado": "web_ok",
@@ -8647,33 +6501,9 @@
   "version": 3,
   "web": "https://patrimoniabrokers.com/"
  },
- "paula aharonian": {
-  "estado": "busqueda_pendiente",
-  "marca": "Paula Aharonian Barcelona Real Estate"
- },
- "paz malet bellido": {
-  "estado": "busqueda_pendiente",
-  "marca": "Paz Malet Bellido"
- },
  "pedal": {
   "estado": "busqueda_pendiente",
   "marca": "Pedal"
- },
- "pedro bosch enrich": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pedro Bosch Enrich"
- },
- "pedro jose arnegas benedicto": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pedro Jose Arnegas Benedicto"
- },
- "pedro pablo atoche gomez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pedro Pablo Atoche Gómez"
- },
- "penedes": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Penedes"
  },
  "peraire": {
   "anuncios": 6,
@@ -8769,10 +6599,6 @@
   "version": 3,
   "web": "https://www.pimpamcapital.com/"
  },
- "pis": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pis 3"
- },
  "pis3": {
   "estado": "publica_en_portal",
   "marca": "PIS3",
@@ -8783,10 +6609,6 @@
   "web": "https://pistres.com",
   "web_dada": "https://www.pistres.com"
  },
- "pisazos com": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pisazos.com"
- },
  "piso forum": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -8796,10 +6618,6 @@
   "url_alquiler": "https://pisoforum.com/seguros-alquiler",
   "version": 3,
   "web": "https://pisoforum.com/"
- },
- "pisofacil": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Pisofácil"
  },
  "pisos": {
   "anuncios": 3,
@@ -8820,10 +6638,6 @@
   "version": 3,
   "web": "https://www.pisosbarbera.com/"
  },
- "pisos cc": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pisos.Cc"
- },
  "pisos ines": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -8832,10 +6646,6 @@
   "url_alquiler": "https://www.lospisosdeines.com/ads/alquiler/inmueble/",
   "version": 3,
   "web": "https://www.lospisosdeines.com/"
- },
- "pisos marina center": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pisos Marina Center SL"
  },
  "pisos mil": {
   "anuncios": 0,
@@ -8871,14 +6681,6 @@
   "version": 3,
   "web": "https://www.pisossantcugat.net/"
  },
- "pisosbarceloneta com": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pisosbarceloneta.com"
- },
- "pisvent": {
-  "estado": "busqueda_pendiente",
-  "marca": "Pisvent"
- },
  "piverd 2000": {
   "estado": "busqueda_pendiente",
   "marca": "Piverd 2000, Sl"
@@ -8904,14 +6706,6 @@
   "url_alquiler": "https://www.planethousebarcelona.es/es/alquiler",
   "version": 3,
   "web": "https://www.planethousebarcelona.es/"
- },
- "plaspla vilesca": {
-  "estado": "busqueda_pendiente",
-  "marca": "Plaspla Vilesca Inmobiliaria"
- },
- "plaza": {
-  "estado": "busqueda_pendiente",
-  "marca": "Plaza Gestión Inmobiliaria"
  },
  "plus": {
   "estado": "web_ok",
@@ -8958,18 +6752,6 @@
   "version": 0,
   "web": "https://www.merceponti.com",
   "web_dada": "https://www.merceponti.com"
- },
- "portal 38": {
-  "estado": "busqueda_pendiente",
-  "marca": "Portal.38"
- },
- "porto saler": {
-  "estado": "busqueda_pendiente",
-  "marca": "Porto Saler"
- },
- "pozo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Del Pozo"
  },
  "prat": {
   "anuncios": 0,
@@ -9019,14 +6801,6 @@
   "estado": "busqueda_pendiente",
   "marca": "La Principal"
  },
- "principal 1a": {
-  "estado": "busqueda_pendiente",
-  "marca": "Principal 1ª"
- },
- "principal patrimonial": {
-  "estado": "busqueda_pendiente",
-  "marca": "Principal Gestion Patrimonial SL"
- },
  "pris": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -9050,10 +6824,6 @@
  "procasa luxury": {
   "estado": "busqueda_pendiente",
   "marca": "Procasa Luxury Home"
- },
- "proconfort": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proconfort Gestio Immobiliaria"
  },
  "prodigia capital": {
   "estado": "busqueda_pendiente",
@@ -9088,22 +6858,6 @@
   "version": 3,
   "web": "https://www.projecthouseagents.com/"
  },
- "projecte guinardo 2007": {
-  "estado": "busqueda_pendiente",
-  "marca": "Projecte Guinardó 2007 SL"
- },
- "prokasa immobles": {
-  "estado": "busqueda_pendiente",
-  "marca": "Prokasa Immobles"
- },
- "proksa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proksa"
- },
- "promo ric": {
-  "estado": "busqueda_pendiente",
-  "marca": "Promo Ric Inversiones SLU"
- },
  "promocat": {
   "estado": "web_ok",
   "marca": "Promocat Immobiliària",
@@ -9117,17 +6871,9 @@
   "web": "https://promocat.es/",
   "web_dada": "https://www.promocat.es"
  },
- "promociones cristal xxi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Promociones Cristal Xxi"
- },
  "promociones inmobiliarias pison": {
   "estado": "busqueda_pendiente",
   "marca": "Fincas Y Promociones Inmobiliarias Pison"
- },
- "promociones jampel": {
-  "estado": "busqueda_pendiente",
-  "marca": "Promociones Jampel 4 SL"
  },
  "promoges": {
   "anuncios": 33,
@@ -9153,10 +6899,6 @@
   "url_alquiler": "https://www.barcelonaprop.com/alquiler",
   "version": 3,
   "web": "https://www.barcelonaprop.com/"
- },
- "propbytec": {
-  "estado": "busqueda_pendiente",
-  "marca": "Propbytec"
  },
  "proper fy": {
   "anuncios": 1,
@@ -9214,10 +6956,6 @@
   "web": "https://www.barcelonapi.com/",
   "web_dada": "https://www.barcelonapi.com"
  },
- "propertya": {
-  "estado": "busqueda_pendiente",
-  "marca": "Propertya"
- },
  "propi": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -9250,18 +6988,6 @@
   "version": 3,
   "web": "https://www.protahouse.com/"
  },
- "prover assessoria": {
-  "estado": "busqueda_pendiente",
-  "marca": "Prover, Assessoria I Gestió Immobiliària"
- },
- "proyecto clot": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proyecto Clot SL"
- },
- "proyecto hogar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proyecto Hogar"
- },
  "proyecto inmobiliarios personalizados": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -9270,18 +6996,6 @@
   "url_alquiler": "https://www.proyectocasa.es/es/alquiler-pisos/en-barcelona",
   "version": 3,
   "web": "https://www.proyectocasa.es/"
- },
- "proyectos inmobiliarios garmal": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proyectos Inmobiliarios Garmal SL"
- },
- "proyectos promolaro": {
-  "estado": "busqueda_pendiente",
-  "marca": "Proyectos Promolaro SL"
- },
- "prudencio gonzalez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Prudencio González Fincas SL"
  },
  "publifincas": {
   "estado": "web_ok",
@@ -9307,17 +7021,9 @@
   "version": 3,
   "web": "https://puntimmobiliari.es/"
  },
- "punt sagrada familia": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Casa Agency - Punt Sagrada Familia"
- },
  "punto pont treball": {
   "estado": "busqueda_pendiente",
   "marca": "Punto Pont del Treball, sl"
- },
- "putxet": {
-  "estado": "busqueda_pendiente",
-  "marca": "Putxet Inversiones"
  },
  "qgat": {
   "anuncios": 5,
@@ -9365,10 +7071,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Ramon Balsells Sagrera"
  },
- "ramon casanas aguado": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ramón Casañas Aguado"
- },
  "ramon gine inmobiliarios": {
   "estado": "busqueda_pendiente",
   "marca": "Ramón Giné Servicios Inmobiliarios"
@@ -9376,10 +7078,6 @@
  "rancel": {
   "estado": "busqueda_pendiente",
   "marca": "Rancel Consulting Barcelona SL"
- },
- "raul abad morron": {
-  "estado": "busqueda_pendiente",
-  "marca": "Raúl Abad Morrón"
  },
  "raul martinez alonso": {
   "estado": "publica_en_portal",
@@ -9425,10 +7123,6 @@
  "recursos": {
   "estado": "busqueda_pendiente",
   "marca": "Bcn Gestión De Recursos"
- },
- "red": {
-  "estado": "busqueda_pendiente",
-  "marca": "Red Casa"
  },
  "red piso": {
   "estado": "web_ok",
@@ -9482,10 +7176,6 @@
   "version": 3,
   "web": "https://www.finquesreina.com/"
  },
- "reivax sant andreu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Reivax Sant Andreu SL"
- },
  "rellano": {
   "estado": "web_ok",
   "marca": "El Rellano",
@@ -9495,10 +7185,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://rellano.net/"
- },
- "reloj": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Reloj"
  },
  "remax city": {
   "anuncios": 0,
@@ -9519,10 +7205,6 @@
   "version": 3,
   "web": "https://remaxjumbo.com/"
  },
- "remax prime": {
-  "estado": "busqueda_pendiente",
-  "marca": "Remax Prime"
- },
  "remodelia": {
   "estado": "busqueda_pendiente",
   "marca": "Remodelia SL"
@@ -9538,14 +7220,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://rendasantcugat.es/"
- },
- "rende 97": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rende 97"
- },
- "renova": {
-  "estado": "busqueda_pendiente",
-  "marca": "Renova-gestió Immobiliària"
  },
  "rent it": {
   "anuncios": 38,
@@ -9616,18 +7290,6 @@
   "version": 3,
   "web": "https://residaebarcelona.com/es/"
  },
- "restateads": {
-  "estado": "busqueda_pendiente",
-  "marca": "Restateads SL"
- },
- "retrocasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Retrocasa SCP"
- },
- "reunion agencias europea": {
-  "estado": "busqueda_pendiente",
-  "marca": "Reunión de Agencias Europea SL"
- },
  "revalore": {
   "estado": "web_ok",
   "marca": "Revalore",
@@ -9638,25 +7300,9 @@
   "version": 3,
   "web": "https://revalore.es/"
  },
- "ri mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ri & Mar SL"
- },
- "ribas zango": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ribas & Zango"
- },
  "ribera miracle": {
   "estado": "busqueda_pendiente",
   "marca": "Ribera Miracle Agency"
- },
- "ric catala": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ric Català SL"
- },
- "ricardo becerril mainer": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ricardo Becerril Mainer"
  },
  "ricardo nasarre bajo": {
   "estado": "web_ok",
@@ -9689,10 +7335,6 @@
   "version": 3,
   "web": "https://www.inmobiliariarices.com/"
  },
- "riera alta mar": {
-  "estado": "busqueda_pendiente",
-  "marca": "Riera Alta Mar SL"
- },
  "rife": {
   "estado": "web_ok",
   "marca": "Finques Rife",
@@ -9702,10 +7344,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.finquesrife.com/"
- },
- "rimaver": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rimaver"
  },
  "rius": {
   "estado": "web_ok",
@@ -9775,10 +7413,6 @@
   "web": "https://www.finques-romeo.com",
   "web_dada": "https://www.finques-romeo.com"
  },
- "ronda pisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ronda Pisos"
- },
  "roomie living": {
   "estado": "web_ok",
   "marca": "Roomie Living SL",
@@ -9791,10 +7425,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://roomieliving.com/"
- },
- "rooms": {
-  "estado": "busqueda_pendiente",
-  "marca": "Properties & Rooms Consulting Group SL"
  },
  "ropisa urban": {
   "estado": "busqueda_pendiente",
@@ -9816,17 +7446,9 @@
   "version": 3,
   "web": "https://finquesros.com/"
  },
- "rosa benguerel puig": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rosa Benguerel Puig"
- },
  "rosa bernis iranzo": {
   "estado": "busqueda_pendiente",
   "marca": "M. Rosa Bernis Iranzo"
- },
- "rosa patrimonis": {
-  "estado": "busqueda_pendiente",
-  "marca": "De La Rosa Patrimonis"
  },
  "rosatti": {
   "estado": "web_ok",
@@ -9841,29 +7463,9 @@
   "version": 3,
   "web": "https://rosattirealestate.es/"
  },
- "rosmel": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rosmel Immobiliaria"
- },
- "rosots immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rosots Serveis Immobiliaris"
- },
- "rosso": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rosso Inmobiliaria"
- },
- "rossotarrega": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rossotarrega"
- },
  "rovira ricard associats": {
   "estado": "busqueda_pendiente",
   "marca": "Rovira & Ricard associats SL"
- },
- "rtv capital proyectos inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Rtv Capital Consulting & Proyectos Inmobiliarios"
  },
  "rubio 1959": {
   "anuncios": 6,
@@ -9877,18 +7479,6 @@
  "ruby slippers": {
   "estado": "busqueda_pendiente",
   "marca": "Ruby Slippers Bcn SL"
- },
- "ruiz": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ruiz Fincas"
- },
- "ruiz march": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ruiz March Inmobiliaria"
- },
- "ruiz martinez inmollar 2008": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ruiz Martinez Inmollar 2008"
  },
  "rumbo norte": {
   "estado": "busqueda_pendiente",
@@ -9906,10 +7496,6 @@
   "version": 3,
   "web": "https://rusticcorner.com/"
  },
- "ruta win": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ruta Win"
- },
  "rve pisos 2005": {
   "estado": "busqueda_pendiente",
   "marca": "RVE Pisos 2005 SL"
@@ -9923,10 +7509,6 @@
   "version": 3,
   "web": "https://www.finquessafa.com/"
  },
- "safcom investments": {
-  "estado": "busqueda_pendiente",
-  "marca": "Safcom Investments SL"
- },
  "safti": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -9935,18 +7517,6 @@
   "url_alquiler": "https://www.safti.es/alquilar",
   "version": 3,
   "web": "https://www.safti.es/"
- },
- "sagarra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sagarra Assessors"
- },
- "sagrera": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Sagrera"
- },
- "salvat administracions associats": {
-  "estado": "busqueda_pendiente",
-  "marca": "Salvat Administracions Associats"
  },
  "samy": {
   "estado": "web_ok",
@@ -9973,10 +7543,6 @@
   "web": "https://www.fincas-sanandres.com/",
   "web_dada": "https://www.fincas-sanandres.com"
  },
- "san antonio": {
-  "estado": "busqueda_pendiente",
-  "marca": "San Antonio Consulting"
- },
  "san jorge": {
   "estado": "web_ok",
   "marca": "Finques San Jorge",
@@ -9986,10 +7552,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.sanjorgegrup.es/"
- },
- "san marti alquileres": {
-  "estado": "busqueda_pendiente",
-  "marca": "San Marti Alquileres Real Estate SL"
  },
  "sanchez": {
   "estado": "publica_en_portal",
@@ -10021,14 +7583,6 @@
  "sanpo": {
   "estado": "busqueda_pendiente",
   "marca": "Fincas Sanpo"
- },
- "sant cugat": {
-  "estado": "busqueda_pendiente",
-  "marca": "Home Sant Cugat"
- },
- "sant feliu": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Sant Feliu"
  },
  "sant just": {
   "anuncios": 0,
@@ -10066,14 +7620,6 @@
   "web": "https://www.finquessantaeulalia.com",
   "web_dada": "https://www.finquessantaeulalia.com"
  },
- "santiago ardid roestel": {
-  "estado": "busqueda_pendiente",
-  "marca": "Santiago Ardid Roestel"
- },
- "santiago douglas ferreira acosta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Santiago Douglas Ferreira Acosta"
- },
  "sants": {
   "anuncios": 4,
   "estado": "vigilable",
@@ -10082,22 +7628,6 @@
   "url_alquiler": "https://www.santsfinques.cat/alquiler/es/",
   "version": 3,
   "web": "https://www.santsfinques.cat/"
- },
- "sara andres barrios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sara Andrés Barrios"
- },
- "sara benjelali gonzalez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sara Benjelali González"
- },
- "sarbury": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sarbury SL"
- },
- "sargantana project": {
-  "estado": "busqueda_pendiente",
-  "marca": "Agència Immobiliaria Sargantana Project"
  },
  "sarria": {
   "estado": "busqueda_pendiente",
@@ -10114,14 +7644,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.sarriaproperties.com/"
- },
- "sasi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sasi"
- },
- "sasi esplugues": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sasi Esplugues"
  },
  "sastreria": {
   "estado": "busqueda_pendiente",
@@ -10149,10 +7671,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.savills.es/"
- },
- "sc project": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sc Project"
  },
  "sc state": {
   "estado": "publica_en_portal",
@@ -10203,14 +7721,6 @@
   "version": 3,
   "web": "https://www.segermar.es/"
  },
- "segesmon": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Segesmon"
- },
- "seimillo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Seimillo SL"
- },
  "select": {
   "estado": "web_ok",
   "marca": "BCN Select Properties",
@@ -10237,22 +7747,6 @@
  "sellares": {
   "estado": "busqueda_pendiente",
   "marca": "Sellares Assessors"
- },
- "seminari": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Seminari"
- },
- "sensat inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sensat Gestión y Servicios Inmobiliarios SL"
- },
- "sergio imanas blasco": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sergio Imañas Blasco"
- },
- "sergio perez blasco": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sergio Pérez Blasco"
  },
  "serinana luna": {
   "estado": "busqueda_pendiente",
@@ -10302,10 +7796,6 @@
   "version": 3,
   "web": "https://www.servihabitat.com/es/"
  },
- "sf": {
-  "estado": "busqueda_pendiente",
-  "marca": "SF Immobiliària"
- },
  "sf comercializacion activos": {
   "estado": "busqueda_pendiente",
   "marca": "Sf Comercialización De Activos"
@@ -10332,14 +7822,6 @@
   "version": 3,
   "web": "https://shbarcelona.com/es"
  },
- "shortcut": {
-  "estado": "busqueda_pendiente",
-  "marca": "Shortcut Consulting SL"
- },
- "siete estrellas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Siete Estrellas"
- },
  "siglo xxi": {
   "estado": "publica_en_portal",
   "marca": "Fincas Siglo Xxi",
@@ -10349,17 +7831,9 @@
   "version": 3,
   "web": "https://www.fincassigloxxi.es/"
  },
- "silman": {
-  "estado": "busqueda_pendiente",
-  "marca": "Silman"
- },
  "silva intermediacion": {
   "estado": "busqueda_pendiente",
   "marca": "Silva intermediación inmobiliaria"
- },
- "silvia arias ugalde": {
-  "estado": "busqueda_pendiente",
-  "marca": "Silvia Arias Ugalde"
  },
  "silvia bertran mulhacen": {
   "estado": "busqueda_pendiente",
@@ -10442,10 +7916,6 @@
   "version": 3,
   "web": "https://sofiareales.com/"
  },
- "soho management": {
-  "estado": "busqueda_pendiente",
-  "marca": "Soho Properties Management Barcelona SL"
- },
  "solarte": {
   "estado": "web_ok",
   "marca": "Solarte Real Estate SL",
@@ -10457,10 +7927,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://solarterealestate.es/"
- },
- "solbeck": {
-  "estado": "busqueda_pendiente",
-  "marca": "Solbeck Consulting SL"
  },
  "sole": {
   "anuncios": 4,
@@ -10521,10 +7987,6 @@
   "version": 3,
   "web": "https://solim.cat/"
  },
- "solpisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Solpisos"
- },
  "solucion santa eulalia": {
   "estado": "web_ok",
   "marca": "Solución Inmobiliaria Santa Eulalia SL",
@@ -10558,33 +8020,13 @@
   "version": 3,
   "web": "https://somoscasa.com/"
  },
- "sondrio": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sondrio SL"
- },
  "sotelo advocats": {
   "estado": "busqueda_pendiente",
   "marca": "Sotelo Advocats SL"
  },
- "sotheby international realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona Sotheby's International Realty"
- },
- "sovial 21": {
-  "estado": "busqueda_pendiente",
-  "marca": "Sovial 21 SL"
- },
  "spai": {
   "estado": "busqueda_pendiente",
   "marca": "Spai Inmobiliaria"
- },
- "spain costas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Spain Costas"
- },
- "star": {
-  "estado": "busqueda_pendiente",
-  "marca": "Star Real Estate SL"
  },
  "stasia": {
   "estado": "web_ok",
@@ -10598,14 +8040,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.stasiaestate.com/"
- },
- "state service": {
-  "estado": "busqueda_pendiente",
-  "marca": "Barcelona Properties & Real State service"
- },
- "stayhall": {
-  "estado": "busqueda_pendiente",
-  "marca": "Stayhall Inmobiliaria SL"
  },
  "stilo": {
   "estado": "web_ok",
@@ -10645,10 +8079,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Suitlife SL"
  },
- "super api": {
-  "estado": "busqueda_pendiente",
-  "marca": "Super Api"
- },
  "supervia": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -10667,10 +8097,6 @@
   "version": 3,
   "web": "https://www.sweethomebcn.es/"
  },
- "t2s premium": {
-  "estado": "busqueda_pendiente",
-  "marca": "T2S Premium"
- },
  "tabicpla": {
   "estado": "busqueda_pendiente",
   "marca": "Tabicpla sl"
@@ -10685,10 +8111,6 @@
   "version": 3,
   "web": "https://www.taktikproperties.com/"
  },
- "takumi": {
-  "estado": "busqueda_pendiente",
-  "marca": "Takumi"
- },
  "tare asset management": {
   "estado": "busqueda_pendiente",
   "marca": "Tare Asset Management SL"
@@ -10697,17 +8119,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Tarré Fincas"
  },
- "tasa locales": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tasa De Locales"
- },
  "tasadora independiente": {
   "estado": "busqueda_pendiente",
   "marca": "Tasadora Independiente sa"
- },
- "tasc": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tasc"
  },
  "taurus iberica": {
   "estado": "busqueda_pendiente",
@@ -10754,10 +8168,6 @@
   "version": 3,
   "web": "https://www.tecnocasa.es/"
  },
- "tecnotasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tecnotasa Group SL"
- },
  "teixidor": {
   "anuncios": 17,
   "estado": "vigilable",
@@ -10766,18 +8176,6 @@
   "url_alquiler": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm",
   "version": 3,
   "web": "https://www.finquesteixidor.com/"
- },
- "tejedor": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tejedor Finques"
- },
- "tek reformas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tek Home Inmobiliaria Y Reformas"
- },
- "telma jaramillo immobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Telma Jaramillo - Servicios Immobiliarios"
  },
  "tema": {
   "estado": "web_ok",
@@ -10788,14 +8186,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.fincastema.com/"
- },
- "temple": {
-  "estado": "busqueda_pendiente",
-  "marca": "Temple Fincas"
- },
- "temple consultors": {
-  "estado": "busqueda_pendiente",
-  "marca": "Temple Grup consultors SL"
  },
  "tempocasa": {
   "anuncios": 0,
@@ -10842,22 +8232,6 @@
   "version": 3,
   "web": "https://www.tevacasa.es/"
  },
- "tgm": {
-  "estado": "busqueda_pendiente",
-  "marca": "TGM Gestión inmobiliaria"
- },
- "th": {
-  "estado": "busqueda_pendiente",
-  "marca": "TH Invest"
- },
- "thais rocafull fajardo": {
-  "estado": "busqueda_pendiente",
-  "marca": "Thais Rocafull Fajardo"
- },
- "tienda pisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "La Tienda De Pisos"
- },
  "tierra apus": {
   "estado": "web_ok",
   "marca": "Tierra de Apus SL",
@@ -10867,10 +8241,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://tierradeapus.com/"
- },
- "tina li": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tina Li Inmobiliaria"
  },
  "tipim": {
   "estado": "web_ok",
@@ -10885,17 +8255,9 @@
   "version": 3,
   "web": "https://tipim.es/"
  },
- "tl flats": {
-  "estado": "busqueda_pendiente",
-  "marca": "TL Flats"
- },
  "tls": {
   "estado": "busqueda_pendiente",
   "marca": "TLS Grup"
- },
- "tnimkasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tnimkasa"
  },
  "tolher": {
   "estado": "web_ok",
@@ -10920,10 +8282,6 @@
   "version": 3,
   "web": "https://www.toll-wohnen.es/"
  },
- "tongariro": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tongariro Consulting"
- },
  "top": {
   "estado": "web_ok",
   "marca": "Top House Barcelona",
@@ -10933,10 +8291,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://tophousebarcelona.com/"
- },
- "top apartments": {
-  "estado": "busqueda_pendiente",
-  "marca": "Top Barcelona Apartments"
  },
  "top realty": {
   "estado": "web_ok",
@@ -10952,10 +8306,6 @@
   "version": 3,
   "web": "https://www.tophouse.es/"
  },
- "topbrokers io": {
-  "estado": "busqueda_pendiente",
-  "marca": "Topbrokers.io"
- },
  "torne": {
   "anuncios": 2,
   "estado": "vigilable",
@@ -10964,10 +8314,6 @@
   "url_alquiler": "https://www.finquestorne.com/alquiler",
   "version": 3,
   "web": "https://www.finquestorne.com/"
- },
- "torrent": {
-  "estado": "busqueda_pendiente",
-  "marca": "Torrent Finques"
  },
  "torres": {
   "estado": "web_ok",
@@ -10989,14 +8335,6 @@
   "version": 3,
   "web": "https://www.fincas-toscano.com/",
   "web_dada": "https://www.fincas-toscano.com"
- },
- "tot": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tot House Barcelona"
- },
- "tot cases": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tot Cases"
  },
  "tot habitat montcada": {
   "estado": "web_ok",
@@ -11026,10 +8364,6 @@
   "version": 3,
   "web": "https://toysanfinques.com/"
  },
- "trabaud": {
-  "estado": "busqueda_pendiente",
-  "marca": "Trabaud SL"
- },
  "tracte 2009": {
   "estado": "web_ok",
   "marca": "Tracte immobiliari 2009",
@@ -11055,10 +8389,6 @@
   "version": 3,
   "web": "https://www.fincastransfer.com/"
  },
- "travisa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Travisa"
- },
  "tres angle global business": {
   "estado": "busqueda_pendiente",
   "marca": "Tres Angle Real Estate Global Business"
@@ -11068,14 +8398,6 @@
   "marca": "C.B. Tres Consultores",
   "web": "https://www.cb3consultores.com",
   "web_dada": "https://www.cb3consultores.com"
- },
- "triade": {
-  "estado": "busqueda_pendiente",
-  "marca": "Triade"
- },
- "trial consulta": {
-  "estado": "busqueda_pendiente",
-  "marca": "Trial Consulta"
  },
  "trias": {
   "anuncios": 0,
@@ -11112,14 +8434,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Troba Llar Tres Torres"
  },
- "trobapis": {
-  "estado": "busqueda_pendiente",
-  "marca": "Trobapis Bcn"
- },
- "trovicasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Trovicasa SL"
- },
  "tsi 2020": {
   "estado": "web_ok",
   "marca": "TSI Grup Bcn 2020 SL",
@@ -11139,10 +8453,6 @@
   "version": 3,
   "web": "https://www.tucasabcn.es/"
  },
- "tu bdn": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tu casa inmobiliaria Bdn"
- },
  "tu ideal": {
   "estado": "web_ok",
   "marca": "Tu Casa Ideal",
@@ -11160,10 +8470,6 @@
  "tucom": {
   "estado": "busqueda_pendiente",
   "marca": "Tucom, Fincas y Propiedades SL"
- },
- "tuksa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Tuksa"
  },
  "turo": {
   "estado": "web_ok",
@@ -11193,10 +8499,6 @@
   "version": 3,
   "web": "https://www.tusolucionhipotecaria.com/",
   "web_dada": "https://www.tusolucionhipotecaria.com"
- },
- "ubicat espais industrials": {
-  "estado": "busqueda_pendiente",
-  "marca": "Ubicat Espais Industrials"
  },
  "ubiergo": {
   "anuncios": 0,
@@ -11230,17 +8532,9 @@
   "web": "https://fincas.com/",
   "web_dada": "https://www.fincas.com"
  },
- "unicco re spain": {
-  "estado": "busqueda_pendiente",
-  "marca": "Unicco Re Spain SL"
- },
  "unik": {
   "estado": "busqueda_pendiente",
   "marca": "Unik"
- },
- "uniko realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Uniko Realty SL"
  },
  "unilaw": {
   "estado": "busqueda_pendiente",
@@ -11259,17 +8553,9 @@
   "web": "https://www.urbanoasis.es/",
   "web_dada": "https://www.urbanoasis.es"
  },
- "urban realty": {
-  "estado": "busqueda_pendiente",
-  "marca": "Urban Realty"
- },
  "urbanhouse": {
   "estado": "busqueda_pendiente",
   "marca": "Urbanhouse"
- },
- "urbano cayetano, jose antonio (d a p)": {
-  "estado": "busqueda_pendiente",
-  "marca": "D A P"
  },
  "urbenia immobiliaris": {
   "estado": "busqueda_pendiente",
@@ -11290,10 +8576,6 @@
   "version": 3,
   "web": "https://urbenorte.com/"
  },
- "urquicasa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Urquicasa SL"
- },
  "urquinaona": {
   "estado": "web_ok",
   "marca": "Urquinaona Fincas",
@@ -11308,10 +8590,6 @@
  "uvergest": {
   "estado": "busqueda_pendiente",
   "marca": "Uvergest Immobiliària"
- },
- "vade": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vade Finques"
  },
  "vadpisos consultoria": {
   "estado": "busqueda_pendiente",
@@ -11339,14 +8617,6 @@
   "version": 3,
   "web": "https://www.valenhomes.com/"
  },
- "valeria borzunova": {
-  "estado": "busqueda_pendiente",
-  "marca": "Valeria Borzunova"
- },
- "valkiria": {
-  "estado": "busqueda_pendiente",
-  "marca": "Grupo Valkiria"
- },
  "vall hebron": {
   "anuncios": 0,
   "estado": "vigilable",
@@ -11368,10 +8638,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.finquesvallbona.net/"
- },
- "valle cadiz ronda pisos": {
-  "estado": "busqueda_pendiente",
-  "marca": "Valle De Cadiz - Ronda Pisos"
  },
  "valles": {
   "estado": "web_ok",
@@ -11395,10 +8661,6 @@
  "vallvidrera": {
   "estado": "busqueda_pendiente",
   "marca": "Finques I Serveis Vallvidrera"
- },
- "van den hout enterprises": {
-  "estado": "busqueda_pendiente",
-  "marca": "Van Den Hout Enterprises"
  },
  "vazquez": {
   "anuncios": 0,
@@ -11445,37 +8707,9 @@
   "version": 3,
   "web": "https://www.veinou.cat/ca/"
  },
- "veintinueve capital patrimonial": {
-  "estado": "busqueda_pendiente",
-  "marca": "Veintinueve Capital Patrimonial SL"
- },
  "vendopor": {
   "estado": "busqueda_pendiente",
   "marca": "Inmobiliaria Vendopor"
- },
- "verdeny rivero": {
-  "estado": "busqueda_pendiente",
-  "marca": "Inmobiliaria Verdeny Rivero"
- },
- "veronica aguilar morales": {
-  "estado": "busqueda_pendiente",
-  "marca": "Verónica Aguilar Morales"
- },
- "viadomus": {
-  "estado": "busqueda_pendiente",
-  "marca": "Viadomus"
- },
- "vica": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vica"
- },
- "vica activos bancarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vica Activos Bancarios"
- },
- "vicky buldin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vicky Buldin"
  },
  "victor": {
   "anuncios": 0,
@@ -11498,10 +8732,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://victormonti.com/"
- },
- "victor tio argenti": {
-  "estado": "busqueda_pendiente",
-  "marca": "Victor Tió Argentí"
  },
  "victoria": {
   "estado": "web_ok",
@@ -11528,18 +8758,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://mvictoria.es/"
- },
- "vigthing developers": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vigthing Real Estate Developers SL"
- },
- "viguin": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Viguin"
- },
- "vila": {
-  "estado": "busqueda_pendiente",
-  "marca": "Finques Casa-Vila"
  },
  "vilabcn": {
   "anuncios": 0,
@@ -11599,10 +8817,6 @@
   "estado": "busqueda_pendiente",
   "marca": "Vincero Gestión sl"
  },
- "vincla projectes immobiliaris": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vincla Projectes Immobiliaris"
- },
  "vip pisos": {
   "anuncios": 1,
   "estado": "vigilable",
@@ -11614,10 +8828,6 @@
   "version": 3,
   "web": "https://www.vippisos.com/",
   "web_dada": "https://www.vippisos.com"
- },
- "viscasillas": {
-  "estado": "busqueda_pendiente",
-  "marca": "Viscasillas Fincas"
  },
  "viscasillas asociados": {
   "estado": "busqueda_pendiente",
@@ -11647,17 +8857,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Vivalco Europa S.l"
  },
- "vivaldo europa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vivaldo Europa SL"
- },
  "vive": {
   "estado": "busqueda_pendiente",
   "marca": "Vive Bcn Propiedades SL"
- },
- "vive con gracia": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vive con Gracia"
  },
  "vivendes": {
   "anuncios": 0,
@@ -11680,17 +8882,9 @@
   "version": 3,
   "web": "https://www.vivendexretail.com/"
  },
- "vivendis consultores inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Vivendis Consultores Inmobiliarios SL"
- },
  "vivendum": {
   "estado": "busqueda_pendiente",
   "marca": "Vivendum"
- },
- "vives 2014": {
-  "estado": "busqueda_pendiente",
-  "marca": "Fincas Vives 2014 SL"
  },
  "viviendas exclusivas uno": {
   "anuncios": 6,
@@ -11714,25 +8908,9 @@
   "version": 3,
   "web": "https://www.volkvillage.es/"
  },
- "volta immobles": {
-  "estado": "busqueda_pendiente",
-  "marca": "Volta Immobles"
- },
- "vq markets": {
-  "estado": "busqueda_pendiente",
-  "marca": "VQ Markets"
- },
  "vs patrimonial": {
   "estado": "busqueda_pendiente",
   "marca": "VS Gestió Patrimonial"
- },
- "wang gomez": {
-  "estado": "busqueda_pendiente",
-  "marca": "Asesores Wang Gómez SL"
- },
- "wayra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Wayra Immobiliària"
  },
  "we are": {
   "estado": "web_ok",
@@ -11752,21 +8930,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Webhouse"
  },
- "welcome inmobiliarios": {
-  "estado": "busqueda_pendiente",
-  "marca": "Welcome Servicios Inmobiliarios SL"
- },
- "welhome vivendes amb terrassa": {
-  "estado": "busqueda_pendiente",
-  "marca": "Welhome Vivendes Amb Terrassa"
- },
  "white side": {
   "estado": "busqueda_pendiente",
   "marca": "The White Side Properties SL"
- },
- "win win capital": {
-  "estado": "busqueda_pendiente",
-  "marca": "Win Win Capital"
  },
  "wong chi tak investments": {
   "estado": "busqueda_pendiente",
@@ -11776,21 +8942,9 @@
   "estado": "busqueda_pendiente",
   "marca": "Xarxa Immobiliària"
  },
- "xarxa realty 2021": {
-  "estado": "busqueda_pendiente",
-  "marca": "Xarxa Realty 2021 SL"
- },
- "xavier ayuso armengol": {
-  "estado": "busqueda_pendiente",
-  "marca": "Xavier Ayuso Armengol"
- },
  "xavier banus ribert": {
   "estado": "busqueda_pendiente",
   "marca": "Xavier Banus Ribert"
- },
- "xcelent": {
-  "estado": "busqueda_pendiente",
-  "marca": "Xcelent Consulting"
  },
  "xela immobiliaris": {
   "estado": "busqueda_pendiente",
@@ -11809,14 +8963,6 @@
   "url_alquiler": "https://www.yahouse.es/find/?buy_op=renting",
   "version": 3,
   "web": "https://www.yahouse.es/"
- },
- "yme": {
-  "estado": "busqueda_pendiente",
-  "marca": "Yme Group Real Estate SL"
- },
- "you in": {
-  "estado": "busqueda_pendiente",
-  "marca": "You Home in Barcelona Real Estate SL"
  },
  "yovipisos": {
   "estado": "busqueda_pendiente",
@@ -11841,10 +8987,6 @@
   "version": 3,
   "web": "https://www.zazume.com/es"
  },
- "zebra": {
-  "estado": "busqueda_pendiente",
-  "marca": "Zebra Gestio"
- },
  "zona": {
   "estado": "web_ok",
   "marca": "Zona Fincas",
@@ -11854,10 +8996,6 @@
   "revisado_js": true,
   "version": 3,
   "web": "https://www.zonafincas.es/"
- },
- "zuway": {
-  "estado": "busqueda_pendiente",
-  "marca": "Zuway"
  },
  "zymut": {
   "estado": "web_ok",
