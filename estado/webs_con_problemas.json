@@ -83,13 +83,6 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "6022": {
-  "desde": "29/12 17:17",
-  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 12,
-  "nombre": "Inmofinders",
-  "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
- },
  "6528": {
   "desde": "29/12 17:17",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='fincasparater.com', port=443): Max retries exceeded with url: /arrendamiento/ (Caused by ConnectTimeoutError(<HTTPSCon",
@@ -99,17 +92,10 @@
  },
  "6584": {
   "desde": "29/12 11:21",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 26,
+  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
+  "fallos": 27,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "9420": {
-  "desde": "29/12 17:17",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 8,
-  "nombre": "Finques Gascón SL",
-  "url": "https://finquesgascon.cat/lloguer/"
  },
  "9498": {
   "desde": "26/11 14:29",
