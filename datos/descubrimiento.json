@@ -93,11 +93,11 @@
  },
  "activa": {
   "candidatas": [
-   "https://genius.com/Michael-jackson-heal-the-world-lyrics",
-   "https://lyrics.lyricfind.com/lyrics/michael-jackson-heal-the-world-1",
-   "https://www.youtube.com/watch?v=GBATSkfpOTc",
-   "https://www.azlyrics.com/lyrics/michaeljackson/healtheworld.html",
-   "https://www.letras.com/michael-jackson/64241/"
+   "https://chatgpt.com/?locale=es_MX",
+   "https://chatgpt.com/es-ES/",
+   "https://holachatai.com/",
+   "https://openai.com/es-419/index/start-using-chatgpt-instantly/",
+   "https://openai.com/es-ES/index/start-using-chatgpt-instantly/"
   ],
   "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
@@ -538,8 +538,17 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
+  "candidatas": [
+   "https://museodenavarra.navarra.es/es/curso-de-cultura-medieval",
+   "https://museodenavarra.navarra.es/es/",
+   "https://museodenavarra.navarra.es/es/nicolas-ardanaz-una-mirada-esencial",
+   "https://museodenavarra.navarra.es/es/exposiciones-temporales",
+   "https://museodenavarra.navarra.es/es/mar%C3%ADa-azkarate.-tercer-paisaje"
+  ],
+  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
+  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
@@ -4373,8 +4382,17 @@
   "marca": "Immovial.com"
  },
  "imoom": {
+  "candidatas": [
+   "https://www.obramat.es/almacenes/obramat-alcala-de-guadaira.html",
+   "https://www.obramat.es/almacenes/alcala-de-guadaira/",
+   "https://www.placo.es/services/obramat-alcala-de-guadaira/avda-principe-de-asturias-sn/41500/alcala-de-guadaira",
+   "https://openhours.es/spots/obramat-alcala-de-guadaira-alcala-de-guadaira-sevilla-autovia-a-92-sevilla-malaga-salida-7b47c1c8b6",
+   "https://www.tiendeo.com/alcala-de-guadaira/bricomart"
+  ],
+  "consulta": "\"imOOm\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "imOOm",
+  "puntos": 0.0,
   "web": "https://www.immoom.com",
   "web_dada": "https://www.immoom.com"
  },
