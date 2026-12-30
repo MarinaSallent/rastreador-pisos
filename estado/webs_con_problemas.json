@@ -1,8 +1,8 @@
 {
  "10071": {
   "desde": "29/12 23:52",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 28,
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.assessoriabalista.com/alquiler/",
+  "fallos": 29,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
@@ -27,6 +27,13 @@
   "nombre": "Inmoredes",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
  },
+ "1371": {
+  "desde": "30/12 23:28",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Gonzalez&Martinez",
+  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
+ },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
@@ -37,9 +44,30 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 309,
+  "fallos": 310,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
+ },
+ "233": {
+  "desde": "30/12 23:28",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
+ },
+ "3168": {
+  "desde": "30/12 23:28",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Supervia Bcn SL",
+  "url": "https://www.superviabcn.com/inmuebles/alquiler"
+ },
+ "4485": {
+  "desde": "30/12 23:28",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
+  "fallos": 6,
+  "nombre": "Premium House (2 oficinas)",
+  "url": "https://www.premiumhouse.es/alquiler"
  },
  "6584": {
   "desde": "29/12 11:21",
