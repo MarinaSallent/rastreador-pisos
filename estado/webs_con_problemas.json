@@ -1,8 +1,8 @@
 {
  "10071": {
   "desde": "29/12 23:52",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 6,
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.assessoriabalista.com/alquiler/",
+  "fallos": 7,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
@@ -16,7 +16,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 294,
+  "fallos": 295,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -55,13 +55,6 @@
   "nombre": "Punt Immobiliari",
   "url": "https://puntimmobiliari.es/viviendas-en-alquiler/"
  },
- "1371": {
-  "desde": "29/12 11:46",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 24,
-  "nombre": "Gonzalez&Martinez",
-  "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
  "13840": {
   "desde": "29/12 17:18",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='sgproperties.es', port=443): Max retries exceeded with url: /alquiler-propiedad-inmobiliaria/ (Caused by ConnectTimeou",
@@ -90,26 +83,12 @@
   "nombre": "Atipika",
   "url": "https://atipika.com/es/pisos-casas-alquiler-barcelona/"
  },
- "233": {
-  "desde": "30/12 00:52",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 7,
-  "nombre": "Finques Bou",
-  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
- },
  "3168": {
   "desde": "29/12 11:46",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
   "fallos": 24,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "350": {
-  "desde": "29/12 17:16",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesbachs.com', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnec",
-  "fallos": 12,
-  "nombre": "Bachs Finques",
-  "url": "https://www.finquesbachs.com/lloguer/"
  },
  "4485": {
   "desde": "29/12 11:46",
