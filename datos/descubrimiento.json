@@ -92,17 +92,8 @@
   "web": "https://actiuimmobiliaria.com/"
  },
  "activa": {
-  "candidatas": [
-   "https://genius.com/Michael-jackson-heal-the-world-lyrics",
-   "https://lyrics.lyricfind.com/lyrics/michael-jackson-heal-the-world-1",
-   "https://www.youtube.com/watch?v=GBATSkfpOTc",
-   "https://www.azlyrics.com/lyrics/michaeljackson/healtheworld.html",
-   "https://www.letras.com/michael-jackson/64241/"
-  ],
-  "consulta": "\"Activa Properties\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Activa Properties",
-  "puntos": 0.0,
   "web": "https://www.activaimmobiliaria.es",
   "web_dada": "https://www.activaimmobiliaria.es"
  },
@@ -538,17 +529,8 @@
   "marca": "Antonio García López"
  },
  "antonio rojas aleix": {
-  "candidatas": [
-   "https://guidetoiceland.is/es/las-auroras-boreales/auroras-boreales-en-islandia-cuando-donde-ver-aurora",
-   "https://guidetoiceland.is/es/las-auroras-boreales/the-northern-lights-aurora-borealis-in-iceland",
-   "https://queverenislandia.es/auroras-boreales-islandia/",
-   "https://www.islandia.com/aurora-boreal",
-   "https://islandia.es/auroras-boreales-islandia/"
-  ],
-  "consulta": "\"Antonio Rojas Aleix\" inmobiliaria Barcelona",
   "estado": "web_ok",
   "marca": "Antonio Rojas Aleix",
-  "puntos": 0.0,
   "web": "https://www.grupoaleix.com",
   "web_dada": "https://www.grupoaleix.com"
  },
