@@ -16,7 +16,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 317,
+  "fallos": 318,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -44,21 +44,21 @@
  "13835": {
   "desde": "31/12 08:46",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 281,
+  "fallos": 282,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 319,
+  "fallos": 320,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
