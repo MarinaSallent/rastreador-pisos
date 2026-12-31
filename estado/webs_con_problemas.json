@@ -2,7 +2,7 @@
  "10071": {
   "desde": "29/12 23:52",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 44,
+  "fallos": 45,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
@@ -16,7 +16,7 @@
  "1063": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Carolina Martí Algara",
   "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
@@ -58,7 +58,7 @@
  "3122": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -72,7 +72,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 64,
+  "fallos": 65,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
