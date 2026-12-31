@@ -2,7 +2,7 @@
  "10071": {
   "desde": "29/12 23:52",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 42,
+  "fallos": 43,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
@@ -58,7 +58,7 @@
  "3122": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
