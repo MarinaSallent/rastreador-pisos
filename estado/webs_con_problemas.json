@@ -9,7 +9,7 @@
  "1021": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Segarra & Froment Assessors",
   "url": "https://www.fincas-segarra.com/en-alquiler/"
  },
@@ -65,7 +65,7 @@
  "3343": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
-  "fallos": 12,
+  "fallos": 13,
   "nombre": "Re/max Condal (2 oficinas)",
   "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
  },
