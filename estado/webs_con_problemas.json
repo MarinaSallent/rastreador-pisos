@@ -23,7 +23,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 326,
+  "fallos": 327,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -58,7 +58,7 @@
  "3122": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
@@ -86,7 +86,7 @@
  "9906": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Sant Just Real Estate",
   "url": "https://santjustrealestate.com/en-alquiler/"
  },
