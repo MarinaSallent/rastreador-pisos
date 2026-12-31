@@ -58,7 +58,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 327,
+  "fallos": 328,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -93,7 +93,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 57,
+  "fallos": 58,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -107,7 +107,7 @@
  "9420": {
   "desde": "31/12 08:45",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
