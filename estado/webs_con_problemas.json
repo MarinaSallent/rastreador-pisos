@@ -6,13 +6,6 @@
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
- "1021": {
-  "desde": "31/12 13:54",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 17,
-  "nombre": "Segarra & Froment Assessors",
-  "url": "https://www.fincas-segarra.com/en-alquiler/"
- },
  "1063": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
@@ -62,13 +55,6 @@
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
- "3343": {
-  "desde": "31/12 13:54",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
-  "fallos": 17,
-  "nombre": "Re/max Condal (2 oficinas)",
-  "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
- },
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
@@ -93,7 +79,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 889,
+  "fallos": 890,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
