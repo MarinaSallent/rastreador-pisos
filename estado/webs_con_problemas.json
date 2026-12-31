@@ -16,7 +16,7 @@
  "1063": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Carolina Martí Algara",
   "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
@@ -30,7 +30,7 @@
  "12186": {
   "desde": "28/12 23:05",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 69,
+  "fallos": 70,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
