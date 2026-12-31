@@ -9,7 +9,7 @@
  "1021": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Segarra & Froment Assessors",
   "url": "https://www.fincas-segarra.com/en-alquiler/"
  },
@@ -58,7 +58,7 @@
  "3122": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Llar Quatre",
   "url": "https://llar-quatre.com/alquiler/"
  },
