@@ -9,7 +9,7 @@
  "1063": {
   "desde": "31/12 04:58",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Carolina Martí Algara",
   "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
@@ -44,7 +44,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 313,
+  "fallos": 314,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -72,7 +72,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 47,
+  "fallos": 48,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -86,7 +86,7 @@
  "9906": {
   "desde": "31/12 04:59",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Sant Just Real Estate",
   "url": "https://santjustrealestate.com/en-alquiler/"
  },
