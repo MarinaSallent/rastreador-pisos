@@ -16,7 +16,7 @@
  "1063": {
   "desde": "31/12 13:54",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 11,
+  "fallos": 12,
   "nombre": "Carolina Martí Algara",
   "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
@@ -72,7 +72,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 66,
+  "fallos": 67,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
