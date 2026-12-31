@@ -37,7 +37,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 292,
+  "fallos": 293,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -64,8 +64,8 @@
  },
  "6584": {
   "desde": "29/12 11:21",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 61,
+  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
+  "fallos": 62,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
