@@ -37,7 +37,7 @@
  "1371": {
   "desde": "31/12 08:45",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -79,7 +79,7 @@
  "4485": {
   "desde": "31/12 08:45",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -93,7 +93,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 59,
+  "fallos": 60,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
