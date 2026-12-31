@@ -51,7 +51,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 285,
+  "fallos": 286,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -75,13 +75,6 @@
   "fallos": 8,
   "nombre": "Finques Teixidor (2 oficinas)",
   "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
- },
- "3840": {
-  "desde": "31/12 10:50",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.on-bcn.com/alquilar",
-  "fallos": 6,
-  "nombre": "Estudi Immobiliari On",
-  "url": "https://www.on-bcn.com/alquilar"
  },
  "4485": {
   "desde": "31/12 08:45",
