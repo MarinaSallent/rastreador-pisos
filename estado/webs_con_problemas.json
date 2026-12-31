@@ -65,16 +65,9 @@
  "3168": {
   "desde": "30/12 23:28",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 15,
+  "fallos": 16,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
- },
- "375": {
-  "desde": "31/12 11:00",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.finquesteixidor.com', port=443): Max retries exceeded with url: /ca/alquiler-barcelona.cfm (Caused by ConnectTimeo",
-  "fallos": 10,
-  "nombre": "Finques Teixidor (2 oficinas)",
-  "url": "https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"
  },
  "4485": {
   "desde": "31/12 08:45",
