@@ -6,6 +6,20 @@
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
+ "1021": {
+  "desde": "31/12 13:54",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincas-segarra.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
+  "fallos": 6,
+  "nombre": "Segarra & Froment Assessors",
+  "url": "https://www.fincas-segarra.com/en-alquiler/"
+ },
+ "1063": {
+  "desde": "31/12 13:54",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
+  "fallos": 6,
+  "nombre": "Carolina Martí Algara",
+  "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
+ },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -48,6 +62,20 @@
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
+ "3122": {
+  "desde": "31/12 13:54",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='llar-quatre.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPSConnection",
+  "fallos": 6,
+  "nombre": "Llar Quatre",
+  "url": "https://llar-quatre.com/alquiler/"
+ },
+ "3343": {
+  "desde": "31/12 13:54",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.remax.es', port=443): Max retries exceeded with url: /buscador-de-inmuebles/alquiler/piso/barcelona/ (Caused by Co",
+  "fallos": 6,
+  "nombre": "Re/max Condal (2 oficinas)",
+  "url": "https://www.remax.es/buscador-de-inmuebles/alquiler/piso/barcelona/"
+ },
  "4485": {
   "desde": "31/12 08:45",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
@@ -75,6 +103,13 @@
   "fallos": 30,
   "nombre": "Inmoredes (2 oficinas)",
   "url": "https://www.inmoredes.es/inmuebles/alquiler"
+ },
+ "9906": {
+  "desde": "31/12 13:54",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='santjustrealestate.com', port=443): Max retries exceeded with url: /en-alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
+  "fallos": 6,
+  "nombre": "Sant Just Real Estate",
+  "url": "https://santjustrealestate.com/en-alquiler/"
  },
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
