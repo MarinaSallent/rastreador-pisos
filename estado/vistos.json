@@ -108,7 +108,20 @@
  },
  "1021": {
   "desde": 1795309691.5939257,
-  "urls": []
+  "ultimo_nuevo": 1798707024.741909,
+  "urls": [
+   "https://fincas-segarra.com/propiedades?host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&type%5B%5D=oficina",
+   "https://fincas-segarra.com/propiedades?host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&type%5B%5D=garaje",
+   "https://fincas-segarra.com/propiedades?host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&type%5B%5D=piso",
+   "https://fincas-segarra.com/propiedades?host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&type%5B%5D=local+comercial",
+   "https://fincas-segarra.com/propiedades?zonas=Eixample&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?search=search&zonas=Gr%C3%A0cia&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?zonas=Sants-Montju%C3%AFc&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?zonas=Horta+Guinard%C3%B3&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?zonas=Nou+Barris&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?zonas=Sant+Mart%C3%AD&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona",
+   "https://fincas-segarra.com/propiedades?zonas=Sant+Andreu&host_dominio=https%3A%2F%2Fwww.fincas-segarra.com&empresa=fincas-segarra.com&town%5B%5D=Barcelona"
+  ]
  },
  "10220": {
   "desde": 1795282404.4261134,
@@ -6996,10 +7009,10 @@
   "desde": 1795804556.9860363,
   "urls": [
    "https://akropolys.net/ad/110583633",
-   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/112855582",
-   "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/111241851",
+   "https://akropolys.net/ad/111981871",
+   "https://akropolys.net/ad/113079224",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
   ]
