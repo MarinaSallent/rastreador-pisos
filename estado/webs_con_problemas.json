@@ -9,7 +9,7 @@
  "1151": {
   "desde": "31/12 08:45",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -23,7 +23,7 @@
  "12186": {
   "desde": "28/12 23:05",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 47,
+  "fallos": 48,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -107,7 +107,7 @@
  "7762": {
   "desde": "31/12 08:45",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
