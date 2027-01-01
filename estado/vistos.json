@@ -3433,6 +3433,7 @@
   "ultimo_nuevo": 1795918773.4723573,
   "urls": [
    "https://atico.es/property/atico-en-venta-en-les-corts-2",
+   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-el-guinardo",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-rambla-catalunya",
    "https://atico.es/property/atico-en-venta-en-eixample-dret-paseo-san-juan",
@@ -3443,7 +3444,6 @@
    "https://atico.es/property/atico-en-venta-en-dreta-de-leixample-7",
    "https://atico.es/property/atico-en-venta-en-sagrada-familia",
    "https://atico.es/property/atico-en-venta-en-sarria-cardenal-sentmenat",
-   "https://atico.es/property/atico-en-venta-en-sarria-sant-gervasi",
    "https://atico.es/property/atico-en-venta-en-gracia-3",
    "https://atico.es/property/atico-en-venta-en-diagonal-mar-passeig-taulat",
    "https://atico.es/property/atico-en-venta-en-sant-gervasi-la-bonanova-2",
@@ -4545,7 +4545,6 @@
   "desde": 1795368186.0564861,
   "ultimo_nuevo": 1798720160.36506,
   "urls": [
-   "https://vivalco.com/property/ref-3515-estudio-en-alquiler-en-la-zona-de-barceloneta-barcelona-35-m2",
    "https://vivalco.com/property/ref-4525-piso-en-alquiler-en-la-zona-de-el-putxet-i-el-farro-sarria-sant-gervasi-barcelona-45-m%c2%b2",
    "https://vivalco.com/property/ref-2454-estudio-en-alquiler-en-la-zona-de-sant-gervasi-barcelona-40-m%c2%b2",
    "https://vivalco.com/property/ref-4521e-planta-baja-duplex-en-alquiler-en-la-zona-de-gracia-barcelona-50m2",
@@ -4561,6 +4560,7 @@
    "https://vivalco.com/property/ref-4521l-local-duplex-en-alquiler-en-la-zona-de-gracia-barcelona-50m2",
    "https://vivalco.com/property/ref-4524l-nave-industrial-en-alquiler-en-la-zona-de-lhospitalet-de-llobregat-barcelona-200-m2",
    "https://vivalco.com/property/ref-3515l-local-en-alquiler-en-la-zona-de-barceloneta-barcelona-35-m2",
+   "https://vivalco.com/property/ref-3515-estudio-en-alquiler-en-la-zona-de-barceloneta-barcelona-35-m2",
    "https://vivalco.com/property/ref-4523-piso-de-alquiler-en-la-zona-de-sant-gervasi-barcelona-71-m2",
    "https://vivalco.com/property/ref-2454-estudi-de-lloguer-en-la-zona-de-sant-gervasi-barcelona-40m2",
    "https://vivalco.com/property/ref-4470-piso-en-alquiler-en-la-zona-de-el-gotic-barcelona-86m2",
@@ -7025,10 +7025,10 @@
  "https://www.akropolys.net/listadoads.aspx": {
   "desde": 1795804556.9860363,
   "urls": [
-   "https://akropolys.net/ad/113079224",
-   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/112855582",
    "https://akropolys.net/ad/110583633",
+   "https://akropolys.net/ad/113079224",
+   "https://akropolys.net/ad/111241851",
    "https://akropolys.net/ad/111981871",
    "https://akropolys.net/ad/113059615",
    "https://akropolys.net/ad/113057836"
