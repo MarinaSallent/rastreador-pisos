@@ -2,16 +2,9 @@
  "10071": {
   "desde": "29/12 23:52",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 56,
+  "fallos": 57,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
- },
- "1063": {
-  "desde": "01/01 02:59",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carolinamarti.es', port=443): Max retries exceeded with url: /search/?o=rental&z=&a=1&l=1 (Caused by ConnectTimeou",
-  "fallos": 6,
-  "nombre": "Carolina Martí Algara",
-  "url": "https://www.carolinamarti.es/search/?o=rental&z=&a=1&l=1"
  },
  "11627": {
   "desde": "18/12 14:03",
