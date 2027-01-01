@@ -30,7 +30,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 364,
+  "fallos": 365,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -51,21 +51,21 @@
  "1371": {
   "desde": "01/01 08:29",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 30,
+  "fallos": 31,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
  "13835": {
   "desde": "01/01 17:26",
   "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Calma Brava Homes SL",
   "url": "https://calmabravahomes.com/alquiler/"
  },
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 333,
+  "fallos": 334,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -93,7 +93,7 @@
  "4839": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 9,
+  "fallos": 10,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
@@ -107,7 +107,7 @@
  "6022": {
   "desde": "01/01 17:25",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 13,
+  "fallos": 14,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
@@ -149,7 +149,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 920,
+  "fallos": 921,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
