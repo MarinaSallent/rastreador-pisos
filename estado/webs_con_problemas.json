@@ -2,7 +2,7 @@
  "10227": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='housecatinmo.es', port=443): Max retries exceeded with url: /lloguer-pisos-hospitalet-barcelona/ (Caused by ConnectTim",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Housecat (3 oficinas)",
   "url": "https://housecatinmo.es/lloguer-pisos-hospitalet-barcelona/"
  },
@@ -100,7 +100,7 @@
  "5040": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
-  "fallos": 8,
+  "fallos": 9,
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
