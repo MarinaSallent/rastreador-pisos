@@ -79,7 +79,7 @@
  "3168": {
   "desde": "01/01 08:29",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.superviabcn.com', port=443): Read timed out. (read timeout=20)",
-  "fallos": 29,
+  "fallos": 30,
   "nombre": "Supervia Bcn SL",
   "url": "https://www.superviabcn.com/inmuebles/alquiler"
  },
@@ -128,7 +128,7 @@
  "9278": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='badacasa.com', port=443): Max retries exceeded with url: /listing-category/alquiler/ (Caused by ConnectTimeoutError(<H",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Bada Casa Asesores SL",
   "url": "https://badacasa.com/listing-category/alquiler/"
  },
