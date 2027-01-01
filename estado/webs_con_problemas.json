@@ -2,14 +2,14 @@
  "10071": {
   "desde": "29/12 23:52",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assessoriabalista.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by ConnectTimeoutError(<HTTPS",
-  "fallos": 57,
+  "fallos": 58,
   "nombre": "Assessoria Balista Gestió Patrimonial SL",
   "url": "https://www.assessoriabalista.com/alquiler/"
  },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 343,
+  "fallos": 344,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
