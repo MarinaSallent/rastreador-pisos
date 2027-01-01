@@ -2,7 +2,7 @@
  "10227": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='housecatinmo.es', port=443): Max retries exceeded with url: /lloguer-pisos-hospitalet-barcelona/ (Caused by ConnectTim",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Housecat (3 oficinas)",
   "url": "https://housecatinmo.es/lloguer-pisos-hospitalet-barcelona/"
  },
@@ -72,7 +72,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 376,
+  "fallos": 377,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -121,7 +121,7 @@
  "7762": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 10,
+  "fallos": 11,
   "nombre": "Peraire Inmobiliaria (2 oficinas)",
   "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
