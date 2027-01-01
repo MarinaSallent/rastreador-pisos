@@ -2,7 +2,7 @@
  "10227": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='housecatinmo.es', port=443): Max retries exceeded with url: /lloguer-pisos-hospitalet-barcelona/ (Caused by ConnectTim",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Housecat (3 oficinas)",
   "url": "https://housecatinmo.es/lloguer-pisos-hospitalet-barcelona/"
  },
@@ -93,7 +93,7 @@
  "4839": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Mauri Assessors",
   "url": "https://www.mauriassessors.cat/popietats-lloguer/"
  },
