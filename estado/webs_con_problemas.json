@@ -13,20 +13,6 @@
   "nombre": "Área Domus",
   "url": "https://www.areadomus.es/alquileres/"
  },
- "11187": {
-  "desde": "01/01 17:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='maxloyalty.es', port=443): Max retries exceeded with url: /propiedades/calle-almogavers87-4o-planta-de-barcelona/ (Cau",
-  "fallos": 10,
-  "nombre": "Max Loyalty Properties",
-  "url": "https://maxloyalty.es/propiedades/calle-almogavers87-4o-planta-de-barcelona/"
- },
- "1151": {
-  "desde": "01/01 17:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 12,
-  "nombre": "Fincas Gandia Servicios Inmobiliarios",
-  "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
- },
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
@@ -54,13 +40,6 @@
   "fallos": 31,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
- },
- "13835": {
-  "desde": "01/01 17:26",
-  "error": "ConnectionError: HTTPSConnectionPool(host='calmabravahomes.com', port=443): Max retries exceeded with url: /alquiler/ (Caused by NewConnectionError(\"HTTPSConnec",
-  "fallos": 9,
-  "nombre": "Calma Brava Homes SL",
-  "url": "https://calmabravahomes.com/alquiler/"
  },
  "13930": {
   "desde": "20/12 17:27",
@@ -90,13 +69,6 @@
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
- "4839": {
-  "desde": "01/01 17:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mauriassessors.cat', port=443): Max retries exceeded with url: /popietats-lloguer/ (Caused by ConnectTimeoutError(",
-  "fallos": 11,
-  "nombre": "Mauri Assessors",
-  "url": "https://www.mauriassessors.cat/popietats-lloguer/"
- },
  "5040": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.juvetfinques.es', port=443): Max retries exceeded with url: /index.php/es/alquiler/ (Caused by ConnectTimeoutError",
@@ -104,26 +76,12 @@
   "nombre": "Juvet Finques",
   "url": "https://www.juvetfinques.es/index.php/es/alquiler/"
  },
- "6022": {
-  "desde": "01/01 17:25",
-  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 14,
-  "nombre": "Inmofinders",
-  "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
- },
  "6584": {
   "desde": "29/12 11:21",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
   "fallos": 92,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
- },
- "7762": {
-  "desde": "01/01 17:25",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peraireinmobiliaria.com', port=443): Max retries exceeded with url: /inmuebles-alquiler/ (Caused by ConnectTimeout",
-  "fallos": 11,
-  "nombre": "Peraire Inmobiliaria (2 oficinas)",
-  "url": "https://www.peraireinmobiliaria.com/inmuebles-alquiler/"
  },
  "9278": {
   "desde": "01/01 17:25",
