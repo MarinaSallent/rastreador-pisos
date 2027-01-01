@@ -2,7 +2,7 @@
  "11627": {
   "desde": "18/12 14:03",
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://dlginmobiliariacollblanc.es/alquiler/",
-  "fallos": 357,
+  "fallos": 358,
   "nombre": "DLG Inmobiliaria Collblanc",
   "url": "https://dlginmobiliariacollblanc.es/alquiler/"
  },
@@ -58,7 +58,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 86,
+  "fallos": 87,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
