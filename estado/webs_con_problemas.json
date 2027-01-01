@@ -23,7 +23,7 @@
  "1151": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.fincasgandia.com', port=443): Max retries exceeded with url: /ca/lloguer-i-venda/ (Caused by ConnectTimeoutError(<",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Fincas Gandia Servicios Inmobiliarios",
   "url": "https://www.fincasgandia.com/ca/lloguer-i-venda/"
  },
@@ -135,7 +135,7 @@
  "9420": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
@@ -149,7 +149,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 914,
+  "fallos": 915,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
