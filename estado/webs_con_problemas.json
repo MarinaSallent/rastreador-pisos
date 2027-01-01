@@ -16,7 +16,7 @@
  "11187": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='maxloyalty.es', port=443): Max retries exceeded with url: /propiedades/calle-almogavers87-4o-planta-de-barcelona/ (Cau",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Max Loyalty Properties",
   "url": "https://maxloyalty.es/propiedades/calle-almogavers87-4o-planta-de-barcelona/"
  },
@@ -86,7 +86,7 @@
  "4485": {
   "desde": "01/01 08:29",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 16,
+  "fallos": 17,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -107,14 +107,14 @@
  "6022": {
   "desde": "01/01 17:25",
   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fallos": 7,
+  "fallos": 8,
   "nombre": "Inmofinders",
   "url": "https://www.inmofinders.com/buscador/alquilar-viviendas-de-lujo/"
  },
  "6584": {
   "desde": "29/12 11:21",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-  "fallos": 90,
+  "fallos": 91,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -135,7 +135,7 @@
  "9420": {
   "desde": "01/01 17:25",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='finquesgascon.cat', port=443): Max retries exceeded with url: /lloguer/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
-  "fallos": 6,
+  "fallos": 7,
   "nombre": "Finques Gascón SL",
   "url": "https://finquesgascon.cat/lloguer/"
  },
