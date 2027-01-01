@@ -37,7 +37,7 @@
  "12186": {
   "desde": "28/12 23:05",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 97,
+  "fallos": 98,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -72,7 +72,7 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 372,
+  "fallos": 373,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
  },
@@ -113,8 +113,8 @@
  },
  "6584": {
   "desde": "29/12 11:21",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 88,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.immobufala.com', port=443): Max retries exceeded with url: /rent (Caused by ConnectTimeoutError(<HTTPSConnection(h",
+  "fallos": 89,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
