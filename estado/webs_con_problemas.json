@@ -9,7 +9,7 @@
  "12186": {
   "desde": "28/12 23:05",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bcnmadflats.es/es",
-  "fallos": 116,
+  "fallos": 117,
   "nombre": "BCN MAD Flats",
   "url": "https://www.bcnmadflats.es/es"
  },
@@ -30,7 +30,7 @@
  "13930": {
   "desde": "20/12 17:27",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://bonhogar85.com/es/alquiler",
-  "fallos": 356,
+  "fallos": 357,
   "nombre": "Bonhogar 85 SL",
   "url": "https://bonhogar85.com/es/alquiler"
  },
@@ -58,7 +58,7 @@
  "4485": {
   "desde": "01/01 08:29",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 46,
+  "fallos": 47,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
@@ -79,7 +79,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 936,
+  "fallos": 937,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
