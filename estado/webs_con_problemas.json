@@ -23,7 +23,7 @@
  "1371": {
   "desde": "01/01 08:29",
   "error": "ReadTimeout: HTTPSConnectionPool(host='www.gonzalezmartinez.net', port=443): Read timed out. (read timeout=20)",
-  "fallos": 47,
+  "fallos": 48,
   "nombre": "Gonzalez&Martinez",
   "url": "https://www.gonzalezmartinez.net/inmuebles/alquiler"
  },
@@ -37,9 +37,16 @@
  "13934": {
   "desde": "18/12 22:33",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://dprealestate.es/en/rent-en/",
-  "fallos": 394,
+  "fallos": 395,
   "nombre": "DP Real Estate",
   "url": "https://dprealestate.es/en/rent-en/"
+ },
+ "233": {
+  "desde": "02/01 15:26",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
+  "fallos": 6,
+  "nombre": "Finques Bou",
+  "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
  "3168": {
   "desde": "01/01 08:29",
@@ -58,7 +65,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 108,
+  "fallos": 109,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
