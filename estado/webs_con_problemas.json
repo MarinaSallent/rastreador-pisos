@@ -65,7 +65,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 93,
+  "fallos": 94,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
