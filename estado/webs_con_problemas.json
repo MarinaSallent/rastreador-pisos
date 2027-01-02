@@ -44,7 +44,7 @@
  "233": {
   "desde": "02/01 15:26",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='inmobiliariaenbarcelona.finquesbou.es', port=443): Max retries exceeded with url: /propiedades/alquiler/defecto (Cause",
-  "fallos": 14,
+  "fallos": 15,
   "nombre": "Finques Bou",
   "url": "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  },
@@ -65,7 +65,7 @@
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 116,
+  "fallos": 117,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
