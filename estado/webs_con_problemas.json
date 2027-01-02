@@ -50,15 +50,15 @@
  },
  "4485": {
   "desde": "01/01 08:29",
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.premiumhouse.es', port=443): Read timed out. (read timeout=20)",
-  "fallos": 31,
+  "error": "HTTPError: 500 Server Error: Server Error for url: https://www.premiumhouse.es/alquiler",
+  "fallos": 32,
   "nombre": "Premium House (2 oficinas)",
   "url": "https://www.premiumhouse.es/alquiler"
  },
  "6584": {
   "desde": "29/12 11:21",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.immobufala.com/rent",
-  "fallos": 100,
+  "fallos": 101,
   "nombre": "Immobufalà",
   "url": "https://www.immobufala.com/rent"
  },
@@ -72,7 +72,7 @@
  "https://inicio.livrerealestate.com/es/alquiler": {
   "desde": "27/11 13:24",
   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fallos": 927,
+  "fallos": 928,
   "nombre": "Livre Real Estate",
   "url": "https://inicio.livrerealestate.com/es/alquiler"
  }
